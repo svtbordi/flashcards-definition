@@ -32,6 +32,9 @@ TITRES = {
     'jonction-serree': 'Jonction entre deux cellules épithéliales (1)',
     'jonction-adherente': 'Jonction entre deux cellules épithéliales (2)',
     'desmosome': 'Jonction entre deux cellules épithéliales (3)',
+    'hemidesmosome': 'Pôle basal d’une cellule épithéliale (1)',
+    'point-focal': 'Pôle basal d’une cellule épithéliale (2)',
+    'jonction-communicante': 'Jonction entre deux cellules épithéliales (4)',
 }
 
 
