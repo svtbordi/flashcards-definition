@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" font-family="Arial, Helvetica, sans-serif">
+<title>Hémidesmosome</title><rect width="960" height="720" fill="#fff"/>
+<g id="dessin">
+<rect x="300" y="110" width="460" height="270" fill="#FFF6D5"/>
+<rect x="300" y="380" width="460" height="260" fill="#F4F6F8"/>
+<line x1="300" y1="110" x2="300" y2="640" stroke="#C9B98A" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="760" y1="110" x2="760" y2="640" stroke="#C9B98A" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="530" y="96" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Cellule épithéliale</text>
+<text x="530" y="40" font-size="14" text-anchor="middle" fill="#222" font-style="italic">Pôle apical</text>
+<path d="M530,50 L530,70" stroke="#222" stroke-width="1.5"/><path d="M530,46 L525,56 L535,56 Z" fill="#222"/>
+<path d="M300,560 C390,575 470,545 560,560 C640,574 700,552 760,566" fill="none" stroke="#3F6EA8" stroke-width="8" stroke-linecap="round"/><path d="M300,560 C390,575 470,545 560,560 C640,574 700,552 760,566" fill="none" stroke="#AFCBEA" stroke-width="3" stroke-linecap="round"/>
+<path d="M320,620 C420,606 520,632 610,616 C680,604 730,620 760,616" fill="none" stroke="#3F6EA8" stroke-width="8" stroke-linecap="round"/><path d="M320,620 C420,606 520,632 610,616 C680,604 730,620 760,616" fill="none" stroke="#AFCBEA" stroke-width="3" stroke-linecap="round"/>
+<path d="M400,150 C460.0,150 520,290 520,340 C520,290 580.0,170 640,170" fill="none" stroke="#6A3AA6" stroke-width="9" stroke-linecap="round"/><path d="M400,150 C460.0,150 520,290 520,340 C520,290 580.0,170 640,170" fill="none" stroke="#C3A6E6" stroke-width="4" stroke-linecap="round"/>
+<path d="M470,200 C515.0,200 560,290 560,340 C560,290 605.0,220 650,220" fill="none" stroke="#6A3AA6" stroke-width="9" stroke-linecap="round"/><path d="M470,200 C515.0,200 560,290 560,340 C560,290 605.0,220 650,220" fill="none" stroke="#C3A6E6" stroke-width="4" stroke-linecap="round"/>
+<path d="M460,130 C530.0,130 600,290 600,340 C600,290 670.0,150 740,150" fill="none" stroke="#6A3AA6" stroke-width="9" stroke-linecap="round"/><path d="M460,130 C530.0,130 600,290 600,340 C600,290 670.0,150 740,150" fill="none" stroke="#C3A6E6" stroke-width="4" stroke-linecap="round"/>
+<rect x="460" y="332" width="160" height="26" rx="9" fill="#C79AAE" stroke="#7D4560" stroke-width="2"/>
+<path d="M300.0,380.0 L760.0,380.0" fill="none" stroke="#E8862E" stroke-width="10" stroke-linejoin="round"/><path d="M300.0,380.0 L760.0,380.0" fill="none" stroke="#FBD3A6" stroke-width="4" stroke-linejoin="round"/>
+<path d="M480,438 L480,556" fill="none" stroke="#3F6EA8" stroke-width="8" stroke-linecap="round"/><path d="M480,438 L480,556" fill="none" stroke="#AFCBEA" stroke-width="3" stroke-linecap="round"/>
+<path d="M468,472 L492,472" fill="none" stroke="#3F6EA8" stroke-width="8" stroke-linecap="round"/><path d="M468,472 L492,472" fill="none" stroke="#AFCBEA" stroke-width="3" stroke-linecap="round"/>
+<rect x="471" y="358" width="8" height="64" rx="4" fill="#D9956B" stroke="#8A3F1E" stroke-width="1.5"/>
+<rect x="481" y="358" width="8" height="64" rx="4" fill="#D9956B" stroke="#8A3F1E" stroke-width="1.5"/>
+<ellipse cx="480" cy="430" rx="13" ry="10" fill="#D9956B" stroke="#8A3F1E" stroke-width="1.5"/>
+<path d="M520,438 L520,556" fill="none" stroke="#3F6EA8" stroke-width="8" stroke-linecap="round"/><path d="M520,438 L520,556" fill="none" stroke="#AFCBEA" stroke-width="3" stroke-linecap="round"/>
+<path d="M508,472 L532,472" fill="none" stroke="#3F6EA8" stroke-width="8" stroke-linecap="round"/><path d="M508,472 L532,472" fill="none" stroke="#AFCBEA" stroke-width="3" stroke-linecap="round"/>
+<rect x="511" y="358" width="8" height="64" rx="4" fill="#D9956B" stroke="#8A3F1E" stroke-width="1.5"/>
+<rect x="521" y="358" width="8" height="64" rx="4" fill="#D9956B" stroke="#8A3F1E" stroke-width="1.5"/>
+<ellipse cx="520" cy="430" rx="13" ry="10" fill="#D9956B" stroke="#8A3F1E" stroke-width="1.5"/>
+<path d="M560,438 L560,556" fill="none" stroke="#3F6EA8" stroke-width="8" stroke-linecap="round"/><path d="M560,438 L560,556" fill="none" stroke="#AFCBEA" stroke-width="3" stroke-linecap="round"/>
+<path d="M548,472 L572,472" fill="none" stroke="#3F6EA8" stroke-width="8" stroke-linecap="round"/><path d="M548,472 L572,472" fill="none" stroke="#AFCBEA" stroke-width="3" stroke-linecap="round"/>
+<rect x="551" y="358" width="8" height="64" rx="4" fill="#D9956B" stroke="#8A3F1E" stroke-width="1.5"/>
+<rect x="561" y="358" width="8" height="64" rx="4" fill="#D9956B" stroke="#8A3F1E" stroke-width="1.5"/>
+<ellipse cx="560" cy="430" rx="13" ry="10" fill="#D9956B" stroke="#8A3F1E" stroke-width="1.5"/>
+<path d="M600,438 L600,556" fill="none" stroke="#3F6EA8" stroke-width="8" stroke-linecap="round"/><path d="M600,438 L600,556" fill="none" stroke="#AFCBEA" stroke-width="3" stroke-linecap="round"/>
+<path d="M588,472 L612,472" fill="none" stroke="#3F6EA8" stroke-width="8" stroke-linecap="round"/><path d="M588,472 L612,472" fill="none" stroke="#AFCBEA" stroke-width="3" stroke-linecap="round"/>
+<rect x="591" y="358" width="8" height="64" rx="4" fill="#D9956B" stroke="#8A3F1E" stroke-width="1.5"/>
+<rect x="601" y="358" width="8" height="64" rx="4" fill="#D9956B" stroke="#8A3F1E" stroke-width="1.5"/>
+<ellipse cx="600" cy="430" rx="13" ry="10" fill="#D9956B" stroke="#8A3F1E" stroke-width="1.5"/>
+<path d="M442,320 C432,320 432,328 432,340 L432,374.0 C432,384.0 426,388.0 422,388.0 C426,388.0 432,392.0 432,402.0 L432,436 C432,448 432,456 442,456" fill="none" stroke="#222" stroke-width="2.2"/>
+<line x1="402" y1="440" x2="241.5" y2="552.0" stroke="#E0261B" stroke-width="7" stroke-linecap="round"/><path transform="translate(230,560) rotate(145.1)" d="M6,0 L-18,-13 L-18,13 Z" fill="#E0261B"/>
+</g>
+<g class="legende" data-n="1" data-terme="Ancrage à la MEC">
+<circle cx="150" cy="594" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="150" y="599" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">1</text>
+</g>
+<g class="legende" data-n="2" data-terme="Hémidesmosome">
+<line x1="264" y1="314" x2="424" y2="388" stroke="#222" stroke-width="1.3"/><circle cx="424" cy="388" r="3" fill="#222"/>
+<circle cx="264" cy="314" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="264" y="319" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">2</text>
+</g>
+<g class="legende" data-n="3" data-terme="Filaments intermédiaires">
+<line x1="806" y1="154" x2="692" y2="170" stroke="#222" stroke-width="1.3"/><circle cx="692" cy="170" r="3" fill="#222"/>
+<circle cx="806" cy="154" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="806" y="159" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">3</text>
+</g>
+<g class="legende" data-n="4" data-terme="Plaque dense">
+<line x1="806" y1="294" x2="612" y2="344" stroke="#222" stroke-width="1.3"/><circle cx="612" cy="344" r="3" fill="#222"/>
+<circle cx="806" cy="294" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="806" y="299" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">4</text>
+</g>
+<g class="legende" data-n="5" data-terme="Membrane plasmique">
+<line x1="806" y1="376" x2="720" y2="380" stroke="#222" stroke-width="1.3"/><circle cx="720" cy="380" r="3" fill="#222"/>
+<circle cx="806" cy="376" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="806" y="381" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">5</text>
+</g>
+<g class="legende" data-n="6" data-terme="Intégrines">
+<line x1="806" y1="446" x2="613" y2="430" stroke="#222" stroke-width="1.3"/><circle cx="613" cy="430" r="3" fill="#222"/>
+<circle cx="806" cy="446" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="806" y="451" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">6</text>
+</g>
+<g class="legende" data-n="7" data-terme="Protéines de la MEC">
+<line x1="806" y1="524" x2="612" y2="472" stroke="#222" stroke-width="1.3"/><circle cx="612" cy="472" r="3" fill="#222"/>
+<line x1="806" y1="524" x2="700" y2="562" stroke="#222" stroke-width="1.3"/><circle cx="700" cy="562" r="3" fill="#222"/>
+<circle cx="806" cy="524" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="806" y="529" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">7</text>
+</g>
+</svg>
