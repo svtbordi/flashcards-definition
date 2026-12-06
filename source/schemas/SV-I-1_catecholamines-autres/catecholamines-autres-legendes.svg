@@ -4,25 +4,13 @@
 <text x="310" y="36" font-size="22" text-anchor="middle" fill="#222" font-weight="bold">Autres artérioles</text>
 <path d="M60,235 C150,140 470,140 560,235 C470,330 150,330 60,235 Z" fill="#FFF6D6" stroke="#E8873A" stroke-width="8"/>
 <ellipse cx="300" cy="214" rx="50" ry="12" fill="#D5D5D5" stroke="#888" stroke-width="2"/>
-<rect x="155" y="150" width="8" height="42" rx="4" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2"/>
-<rect x="165" y="150" width="8" height="42" rx="4" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2"/>
-<rect x="175" y="150" width="8" height="42" rx="4" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2"/>
-<rect x="185" y="150" width="8" height="42" rx="4" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2"/>
-<rect x="195" y="150" width="8" height="42" rx="4" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2"/>
-<rect x="205" y="150" width="8" height="42" rx="4" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2"/>
-<rect x="215" y="150" width="8" height="42" rx="4" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2"/>
-<circle cx="190" cy="128" r="14" fill="#8CCB8C" stroke="#2E7D32" stroke-width="2"/><text x="190" y="134" font-size="16" text-anchor="middle" fill="#2E7D32" font-weight="bold">N</text>
-<line x1="190" y1="196" x2="190.0" y2="240.0" stroke="#222" stroke-width="3"/><path transform="translate(190,252) rotate(90.0)" d="M2,0 L-14,-9 L-14,9 Z" fill="#222"/>
+<path d="M160,146 L173,146 A17,17 0 0 0 207,146 L220,146 L220,200 L160,200 Z" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="190" cy="140" r="14" fill="#8CCB8C" stroke="#2E7D32" stroke-width="2"/><text x="190" y="146" font-size="16" text-anchor="middle" fill="#2E7D32" font-weight="bold">N</text>
+<line x1="190" y1="202" x2="190.0" y2="240.0" stroke="#222" stroke-width="3"/><path transform="translate(190,252) rotate(90.0)" d="M2,0 L-14,-9 L-14,9 Z" fill="#222"/>
 <rect x="122" y="254" width="136" height="36" rx="7" fill="#fff" stroke="#222" stroke-width="2"/>
-<rect x="375" y="150" width="8" height="42" rx="4" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2"/>
-<rect x="385" y="150" width="8" height="42" rx="4" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2"/>
-<rect x="395" y="150" width="8" height="42" rx="4" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2"/>
-<rect x="405" y="150" width="8" height="42" rx="4" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2"/>
-<rect x="415" y="150" width="8" height="42" rx="4" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2"/>
-<rect x="425" y="150" width="8" height="42" rx="4" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2"/>
-<rect x="435" y="150" width="8" height="42" rx="4" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2"/>
-<circle cx="410" cy="128" r="14" fill="#9EC5F0" stroke="#1F5F8B" stroke-width="2"/><text x="410" y="134" font-size="16" text-anchor="middle" fill="#1F5F8B" font-weight="bold">A</text>
-<line x1="410" y1="196" x2="410.0" y2="240.0" stroke="#222" stroke-width="3"/><path transform="translate(410,252) rotate(90.0)" d="M2,0 L-14,-9 L-14,9 Z" fill="#222"/>
+<path d="M380,146 L393,146 A17,17 0 0 0 427,146 L440,146 L440,200 L380,200 Z" fill="#C9D8EE" stroke="#3E5F8A" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="410" cy="140" r="14" fill="#9EC5F0" stroke="#1F5F8B" stroke-width="2"/><text x="410" y="146" font-size="16" text-anchor="middle" fill="#1F5F8B" font-weight="bold">A</text>
+<line x1="410" y1="202" x2="410.0" y2="240.0" stroke="#222" stroke-width="3"/><path transform="translate(410,252) rotate(90.0)" d="M2,0 L-14,-9 L-14,9 Z" fill="#222"/>
 <rect x="342" y="254" width="136" height="36" rx="7" fill="#fff" stroke="#222" stroke-width="2"/>
 <line x1="296" y1="308" x2="296" y2="364.0" stroke="#222" stroke-width="2.5"/><line x1="304" y1="308" x2="304" y2="364.0" stroke="#222" stroke-width="2.5"/><path transform="translate(300,376) rotate(90.0)" d="M2,0 L-14,-9 L-14,9 Z" fill="#222"/>
 <rect x="215" y="378" width="170" height="40" rx="7" fill="#fff" stroke="#222" stroke-width="2.5"/>
@@ -32,10 +20,10 @@
 <circle cx="80" cy="570" r="14" fill="#8CCB8C" stroke="#2E7D32" stroke-width="2"/><text x="80" y="576" font-size="16" text-anchor="middle" fill="#2E7D32" font-weight="bold">N</text><text x="102" y="576" font-size="15" text-anchor="start" fill="#222" >noradrénaline</text><circle cx="330" cy="570" r="14" fill="#9EC5F0" stroke="#1F5F8B" stroke-width="2"/><text x="330" y="576" font-size="16" text-anchor="middle" fill="#1F5F8B" font-weight="bold">A</text><text x="352" y="576" font-size="15" text-anchor="start" fill="#222" >adrénaline</text>
 </g>
 <g class="legende" data-n="1" data-terme="Récepteur α1-adrénergique">
-<text x="142" y="158" font-size="15" text-anchor="end" fill="#222" >Récepteur α1-</text>
-<text x="142" y="177" font-size="15" text-anchor="end" fill="#222" >adrénergique</text>
-<text x="458" y="158" font-size="15" text-anchor="start" fill="#222" >Récepteur α1-</text>
-<text x="458" y="177" font-size="15" text-anchor="start" fill="#222" >adrénergique</text>
+<text x="150" y="158" font-size="15" text-anchor="end" fill="#222" >Récepteur α1-</text>
+<text x="150" y="177" font-size="15" text-anchor="end" fill="#222" >adrénergique</text>
+<text x="450" y="158" font-size="15" text-anchor="start" fill="#222" >Récepteur α1-</text>
+<text x="450" y="177" font-size="15" text-anchor="start" fill="#222" >adrénergique</text>
 </g>
 <g class="legende" data-n="2" data-terme="Contraction">
 <text x="190" y="278" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Contraction</text>
