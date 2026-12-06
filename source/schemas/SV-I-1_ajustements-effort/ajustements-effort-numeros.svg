@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 1010" font-family="Arial, Helvetica, sans-serif">
+<title>Ajustements cardiovasculaires au cours d'un effort physique</title>
+<style>
+  .txt{font-size:21px;fill:#222;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+  .b{font-weight:bold}
+  .na{fill:#2E9E3C}.a{fill:#8DC63F}.ach{fill:#1D9FDB}.rouge{fill:#E30613}.vert{fill:#2E9E3C}
+  .n-na{stroke:#2E9E3C;stroke-width:3.5;fill:none}
+  .n-a{stroke:#8DC63F;stroke-width:3.5;fill:none}
+  .n-ach{stroke:#1D9FDB;stroke-width:3.5;fill:none}
+  .cerveau{fill:#F6C9B8;stroke:#8A4B3A;stroke-width:2}
+  .sillon{stroke:#B97A68;stroke-width:2;fill:none;stroke-linecap:round}
+  .cervelet{fill:#EDB6A3;stroke:#8A4B3A;stroke-width:2}
+  .tronc{fill:#E9A994;stroke:#8A4B3A;stroke-width:2}
+  .centre{fill:none;stroke:#222;stroke-width:2.2}
+  .coeur{fill:#E8412C;stroke:#8E1B10;stroke-width:2}
+  .oreillette{fill:#F26A4F;stroke:#8E1B10;stroke-width:2}
+  .vx-rouge{fill:#E8412C;stroke:#8E1B10;stroke-width:2}
+  .vx-bleu{fill:#3B6FB6;stroke:#1C3F73;stroke-width:2}
+  .noeud{fill:#F7D117;stroke:#8E6B00;stroke-width:1.6}
+  .rein{fill:#B5655A;stroke:#6E3029;stroke-width:2}
+  .surrenale{fill:#F4C430;stroke:#A07800;stroke-width:2}
+  .medulla{fill:#F07D1A;stroke:#A04A00;stroke-width:1.4}
+  .vaisseau{fill:#F2A68E;stroke:#9C4A35;stroke-width:2}
+  .arteriole{fill:#F7E27A;stroke:#A88F1E;stroke-width:2}
+  .lumiere{fill:#E9573F;stroke:#9C2E1D;stroke-width:1.6}
+  .anneau{fill:#fff;stroke:#A88F1E;stroke-width:1.4}
+  .muscle{fill:#E59A85;stroke:#8A3F2E;stroke-width:2}
+  .fibre{stroke:#B5614C;stroke-width:1.3;fill:none}
+  .veine{fill:#5B7FC4;stroke:#1C3F73;stroke-width:2}
+  .veine-int{fill:#C9D6F0;stroke:none}
+  .valvule{fill:#5B7FC4;stroke:#1C3F73;stroke-width:1.5}
+  .appel{stroke:#222;stroke-width:1.4;fill:none}
+  .accolade{stroke:#222;stroke-width:1.6;fill:none}
+  .f-noire{fill:#222}
+  .f-blanche{fill:#fff;stroke:#555;stroke-width:1.5}
+</style>
+<defs>
+<marker id="m-noir" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#222"/></marker>
+<marker id="m-na" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2E9E3C"/></marker>
+<marker id="m-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#8DC63F"/></marker>
+<marker id="m-ach" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1D9FDB"/></marker>
+<marker id="m-rouge" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#E30613"/></marker>
+</defs>
+<g id="cerveau">
+<path class="cerveau" d="M640,170 C600,120 620,50 690,30 C740,0 830,0 880,20 C950,40 990,90 975,150 C968,195 930,215 880,212 C840,230 800,226 770,212 C720,222 668,210 640,170 Z"/>
+<path class="sillon" d="M700,60 C720,90 700,120 730,150"/>
+<path class="sillon" d="M790,30 C780,70 810,100 790,140"/>
+<path class="sillon" d="M860,40 C850,80 880,110 860,160"/>
+<path class="sillon" d="M930,80 C905,110 935,140 915,175"/>
+<path class="sillon" d="M660,150 C700,160 740,150 780,175"/>
+<path class="sillon" d="M745,95 C760,110 760,125 750,140"/>
+<path class="cervelet" d="M840,212 C860,250 930,255 955,215 C945,195 880,200 840,212 Z"/>
+<path id="bulbe" class="tronc" d="M760,205 C775,215 800,215 812,206 C806,240 800,280 795,300 L770,300 C772,270 770,235 760,205 Z"/>
+<ellipse id="centre-bulbaire" class="centre" cx="786" cy="262" rx="20" ry="30"/>
+</g>
+<g id="retour-veineux">
+<path class="muscle" d="M95,250 C53,330 53,500 95,590 C137,500 137,330 95,250 Z"/>
+<path class="fibre" d="M95,262 C63.0,350 63.0,490 95,578"/>
+<path class="fibre" d="M95,262 C82.2,350 82.2,490 95,578"/>
+<path class="fibre" d="M95,262 C101.4,350 101.4,490 95,578"/>
+<path class="fibre" d="M95,262 C120.6,350 120.6,490 95,578"/>
+<path class="f-blanche" d="M89,400 L89,390 L67,390 L67,380 L51,400 L67,420 L67,410 L89,410 Z"/>
+<path class="f-blanche" d="M101,400 L101,390 L123,390 L123,380 L139,400 L123,420 L123,410 L101,410 Z"/>
+<path class="muscle" d="M265,250 C223,330 223,500 265,590 C307,500 307,330 265,250 Z"/>
+<path class="fibre" d="M265,262 C233.0,350 233.0,490 265,578"/>
+<path class="fibre" d="M265,262 C252.2,350 252.2,490 265,578"/>
+<path class="fibre" d="M265,262 C271.4,350 271.4,490 265,578"/>
+<path class="fibre" d="M265,262 C290.6,350 290.6,490 265,578"/>
+<path class="f-blanche" d="M259,400 L259,390 L237,390 L237,380 L221,400 L237,420 L237,410 L259,410 Z"/>
+<path class="f-blanche" d="M271,400 L271,390 L293,390 L293,380 L309,400 L293,420 L293,410 L271,410 Z"/>
+<path class="veine" d="M150,230 L210,230 L210,560 C210,575 225,585 250,600 L240,618 C215,605 200,598 192,590 L168,590 C160,598 145,605 120,618 L110,600 C135,585 150,575 150,560 Z"/>
+<path class="veine-int" d="M160,236 L200,236 L200,562 C200,580 218,592 240,604 L236,610 C212,598 196,590 190,584 L170,584 C164,590 148,598 124,610 L120,604 C142,592 160,580 160,562 Z"/>
+<path class="valvule" d="M160,330 C170,320 178,295 178,280 L176,280 C172,295 164,310 160,316 Z"/>
+<path class="valvule" d="M200,330 C190,320 182,295 182,280 L184,280 C188,295 196,310 200,316 Z"/>
+<path class="valvule" d="M160,470 C170,460 178,435 178,420 L176,420 C172,435 164,450 160,456 Z"/>
+<path class="valvule" d="M200,470 C190,460 182,435 182,420 L184,420 C188,435 196,450 200,456 Z"/>
+<path d="M180,410 L180,360" stroke="#E30613" stroke-width="6" marker-end="url(#m-rouge)"/>
+<path d="M180,290 L180,250" stroke="#E30613" stroke-width="6" marker-end="url(#m-rouge)"/>
+<path d="M135,612 L166,592" stroke="#E30613" stroke-width="6" marker-end="url(#m-rouge)"/>
+<path d="M228,612 L196,592" stroke="#E30613" stroke-width="6" marker-end="url(#m-rouge)"/>
+</g>
+<g id="coeur">
+<path class="vx-rouge" d="M505,345 C505,300 545,285 575,300 C600,312 605,340 590,360 L572,352 C582,338 578,320 562,315 C540,308 530,325 530,350 Z"/>
+<path class="vx-bleu" d="M470,330 L470,390 L495,392 L495,330 Z"/>
+<path class="vx-bleu" d="M540,372 C560,345 600,340 620,350 L615,368 C595,362 570,368 556,385 Z"/>
+<path class="oreillette" d="M418,430 C420,390 460,372 500,385 C515,400 515,430 500,450 C470,465 432,460 418,430 Z"/>
+<path class="coeur" d="M430,450 C450,400 520,380 575,390 C620,398 640,440 628,500 C615,560 560,610 520,640 C480,600 440,540 430,450 Z"/>
+<path class="sillon" style="stroke:#8E1B10" d="M540,400 C548,470 535,560 522,630"/>
+<circle id="noeud-sinusal" class="noeud" cx="430" cy="440" r="10"/>
+</g>
+<g id="voie-sanguine">
+<path class="vaisseau" d="M650,505 L752,463 C762,459 772,475 762,482 L660,524 C650,528 640,510 650,505 Z"/>
+<ellipse class="vaisseau" cx="757" cy="472" rx="7" ry="11" transform="rotate(-22 757 472)"/>
+</g>
+<g id="rein-surrenale">
+<path class="rein" d="M830,425 C880,410 925,440 920,500 C916,540 900,560 905,580 C910,605 880,620 850,605 C810,585 800,520 805,480 C808,450 812,432 830,425 Z"/>
+<path d="M905,520 C885,515 880,545 900,555" stroke="#6E3029" stroke-width="2" fill="#D9A096"/>
+<path id="glande-surrenale" class="surrenale" d="M818,432 C820,400 850,385 875,390 C900,393 915,410 915,435 C890,420 850,418 818,432 Z"/>
+<path id="medullosurrenale" class="medulla" d="M842,420 C846,408 860,402 872,403 C886,404 894,412 894,423 C878,416 858,415 842,420 Z"/>
+</g>
+<g id="arterioles">
+<g id="arteriole-autres" transform="translate(1090,525) rotate(-24)">
+<path class="arteriole" d="M-75.0,-36 L75.0,-36 A12.6,36 0 0 1 75.0,36 L-75.0,36 Z"/>
+<ellipse class="arteriole" cx="-75.0" cy="0" rx="12.6" ry="36"/>
+<ellipse class="lumiere" cx="-75.0" cy="0" rx="7.2" ry="19.8"/>
+<path class="anneau" d="M-29,-36 C-29,-14.4 -11,-14.4 -11,-36 Z"/>
+<path class="anneau" d="M21,-36 C21,-14.4 39,-14.4 39,-36 Z"/>
+<path class="anneau" d="M-49,36 C-49,14.4 -31,14.4 -31,36 Z"/>
+<path class="anneau" d="M1,36 C1,14.4 19,14.4 19,36 Z"/>
+<path class="anneau" d="M46,36 C46,14.4 64,14.4 64,36 Z"/>
+</g>
+<g id="arteriole-muscles" transform="translate(1295,512) rotate(-24)">
+<path class="arteriole" d="M-85.0,-46 L85.0,-46 A16.099999999999998,46 0 0 1 85.0,46 L-85.0,46 Z"/>
+<ellipse class="arteriole" cx="-85.0" cy="0" rx="16.099999999999998" ry="46"/>
+<ellipse class="lumiere" cx="-85.0" cy="0" rx="9.200000000000001" ry="25.3"/>
+<path class="anneau" d="M-39,-46 C-39,-18.400000000000002 -21,-18.400000000000002 -21,-46 Z"/>
+<path class="anneau" d="M16,-46 C16,-18.400000000000002 34,-18.400000000000002 34,-46 Z"/>
+<path class="anneau" d="M-59,46 C-59,18.400000000000002 -41,18.400000000000002 -41,46 Z"/>
+<path class="anneau" d="M-9,46 C-9,18.400000000000002 9,18.400000000000002 9,46 Z"/>
+<path class="anneau" d="M41,46 C41,18.400000000000002 59,18.400000000000002 59,46 Z"/>
+</g>
+<g id="arteriole-coronaires" transform="translate(1530,500) rotate(-24)">
+<path class="arteriole" d="M-85.0,-40 L85.0,-40 A14.0,40 0 0 1 85.0,40 L-85.0,40 Z"/>
+<ellipse class="arteriole" cx="-85.0" cy="0" rx="14.0" ry="40"/>
+<ellipse class="lumiere" cx="-85.0" cy="0" rx="8.0" ry="22.0"/>
+<path class="anneau" d="M-39,-40 C-39,-16.0 -21,-16.0 -21,-40 Z"/>
+<path class="anneau" d="M16,-40 C16,-16.0 34,-16.0 34,-40 Z"/>
+<path class="anneau" d="M-59,40 C-59,16.0 -41,16.0 -41,40 Z"/>
+<path class="anneau" d="M-9,40 C-9,16.0 9,16.0 9,40 Z"/>
+<path class="anneau" d="M36,40 C36,16.0 54,16.0 54,40 Z"/>
+</g>
+</g>
+<g id="voies">
+<path class="n-ach" d="M772,250 C640,232 470,236 400,250 C372,256 372,280 372,320 L372,410 C372,428 395,438 414,440" marker-end="url(#m-ach)"/>
+<path class="n-na" d="M790,270 C700,312 560,318 470,318 C445,320 440,340 440,360 L440,418" marker-end="url(#m-na)"/>
+<path class="n-na" d="M790,288 C770,330 815,380 852,408" marker-end="url(#m-na)"/>
+<path class="n-na" d="M800,262 C900,270 1060,282 1090,300 C1120,318 1110,400 1107,484" marker-end="url(#m-na)"/>
+<path class="n-na" d="M1090,300 C1180,310 1240,380 1255,488" marker-end="url(#m-na)"/>
+<path class="n-na" d="M1090,300 C1250,262 1480,258 1541,458" marker-end="url(#m-na)"/>
+<path class="n-a" d="M852,418 C760,430 640,440 620,460 C590,490 500,470 444,444" marker-end="url(#m-a)"/>
+<path class="n-a" d="M880,412 C960,415 1040,440 1062,503" marker-end="url(#m-a)"/>
+</g>
+<g id="fleches">
+<path class="f-noire" d="M478.9,100.9 L680.1,126.6 L678.5,139.5 L715.0,122.0 L684.1,95.9 L682.4,108.8 L481.1,83.1 Z"/>
+<path class="f-noire" d="M526.9,658.9 L557.3,723.1 L545.6,728.7 L580.0,750.0 L585.3,709.9 L573.6,715.4 L543.1,651.1 Z"/>
+<path class="f-noire" d="M173.0,785.0 L173.0,816.0 L164.0,816.0 L180.0,840.0 L196.0,816.0 L187.0,816.0 L187.0,785.0 Z"/>
+<path class="f-noire" d="M235.0,882.0 L319.0,882.0 L319.0,891.0 L345.0,875.0 L319.0,859.0 L319.0,868.0 L235.0,868.0 Z"/>
+<path fill="#E30613" d="M1033,712 L1047,712 L1047,740 L1056,740 L1040,756 L1024,740 L1033,740 Z"/>
+<path fill="#E30613" d="M1033,800 L1047,800 L1047,828 L1056,828 L1040,844 L1024,828 L1033,828 Z"/>
+<path fill="#2E9E3C" d="M1268,712 L1282,712 L1282,740 L1291,740 L1275,756 L1259,740 L1268,740 Z"/>
+<path fill="#2E9E3C" d="M1268,800 L1282,800 L1282,828 L1291,828 L1275,844 L1259,828 L1268,828 Z"/>
+<path fill="#2E9E3C" d="M1503,712 L1517,712 L1517,740 L1526,740 L1510,756 L1494,740 L1503,740 Z"/>
+<path fill="#2E9E3C" d="M1503,800 L1517,800 L1517,828 L1526,828 L1510,844 L1494,828 L1503,828 Z"/>
+</g>
+<g id="legendes">
+<text x="420" y="100" class="txt b" text-anchor="end">Effort</text>
+<text x="800" y="82" class="txt b" text-anchor="middle">Commande</text>
+<text x="800" y="106" class="txt b" text-anchor="middle">centrale</text>
+<text x="440" y="146" class="txt b" text-anchor="end">Centre cardiaque bulbaire</text>
+<line class="appel" x1="445" y1="140" x2="768" y2="258"/><circle cx="768" cy="258" r="3" fill="#222"/>
+<text x="440" y="182" class="txt b" text-anchor="end">Voies nerveuses parasympathiques</text>
+<line class="appel" x1="445" y1="176" x2="640" y2="236"/><circle cx="640" cy="236" r="3" fill="#222"/>
+<text x="1180" y="230" class="txt b" text-anchor="start">Voies nerveuses sympathiques</text>
+<line class="appel" x1="1176" y1="224" x2="1010" y2="280"/><circle cx="1010" cy="280" r="3" fill="#222"/>
+<text x="318" y="530" class="txt b" text-anchor="start">Nœud</text>
+<text x="318" y="554" class="txt b" text-anchor="start">sinusal</text>
+<line class="appel" x1="350" y1="512" x2="424" y2="446"/><circle cx="424" cy="446" r="3" fill="#222"/>
+<text x="420" y="650" class="txt b" text-anchor="end">Cœur</text>
+<line class="appel" x1="424" y1="644" x2="470" y2="590"/><circle cx="470" cy="590" r="3" fill="#222"/>
+<text x="700" y="548" class="txt b" text-anchor="middle">Voie sanguine</text>
+<text x="700" y="574" class="txt a" text-anchor="middle">(communication</text>
+<text x="700" y="598" class="txt a" text-anchor="middle">hormonale)</text>
+<text x="940" y="300" class="txt b" text-anchor="middle">Glande surrénale</text>
+<line class="appel" x1="930" y1="306" x2="905" y2="405"/><circle cx="905" cy="405" r="3" fill="#222"/>
+<text x="762" y="412" class="txt b" text-anchor="end">Médullosurrénale</text>
+<line class="appel" x1="766" y1="406" x2="850" y2="415"/><circle cx="850" cy="415" r="3" fill="#222"/>
+<text x="860" y="505" class="txt b" text-anchor="middle">Rein</text>
+<text x="962" y="362" class="txt b" text-anchor="start">Autres</text>
+<text x="962" y="386" class="txt b" text-anchor="start">artérioles</text>
+<text x="962" y="410" class="txt b" text-anchor="start">(viscérales,…)</text>
+<text x="1330" y="316" class="txt b" text-anchor="middle">Artérioles des</text>
+<text x="1330" y="340" class="txt b" text-anchor="middle">muscles striés</text>
+<text x="1330" y="364" class="txt b" text-anchor="middle">squelettiques en</text>
+<text x="1330" y="388" class="txt b" text-anchor="middle">activité</text>
+<text x="1560" y="318" class="txt b" text-anchor="middle">Artérioles</text>
+<text x="1560" y="342" class="txt b" text-anchor="middle">coronaires</text>
+<text x="1588" y="572" class="txt b" text-anchor="start">Cellule</text>
+<text x="1588" y="596" class="txt b" text-anchor="start">musculaire</text>
+<text x="1588" y="620" class="txt b" text-anchor="start">lisse</text>
+<line class="appel" x1="1610" y1="552" x2="1590" y2="488"/><circle cx="1590" cy="488" r="3" fill="#222"/>
+<text x="1040" y="640" class="txt b" text-anchor="middle">Récepteur</text>
+<text x="1040" y="664" class="txt b" text-anchor="middle">α-adrénergique</text>
+<text x="1275" y="610" class="txt b" text-anchor="middle">Récepteur</text>
+<text x="1275" y="634" class="txt b" text-anchor="middle">α-adrénergique +</text>
+<text x="1275" y="658" class="txt b" text-anchor="middle">β2-adrénergique</text>
+<text x="1275" y="682" class="txt b" text-anchor="middle">+ facteurs locaux</text>
+<text x="1510" y="640" class="txt b" text-anchor="middle">Récepteur</text>
+<text x="1510" y="664" class="txt b" text-anchor="middle">β2-adrénergique</text>
+<path class="accolade" d="M915,908 L915,918 L1395,918 L1395,908 M1155,918 L1155,928"/>
+<text x="1155" y="952" class="txt b" text-anchor="middle">Redistribution du débit</text>
+<text x="1155" y="976" class="txt b" text-anchor="middle">sanguin vers les muscles</text>
+<text x="1155" y="1000" class="txt b" text-anchor="middle">en activité</text>
+<path class="accolade" d="M1415,908 L1415,918 L1610,918 L1610,908 M1512,918 L1512,928"/>
+<text x="1512" y="952" class="txt b" text-anchor="middle">Maintien</text>
+<text x="1512" y="976" class="txt b" text-anchor="middle">activité</text>
+<text x="1512" y="1000" class="txt b" text-anchor="middle">cardiaque</text>
+<text x="40" y="224" class="txt b" text-anchor="start">Veine</text>
+<line class="appel" x1="70" y1="230" x2="156" y2="262"/><circle cx="156" cy="262" r="3" fill="#222"/>
+<text x="215" y="224" class="txt b" text-anchor="start">Valvules</text>
+<line class="appel" x1="240" y1="230" x2="186" y2="300"/><circle cx="186" cy="300" r="3" fill="#222"/>
+<text x="20" y="640" class="txt b" text-anchor="start">Muscles</text>
+<line class="appel" x1="60" y1="622" x2="82" y2="560"/><circle cx="82" cy="560" r="3" fill="#222"/>
+<text x="40" y="690" class="txt b" text-anchor="start">Activité musculaire</text>
+<text x="40" y="716" class="txt b" text-anchor="start">➡ Pompe du muscle</text>
+<text x="64" y="740" class="txt b" text-anchor="start">squelettique</text>
+<text x="40" y="764" class="txt b" text-anchor="start">➡ Pompe respiratoire</text>
+<text x="290" y="822" class="txt b" text-anchor="middle">Loi de</text>
+<text x="290" y="846" class="txt b" text-anchor="middle">Starling</text>
+<path class="accolade" d="M350,908 L350,918 L740,918 L740,908 M545,918 L545,928"/>
+<text x="545" y="980" class="txt b" text-anchor="middle">Dc = Ves × Fc</text>
+<g class="legende" data-n="1" data-terme="↘ Fréquence des potentiels d'action">
+<circle cx="440" cy="275" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="440" y="281" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+</g>
+<g class="legende" data-n="2" data-terme="↗ Fréquence des potentiels d'action">
+<circle cx="665" cy="350" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="665" y="356" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">2</text>
+</g>
+<g class="legende" data-n="3" data-terme="Acétylcholine">
+<circle cx="346" cy="463" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="346" y="469" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">3</text>
+</g>
+<g class="legende" data-n="4" data-terme="Noradrénaline">
+<circle cx="474" cy="470" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="474" y="476" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<circle cx="1140" cy="423" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1140" y="429" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<circle cx="1218" cy="423" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1218" y="429" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<circle cx="1510" cy="423" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1510" y="429" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+</g>
+<g class="legende" data-n="5" data-terme="Adrénaline">
+<circle cx="1003" cy="452" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1003" y="458" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+</g>
+<g class="legende" data-n="6" data-terme="Vasoconstriction">
+<circle cx="1040" cy="777" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1040" y="783" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">6</text>
+</g>
+<g class="legende" data-n="7" data-terme="Vasodilatation">
+<circle cx="1275" cy="777" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1275" y="783" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">7</text>
+<circle cx="1510" cy="777" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1510" y="783" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">7</text>
+</g>
+<g class="legende" data-n="8" data-terme="↘ Débit sanguin local">
+<circle cx="1040" cy="876" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1040" y="882" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">8</text>
+</g>
+<g class="legende" data-n="9" data-terme="↗ Débit sanguin local">
+<circle cx="1275" cy="876" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1275" y="882" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">9</text>
+<circle cx="1510" cy="876" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1510" y="882" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">9</text>
+</g>
+<g class="legende" data-n="10" data-terme="↗ Retour veineux">
+<circle cx="180" cy="870" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="180" y="876" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">10</text>
+</g>
+<g class="legende" data-n="11" data-terme="↗ Fréquence cardiaque">
+<circle cx="610" cy="840" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="610" y="846" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">11</text>
+</g>
+<g class="legende" data-n="12" data-terme="↗ Volume d'éjection systolique">
+<circle cx="405" cy="845" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="405" y="851" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">12</text>
+</g>
+<g class="legende" data-n="13" data-terme="↗ Débit cardiaque">
+<circle cx="545" cy="946" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="545" y="952" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">13</text>
+</g>
+</g>
+</svg>
