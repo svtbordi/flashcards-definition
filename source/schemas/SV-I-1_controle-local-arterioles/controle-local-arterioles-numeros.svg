@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Effet des voies nerveuses, hormonales et paracrines sur les artérioles</title>
+<style>
+  .txt{font-size:17px;fill:#222}
+  .b{font-weight:bold}
+  .vert{fill:#1E8A3C}.rouge{fill:#D7262B}.orange{fill:#EE8A1E}
+  .cellule{fill:#FCEFC4;stroke:#D7262B;stroke-width:1.8}
+  .noyau{fill:#9E9E9E;stroke:#777;stroke-width:1}
+  .hematie{fill:#E9967A;stroke:#7a3a28;stroke-width:1.4}
+  .adre{fill:#9ACD5A;stroke:#5E8F25;stroke-width:1}
+  .recepteur{fill:#6CBF7B;stroke:#1E6B30;stroke-width:1.6}
+  .alpha{fill:#9DB9E3;stroke:#2F4F86;stroke-width:1.6}
+  .na{fill:#1E8A3C;stroke:#0F4F20;stroke-width:1}
+  .chemo{fill:#D7262B;stroke:#7A1013;stroke-width:1.4}
+  .capillaire{fill:#FFF8F2;stroke:#D7262B;stroke-width:2}
+  .strie{fill:#FDF7DF;stroke:#B9A25A;stroke-width:1.6}
+  .striation{stroke:#2EA043;stroke-width:3}
+  .mito{fill:#C9A6D8;stroke:#7B3F98;stroke-width:1.8}
+  .appel{stroke:#222;stroke-width:1.2;fill:none}
+  .accolade{stroke:#222;stroke-width:1.4;fill:none}
+  .f-noir{stroke:#222;stroke-width:4;fill:none}
+  .f-rouge{stroke:#D7262B;stroke-width:2.4;fill:none}
+  .f-vert{stroke:#9ACD5A;stroke-width:2.6;fill:none}
+  .f-orange{stroke:#EE8A1E;stroke-width:2.6;fill:none}
+  .cadre{stroke:#D7262B;stroke-width:1.3;fill:none}
+</style>
+<defs>
+<marker id="m-noir" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#222"/></marker>
+<marker id="m-rouge" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D7262B"/></marker>
+<marker id="m-vert" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#9ACD5A"/></marker>
+<marker id="m-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#EE8A1E"/></marker>
+</defs>
+<g id="titre"><text x="16" y="30" class="txt b" font-size="19">• Effet des voies nerveuses, hormonales et paracrines sur les artérioles</text></g>
+<g id="tuniques">
+<path class="accolade" d="M50,90 L50,80 L740,80 L740,90"/><text x="432" y="72" class="txt" text-anchor="middle">Artériole</text>
+<path class="accolade" d="M50,108 L50,98 L322,98 L322,108"/><text x="186.0" y="126" class="txt" text-anchor="middle">Intima</text>
+<path class="accolade" d="M330,108 L330,98 L605,98 L605,108"/><text x="467.5" y="126" class="txt" text-anchor="middle">Média</text>
+<path class="accolade" d="M613,108 L613,98 L740,98 L740,108"/><text x="676.5" y="126" class="txt" text-anchor="middle">Adventice</text>
+</g>
+<g id="paroi">
+<path id="endothelium" class="cellule" d="M75,205 A394.5,394.5 0 0 1 405,712 A473.8,473.8 0 0 0 75,205 Z"/>
+<ellipse class="noyau" cx="333" cy="370" rx="6" ry="15" transform="rotate(-20 333 370)"/>
+<path id="myocyte-lisse" class="cellule" d="M165,188 A305.0,305.0 0 0 1 470,712 A541.6,541.6 0 0 0 165,188 Z"/>
+<ellipse class="noyau" cx="420" cy="300" rx="9" ry="16" transform="rotate(-30 420 300)"/>
+</g>
+<g id="lumiere">
+<path class="hematie" transform="translate(180,345) rotate(40)" d="M-22,-9 C-12,-15 -6,-4 0,-4 C6,-4 12,-15 22,-9 C30,-3 30,3 22,9 C12,15 6,4 0,4 C-6,4 -12,15 -22,9 C-30,3 -30,-3 -22,-9 Z"/>
+<path class="hematie" transform="translate(232,428) rotate(55)" d="M-22,-9 C-12,-15 -6,-4 0,-4 C6,-4 12,-15 22,-9 C30,-3 30,3 22,9 C12,15 6,4 0,4 C-6,4 -12,15 -22,9 C-30,3 -30,-3 -22,-9 Z"/>
+<path class="hematie" transform="translate(282,505) rotate(75)" d="M-22,-9 C-12,-15 -6,-4 0,-4 C6,-4 12,-15 22,-9 C30,-3 30,3 22,9 C12,15 6,4 0,4 C-6,4 -12,15 -22,9 C-30,3 -30,-3 -22,-9 Z"/>
+<path class="hematie" transform="translate(205,625) rotate(85)" d="M-22,-9 C-12,-15 -6,-4 0,-4 C6,-4 12,-15 22,-9 C30,-3 30,3 22,9 C12,15 6,4 0,4 C-6,4 -12,15 -22,9 C-30,3 -30,-3 -22,-9 Z"/>
+<path class="hematie" transform="translate(335,545) rotate(85)" d="M-22,-9 C-12,-15 -6,-4 0,-4 C6,-4 12,-15 22,-9 C30,-3 30,3 22,9 C12,15 6,4 0,4 C-6,4 -12,15 -22,9 C-30,3 -30,-3 -22,-9 Z"/>
+<circle class="adre" cx="152" cy="398" r="5"/>
+<circle class="adre" cx="262" cy="300" r="5"/>
+<circle class="adre" cx="275" cy="395" r="5"/>
+<circle class="adre" cx="248" cy="528" r="5"/>
+</g>
+<g id="adventice">
+<path id="neurone" class="cellule" d="M532,140 C536,180 528,205 515,222 C496,232 500,262 528,264 C556,266 566,236 552,220 C548,200 556,175 560,140 Z"/>
+<circle cx="530" cy="244" r="9" fill="#fff" stroke="#1E8A3C" stroke-width="1.6"/><circle cx="530" cy="244" r="4" class="na"/>
+</g>
+<g id="recepteurs">
+<g id="recepteur-alpha1" transform="translate(533,284) rotate(53)"><path class="alpha" d="M-12,-11 L-5,-11 A5,5 0 0 0 5,-11 L12,-11 L12,11 L-12,11 Z"/><circle class="na" cx="0" cy="-12" r="5"/></g>
+<g id="recepteur-beta2-1" transform="translate(346,314) rotate(229)"><path class="recepteur" d="M-12,-11 L-5,-11 A5,5 0 0 0 5,-11 L12,-11 L12,11 L-12,11 Z"/><circle class="adre" cx="0" cy="-12" r="5"/></g>
+<g id="recepteur-beta2-2" transform="translate(381,360) rotate(235)"><path class="recepteur" d="M-12,-11 L-5,-11 A5,5 0 0 0 5,-11 L12,-11 L12,11 L-12,11 Z"/><circle class="adre" cx="0" cy="-12" r="5"/></g>
+<rect id="chemorecepteur" class="chemo" x="573" y="400" width="30" height="20" rx="2" transform="rotate(79 588 410)"/>
+</g>
+<g id="muscle-strie">
+<path class="strie" d="M880,150 C842,320 842,540 880,745 L1095,745 L1095,150 Z"/>
+<line class="striation" x1="905" y1="175" x2="905" y2="201"/>
+<line class="striation" x1="914" y1="227" x2="914" y2="253"/>
+<line class="striation" x1="905" y1="279" x2="905" y2="305"/>
+<line class="striation" x1="914" y1="331" x2="914" y2="357"/>
+<line class="striation" x1="905" y1="383" x2="905" y2="409"/>
+<line class="striation" x1="914" y1="435" x2="914" y2="461"/>
+<line class="striation" x1="905" y1="487" x2="905" y2="513"/>
+<line class="striation" x1="914" y1="539" x2="914" y2="565"/>
+<line class="striation" x1="905" y1="591" x2="905" y2="617"/>
+<line class="striation" x1="914" y1="643" x2="914" y2="669"/>
+<line class="striation" x1="905" y1="695" x2="905" y2="721"/>
+<line class="striation" x1="943" y1="175" x2="943" y2="201"/>
+<line class="striation" x1="952" y1="227" x2="952" y2="253"/>
+<line class="striation" x1="943" y1="279" x2="943" y2="305"/>
+<line class="striation" x1="952" y1="331" x2="952" y2="357"/>
+<line class="striation" x1="943" y1="383" x2="943" y2="409"/>
+<line class="striation" x1="952" y1="435" x2="952" y2="461"/>
+<line class="striation" x1="943" y1="487" x2="943" y2="513"/>
+<line class="striation" x1="952" y1="539" x2="952" y2="565"/>
+<line class="striation" x1="943" y1="591" x2="943" y2="617"/>
+<line class="striation" x1="952" y1="643" x2="952" y2="669"/>
+<line class="striation" x1="943" y1="695" x2="943" y2="721"/>
+<line class="striation" x1="981" y1="175" x2="981" y2="201"/>
+<line class="striation" x1="990" y1="227" x2="990" y2="253"/>
+<line class="striation" x1="981" y1="279" x2="981" y2="305"/>
+<line class="striation" x1="990" y1="331" x2="990" y2="357"/>
+<line class="striation" x1="981" y1="383" x2="981" y2="409"/>
+<line class="striation" x1="990" y1="435" x2="990" y2="461"/>
+<line class="striation" x1="981" y1="487" x2="981" y2="513"/>
+<line class="striation" x1="990" y1="539" x2="990" y2="565"/>
+<line class="striation" x1="981" y1="591" x2="981" y2="617"/>
+<line class="striation" x1="990" y1="643" x2="990" y2="669"/>
+<line class="striation" x1="981" y1="695" x2="981" y2="721"/>
+<line class="striation" x1="1019" y1="175" x2="1019" y2="201"/>
+<line class="striation" x1="1028" y1="227" x2="1028" y2="253"/>
+<line class="striation" x1="1019" y1="279" x2="1019" y2="305"/>
+<line class="striation" x1="1028" y1="331" x2="1028" y2="357"/>
+<line class="striation" x1="1019" y1="383" x2="1019" y2="409"/>
+<line class="striation" x1="1028" y1="435" x2="1028" y2="461"/>
+<line class="striation" x1="1019" y1="487" x2="1019" y2="513"/>
+<line class="striation" x1="1028" y1="539" x2="1028" y2="565"/>
+<line class="striation" x1="1019" y1="591" x2="1019" y2="617"/>
+<line class="striation" x1="1028" y1="643" x2="1028" y2="669"/>
+<line class="striation" x1="1019" y1="695" x2="1019" y2="721"/>
+<line class="striation" x1="1057" y1="175" x2="1057" y2="201"/>
+<line class="striation" x1="1066" y1="227" x2="1066" y2="253"/>
+<line class="striation" x1="1057" y1="279" x2="1057" y2="305"/>
+<line class="striation" x1="1066" y1="331" x2="1066" y2="357"/>
+<line class="striation" x1="1057" y1="383" x2="1057" y2="409"/>
+<line class="striation" x1="1066" y1="435" x2="1066" y2="461"/>
+<line class="striation" x1="1057" y1="487" x2="1057" y2="513"/>
+<line class="striation" x1="1066" y1="539" x2="1066" y2="565"/>
+<line class="striation" x1="1057" y1="591" x2="1057" y2="617"/>
+<line class="striation" x1="1066" y1="643" x2="1066" y2="669"/>
+<line class="striation" x1="1057" y1="695" x2="1057" y2="721"/>
+<ellipse class="noyau" cx="870" cy="240" rx="7" ry="18"/>
+<ellipse class="noyau" cx="866" cy="620" rx="7" ry="18"/>
+<g id="capillaire"><circle class="capillaire" cx="812" cy="232" r="30"/><circle cx="812" cy="232" r="23" fill="none" stroke="#D7262B" stroke-width="1"/><path class="hematie" transform="translate(812,232) rotate(-35) scale(0.55)" d="M-22,-9 C-12,-15 -6,-4 0,-4 C6,-4 12,-15 22,-9 C30,-3 30,3 22,9 C12,15 6,4 0,4 C-6,4 -12,15 -22,9 C-30,3 -30,-3 -22,-9 Z"/></g>
+<g id="mitochondrie"><ellipse class="mito" cx="884" cy="400" rx="24" ry="42"/><path d="M884,366 C896,366 900,374 900,382 L878,386 L878,391 L900,393 L900,403 L878,405 L878,410 L900,412 L900,418 C900,428 894,434 884,434 C874,434 868,428 868,420 L890,416 L890,411 L868,409 L868,399 L890,397 L890,392 L868,390 L868,382 C868,374 872,366 884,366 Z" fill="#E6D3EE" stroke="#7B3F98" stroke-width="1.6" stroke-linejoin="round"/></g>
+</g>
+<g id="fleches">
+<path class="f-noir" style="stroke:#1E8A3C" stroke-width="2.4" d="M532,258 L537,266"/><path transform="translate(539,270) rotate(60)" d="M2,0 L-10,-6 L-10,6 Z" fill="#1E8A3C"/>
+<path class="f-vert" d="M268,302 C295,298 315,302 330,308" marker-end="url(#m-vert)"/>
+<path class="f-vert" d="M281,396 C310,392 340,380 362,368" marker-end="url(#m-vert)"/>
+<path class="f-noir" stroke-width="2.4" d="M524,292 L500,310" marker-end="url(#m-noir)"/>
+<path d="M392,382 L404,374 L432,412 L441,405 L444,444 L408,430 L418,423 Z" fill="#222"/>
+<path class="f-noir" d="M462,492 L462,680" marker-end="url(#m-noir)"/>
+<path class="f-rouge" d="M578,424 C552,444 536,454 518,462" marker-end="url(#m-rouge)"/>
+<path class="f-rouge" d="M858,392 C800,372 760,385 745,412" marker-end="url(#m-rouge)"/>
+<path class="f-rouge" d="M860,470 C820,472 795,478 772,488" marker-end="url(#m-rouge)"/>
+<path class="f-rouge" d="M860,548 C842,546 828,538 818,526" marker-end="url(#m-rouge)"/>
+<path class="f-rouge" d="M660,420 C635,418 618,414 604,412" marker-end="url(#m-rouge)"/>
+<path id="fleche-NO" class="f-orange" d="M416,604 C440,585 475,545 500,488" marker-end="url(#m-orange)"/>
+</g>
+<g id="legendes">
+<g class="legende" data-n="1" data-terme="Endothélium">
+<line class="appel" x1="312" y1="686" x2="414" y2="648"/><circle cx="414" cy="648" r="2.6" fill="#222"/>
+<circle cx="312" cy="686" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="312" y="691" class="txt b" font-size="15" text-anchor="middle">1</text>
+</g>
+<g class="legende" data-n="2" data-terme="Cellule musculaire lisse">
+<line class="appel" x1="115" y1="280" x2="296" y2="226"/><circle cx="296" cy="226" r="2.6" fill="#222"/>
+<circle cx="115" cy="280" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="115" y="285" class="txt b" font-size="15" text-anchor="middle">2</text>
+</g>
+<g class="legende" data-n="3" data-terme="Neurone sympathique">
+<line class="appel" x1="592" y1="164" x2="556" y2="178"/><circle cx="556" cy="178" r="2.6" fill="#222"/>
+<circle cx="592" cy="164" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="592" y="169" class="txt b" font-size="15" text-anchor="middle">3</text>
+</g>
+<g class="legende" data-n="4" data-terme="Adrénaline">
+<line class="appel" x1="170" y1="440" x2="272" y2="393"/><circle cx="272" cy="393" r="2.6" fill="#222"/>
+<circle cx="170" cy="440" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="170" y="445" class="txt b" font-size="15" text-anchor="middle">4</text>
+</g>
+<g class="legende" data-n="5" data-terme="Noradrénaline">
+<line class="appel" x1="597" y1="236" x2="534" y2="246"/><circle cx="534" cy="246" r="2.6" fill="#222"/>
+<circle cx="597" cy="236" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="597" y="241" class="txt b" font-size="15" text-anchor="middle">5</text>
+</g>
+<g class="legende" data-n="6" data-terme="NO">
+<circle cx="385" cy="604" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="385" y="609" class="txt b" font-size="15" text-anchor="middle">6</text>
+</g>
+<g class="legende" data-n="7" data-terme="Récepteur β2-adrénergique">
+<line class="appel" x1="268" y1="168" x2="348" y2="312"/><circle cx="348" cy="312" r="2.6" fill="#222"/>
+<circle cx="268" cy="168" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="268" y="173" class="txt b" font-size="15" text-anchor="middle">7</text>
+</g>
+<g class="legende" data-n="8" data-terme="Récepteur α1-adrénergique">
+<line class="appel" x1="432" y1="166" x2="528" y2="282"/><circle cx="528" cy="282" r="2.6" fill="#222"/>
+<circle cx="432" cy="166" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="432" y="171" class="txt b" font-size="15" text-anchor="middle">8</text>
+</g>
+<g class="legende" data-n="9" data-terme="Contraction">
+<circle cx="470" cy="334" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="470" y="339" class="txt b" font-size="15" text-anchor="middle">9</text>
+</g>
+<g class="legende" data-n="10" data-terme="Relaxation">
+<circle cx="470" cy="470" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="470" y="475" class="txt b" font-size="15" text-anchor="middle">10</text>
+</g>
+<g class="legende" data-n="11" data-terme="Vasodilatation locale">
+<circle cx="450" cy="729" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="450" y="734" class="txt b" font-size="15" text-anchor="middle">11</text>
+</g>
+<g class="legende" data-n="12" data-terme="↘ PO₂">
+<circle cx="708" cy="426" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="708" y="431" class="txt b" font-size="15" text-anchor="middle">12</text>
+</g>
+<g class="legende" data-n="13" data-terme="↗ PCO₂">
+<circle cx="748" cy="456" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="748" y="461" class="txt b" font-size="15" text-anchor="middle">13</text>
+</g>
+<g class="legende" data-n="14" data-terme="↘ pH">
+<circle cx="838" cy="484" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="838" y="489" class="txt b" font-size="15" text-anchor="middle">14</text>
+</g>
+<g class="legende" data-n="16" data-terme="Érythrocytes">
+<line class="appel" x1="95" y1="572" x2="196" y2="612"/><circle cx="196" cy="612" r="2.6" fill="#222"/>
+<line class="appel" x1="95" y1="572" x2="268" y2="497"/><circle cx="268" cy="497" r="2.6" fill="#222"/>
+<circle cx="95" cy="572" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="95" y="577" class="txt b" font-size="15" text-anchor="middle">16</text>
+</g>
+<g class="legende" data-n="15" data-terme="Hyperhémie active">
+<circle cx="745" cy="606" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="745" y="611" class="txt b" font-size="15" text-anchor="middle">15</text>
+</g>
+<text x="505" y="366" class="txt b" text-anchor="middle">Transduction</text>
+<text x="505" y="386" class="txt b" text-anchor="middle">du signal</text>
+<text x="774" y="282" class="txt b" text-anchor="end">Capillaire</text>
+<text x="774" y="302" class="txt b" text-anchor="end">sanguin</text>
+<line class="appel" x1="776" y1="276" x2="790" y2="252"/><circle cx="790" cy="252" r="2.6" fill="#222"/>
+<text x="626" y="372" class="txt b" text-anchor="start">« Chémorécepteur »</text>
+<line class="appel" x1="630" y1="377" x2="588" y2="404"/><circle cx="588" cy="404" r="2.6" fill="#222"/>
+<text x="610" y="446" class="txt b rouge" text-anchor="start">+</text>
+<text x="690" y="498" class="txt rouge" text-anchor="start">↗ Acides</text>
+<text x="690" y="519" class="txt rouge" text-anchor="start">(lactique…)</text>
+<path class="accolade" style="stroke:#D7262B" d="M792,448 Q802,448 802,466 Q802,484 814,484 Q802,484 802,502 Q802,520 792,520"/>
+<path class="cadre" d="M676,414 L676,532 L850,532"/>
+<text x="745" y="565" class="txt b rouge" text-anchor="middle">Facteurs métaboliques</text>
+<text x="745" y="585" class="txt b rouge" text-anchor="middle">locaux</text>
+<text x="838" y="322" class="txt b rouge" text-anchor="end">O₂</text>
+<path class="f-rouge" d="M828,260 C846,290 858,320 866,352" marker-end="url(#m-rouge)"/>
+<text x="985" y="110" class="txt b" text-anchor="middle">Cellule musculaire</text>
+<text x="985" y="130" class="txt b" text-anchor="middle">striée squelettique</text>
+<line class="appel" x1="985" y1="138" x2="960" y2="200"/><circle cx="960" cy="200" r="2.6" fill="#222"/>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5YWUzNTBiYS1lYjBkLTQ4ZWMtODk2MC02YWM4NGEzMzRkOTgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGsDOjfL77H43w6jfRokGfcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowOGUzNWUzZC02YmZkLTRjNDctOTYyNy00MjQ0MDE0ZjAxMDJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoBtCNrn77WykrnQeyFpmuPQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggEYBJgGNkt3YMy+xekpaqcBcDF/2Se0iTPwXZV3i6cTWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIV9ZJoUXikiUdJp0uF3YbMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPn9NiI7slH2GXjDu9jNVvycXQLrsvh48ZqD0f7ye+9pZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUNYZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjlhZTM1MGJhLWViMGQtNDhlYy04OTYwLTZhYzg0YTMzNGQ5OC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRiMTJkYWI5LWUxMmEtNDlmNi05ZmYwLTBjMmI2MGI1ODRkZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCARgEmAY2S3dgzL7F6SlqpwFwMX/ZJ7SJM/BdlXeLpxNaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggjC40w5BHNbr4wHwlnpEjP6b4tBpQLTTJc9JeYxdPSoCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggMKFA+BUPfa6e6DrY/R09Nt0ZLxsdy5zCjsWBktqU2Xp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHGStURWKIVd2aa5MHjSV9TVbvfJtjeLMU8EYEdYAkU9b/Wv3r42IUl7WH4zj2bE6JkyenAZB2KYwZMa0c+6sV8=</c2pa:manifest></metadata></svg>
