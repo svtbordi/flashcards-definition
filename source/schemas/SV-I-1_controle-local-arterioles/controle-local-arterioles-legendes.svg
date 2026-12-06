@@ -173,9 +173,9 @@
 <text x="268" y="180" class="txt b vert" text-anchor="middle">β2-adrénergique</text>
 <line class="appel" x1="300" y1="184" x2="348" y2="312"/><circle cx="348" cy="312" r="2.6" fill="#222"/>
 </g>
-<g class="legende" data-n="8" data-terme="Récepteur α1-adrénergique">
+<g class="legende" data-n="8" data-terme="Récepteur α-adrénergique">
 <text x="432" y="158" class="txt b" text-anchor="middle">Récepteur</text>
-<text x="432" y="178" class="txt b" text-anchor="middle">α1-adrénergique</text>
+<text x="432" y="178" class="txt b" text-anchor="middle">α-adrénergique</text>
 <line class="appel" x1="450" y1="182" x2="528" y2="282"/><circle cx="528" cy="282" r="2.6" fill="#222"/>
 </g>
 <g class="legende" data-n="9" data-terme="Contraction">

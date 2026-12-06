@@ -168,7 +168,7 @@
 <line class="appel" x1="268" y1="168" x2="348" y2="312"/><circle cx="348" cy="312" r="2.6" fill="#222"/>
 <circle cx="268" cy="168" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="268" y="173" class="txt b" font-size="15" text-anchor="middle">7</text>
 </g>
-<g class="legende" data-n="8" data-terme="Récepteur α1-adrénergique">
+<g class="legende" data-n="8" data-terme="Récepteur α-adrénergique">
 <line class="appel" x1="432" y1="166" x2="528" y2="282"/><circle cx="528" cy="282" r="2.6" fill="#222"/>
 <circle cx="432" cy="166" r="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="432" y="171" class="txt b" font-size="15" text-anchor="middle">8</text>
 </g>
