@@ -472,12 +472,14 @@
 <g id="echanges">
 <line x1="585.0" y1="930.0" x2="595.0" y2="630.0" stroke="#D62828" stroke-width="7" marker-end="url(#mR)"/>
 <line x1="650.0" y1="630.0" x2="662.0" y2="920.0" stroke="#1D5FC4" stroke-width="7" marker-end="url(#mB)"/>
-<path d="M520,905 L560,905 L540,720 Z" fill="#D62828" fill-opacity="0.25" stroke="#D62828" stroke-width="2.4"/>
-<path d="M695,720 L735,720 L715,905 Z" fill="#1D5FC4" fill-opacity="0.25" stroke="#1D5FC4" stroke-width="2.4"/>
+<path d="M378,745 L468,745 L446,563 Z" fill="#D62828" fill-opacity="0.22" stroke="#D62828" stroke-width="2.6"/>
+<path d="M752,598 L814,598 L790,765 Z" fill="#1D5FC4" fill-opacity="0.22" stroke="#1D5FC4" stroke-width="2.6"/>
 </g>
 <g id="circulation">
-<line x1="1400.0" y1="60.0" x2="1257.4" y2="168.5" stroke="#8E3FB5" stroke-width="9" marker-end="url(#mV)"/>
-<line x1="1299.0" y1="224.0" x2="1441.6" y2="115.5" stroke="#4FB3E8" stroke-width="9" marker-end="url(#mC)"/>
+<line x1="1195" y1="305" x2="1057.0" y2="410.0" stroke="#fff" stroke-width="17"/>
+<line x1="1195.0" y1="305.0" x2="1057.0" y2="410.0" stroke="#8E3FB5" stroke-width="9" marker-end="url(#mV)"/>
+<line x1="1135" y1="425" x2="1273.0" y2="320.0" stroke="#fff" stroke-width="17"/>
+<line x1="1135.0" y1="425.0" x2="1273.0" y2="320.0" stroke="#4FB3E8" stroke-width="9" marker-end="url(#mC)"/>
 </g>
 <g id="echelle"><line x1="120" y1="915" x2="180" y2="915" stroke="#111" stroke-width="6"/></g>
 </g>
@@ -509,7 +511,8 @@
 <circle cx="300" cy="294" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="300" y="300" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">7</text>
 </g>
 <g class="legende" data-n="8" data-terme="Sens de circulation du sang">
-<circle cx="1219" cy="84" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="1219" y="90" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">8</text>
+<line class="appel" x1="1078.0" y1="219.0" x2="1130.0" y2="355.0"/><circle cx="1130.0" cy="355.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
+<circle cx="1064" cy="219" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="1064" y="225" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">8</text>
 </g>
 <g class="legende" data-n="9" data-terme="2 µm">
 <circle cx="150" cy="942" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="150" y="948" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">9</text>
@@ -521,17 +524,18 @@
 <text x="662" y="958" font-size="19" text-anchor="middle" fill="#111" >CO₂</text>
 </g>
 <g class="texte-clair">
-<line class="appel" x1="476.0" y1="834.0" x2="520.0" y2="860.0"/><circle cx="520.0" cy="860.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
-<text x="470" y="829" font-size="19" text-anchor="end" fill="#111" >Gradient de pression</text>
-<text x="470" y="851" font-size="19" text-anchor="end" fill="#111" >partielle en O₂</text>
+<line class="appel" x1="361.0" y1="799.0" x2="405.0" y2="715.0"/><circle cx="405.0" cy="715.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
+<text x="355" y="794" font-size="19" text-anchor="end" fill="#111" >Gradient de pression</text>
+<text x="355" y="816" font-size="19" text-anchor="end" fill="#111" >partielle en O₂</text>
 </g>
 <g class="texte-clair">
-<line class="appel" x1="764.0" y1="834.0" x2="735.0" y2="860.0"/><circle cx="735.0" cy="860.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
-<text x="770" y="829" font-size="19" text-anchor="start" fill="#111" >Gradient de pression</text>
-<text x="770" y="851" font-size="19" text-anchor="start" fill="#111" >partielle en CO₂</text>
+<line class="appel" x1="834.0" y1="809.0" x2="795.0" y2="715.0"/><circle cx="795.0" cy="715.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
+<text x="840" y="804" font-size="19" text-anchor="start" fill="#111" >Gradient de pression</text>
+<text x="840" y="826" font-size="19" text-anchor="start" fill="#111" >partielle en CO₂</text>
 </g>
 <g class="texte-clair">
-<text x="1275" y="239" font-size="19" text-anchor="end" fill="#111" >Sens de circulation</text>
-<text x="1275" y="261" font-size="19" text-anchor="end" fill="#111" >de l’eau</text>
+<line class="appel" x1="1294.0" y1="224.0" x2="1210.0" y2="368.0"/><circle cx="1210.0" cy="368.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
+<text x="1300" y="219" font-size="19" text-anchor="start" fill="#111" >Sens de circulation</text>
+<text x="1300" y="241" font-size="19" text-anchor="start" fill="#111" >de l’eau</text>
 </g>
 </svg>
