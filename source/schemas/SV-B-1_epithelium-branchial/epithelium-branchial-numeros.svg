@@ -470,8 +470,8 @@
 <path class="lame" d="M230,504 L1000,504 A96,76.0 0 0 1 1000,656 L230,656"/>
 <path class="trait" d="M230,470 L1000,470 A130,110.0 0 0 1 1000,690 L230,690 Z"/></g>
 <g id="echanges">
-<line x1="585.0" y1="930.0" x2="595.0" y2="630.0" stroke="#D62828" stroke-width="7" marker-end="url(#mR)"/>
-<line x1="650.0" y1="630.0" x2="662.0" y2="920.0" stroke="#1D5FC4" stroke-width="7" marker-end="url(#mB)"/>
+<line x1="591.0" y1="775.0" x2="595.0" y2="630.0" stroke="#D62828" stroke-width="7" marker-end="url(#mR)"/>
+<line x1="650.0" y1="630.0" x2="654.0" y2="765.0" stroke="#1D5FC4" stroke-width="7" marker-end="url(#mB)"/>
 <path d="M378,745 L468,745 L446,563 Z" fill="#D62828" fill-opacity="0.22" stroke="#D62828" stroke-width="2.6"/>
 <path d="M752,598 L814,598 L790,765 Z" fill="#1D5FC4" fill-opacity="0.22" stroke="#1D5FC4" stroke-width="2.6"/>
 </g>
@@ -519,10 +519,10 @@
 <circle cx="150" cy="942" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="150" y="948" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">8</text>
 </g>
 <g class="texte-clair">
-<text x="585" y="958" font-size="19" text-anchor="middle" fill="#111" >O₂</text>
+<text x="591" y="805" font-size="19" text-anchor="middle" fill="#111" >O₂</text>
 </g>
 <g class="texte-clair">
-<text x="662" y="958" font-size="19" text-anchor="middle" fill="#111" >CO₂</text>
+<text x="656" y="805" font-size="19" text-anchor="middle" fill="#111" >CO₂</text>
 </g>
 <g class="texte-clair">
 <line class="appel" x1="361.0" y1="799.0" x2="405.0" y2="715.0"/><circle cx="405.0" cy="715.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
