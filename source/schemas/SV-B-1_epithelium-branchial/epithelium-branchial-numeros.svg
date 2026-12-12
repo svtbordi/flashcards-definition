@@ -462,6 +462,13 @@
 <line class="fin" x1="785.0" y1="504" x2="785.0" y2="520"/>
 <line class="fin" x1="785.0" y1="640" x2="785.0" y2="656"/>
 <ellipse class="trait" cx="972" cy="580.0" rx="92" ry="60.0"/>
+<ellipse class="trait" cx="972" cy="580.0" rx="79" ry="47.0"/>
+<line class="fin" x1="926.0" y1="528.0" x2="932.5" y2="539.3"/>
+<line class="fin" x1="1062.6" y1="569.6" x2="1049.8" y2="571.8"/>
+<line class="fin" x1="995.8" y1="638.0" x2="992.4" y2="625.4"/>
+<line class="fin" x1="885.5" y1="600.5" x2="897.8" y2="596.1"/>
+<ellipse class="fin" cx="1008.1" cy="531.5" rx="16" ry="4.5" transform="rotate(25 1008.1 531.5)"/>
+<ellipse class="fin" cx="931.9" cy="627.2" rx="16" ry="4.5" transform="rotate(30 931.9 627.2)"/>
 <ellipse class="trait" cx="330" cy="580.0" rx="15" ry="34"/><circle cx="330" cy="574.0" r="4" fill="#111"/>
 <ellipse class="trait" cx="520" cy="580.0" rx="15" ry="34"/><circle cx="520" cy="574.0" r="4" fill="#111"/>
 <ellipse class="trait" cx="710" cy="580.0" rx="15" ry="34"/><circle cx="710" cy="574.0" r="4" fill="#111"/>
@@ -517,6 +524,10 @@
 </g>
 <g class="legende" data-n="8" data-terme="2 µm">
 <circle cx="150" cy="942" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="150" y="948" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">8</text>
+</g>
+<g class="legende" data-n="9" data-terme="Endothélium">
+<line class="appel" x1="1237.0" y1="519.0" x2="1050.0" y2="553.0"/><circle cx="1050.0" cy="553.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
+<circle cx="1251" cy="519" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="1251" y="525" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">9</text>
 </g>
 <g class="texte-clair">
 <text x="591" y="805" font-size="19" text-anchor="middle" fill="#111" >O₂</text>
