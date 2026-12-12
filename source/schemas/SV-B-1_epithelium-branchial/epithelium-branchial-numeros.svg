@@ -510,12 +510,13 @@
 <g class="legende" data-n="7" data-terme="Eau">
 <circle cx="300" cy="294" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="300" y="300" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">7</text>
 </g>
-<g class="legende" data-n="8" data-terme="Sens de circulation du sang">
-<line class="appel" x1="1078.0" y1="219.0" x2="1130.0" y2="355.0"/><circle cx="1130.0" cy="355.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
-<circle cx="1064" cy="219" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="1064" y="225" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">8</text>
+<g class="texte-clair">
+<line class="appel" x1="1086.0" y1="219.0" x2="1130.0" y2="355.0"/><circle cx="1130.0" cy="355.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
+<text x="1080" y="214" font-size="19" text-anchor="end" fill="#111" >Sens de circulation</text>
+<text x="1080" y="236" font-size="19" text-anchor="end" fill="#111" >du sang</text>
 </g>
-<g class="legende" data-n="9" data-terme="2 µm">
-<circle cx="150" cy="942" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="150" y="948" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">9</text>
+<g class="legende" data-n="8" data-terme="2 µm">
+<circle cx="150" cy="942" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="150" y="948" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">8</text>
 </g>
 <g class="texte-clair">
 <text x="585" y="958" font-size="19" text-anchor="middle" fill="#111" >O₂</text>

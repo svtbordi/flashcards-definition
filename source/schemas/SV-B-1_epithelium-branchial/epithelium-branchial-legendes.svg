@@ -511,12 +511,12 @@
 <g class="legende" data-n="7" data-terme="Eau">
 <text x="300" y="300" font-size="19" text-anchor="middle" fill="#111" font-weight="bold">Eau</text>
 </g>
-<g class="legende" data-n="8" data-terme="Sens de circulation du sang">
+<g class="texte-clair">
 <line class="appel" x1="1086.0" y1="219.0" x2="1130.0" y2="355.0"/><circle cx="1130.0" cy="355.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
 <text x="1080" y="214" font-size="19" text-anchor="end" fill="#111" >Sens de circulation</text>
 <text x="1080" y="236" font-size="19" text-anchor="end" fill="#111" >du sang</text>
 </g>
-<g class="legende" data-n="9" data-terme="2 µm">
+<g class="legende" data-n="8" data-terme="2 µm">
 <text x="150" y="948" font-size="19" text-anchor="middle" fill="#111" >2 µm</text>
 </g>
 <g class="texte-clair">
