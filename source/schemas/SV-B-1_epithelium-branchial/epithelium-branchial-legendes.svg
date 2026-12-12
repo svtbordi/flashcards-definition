@@ -502,43 +502,38 @@
 <line class="appel" x1="1229.0" y1="594.0" x2="985.0" y2="565.0"/><circle cx="985.0" cy="565.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
 <text x="1235" y="600" font-size="19" text-anchor="start" fill="#111" >Vaisseau marginal</text>
 </g>
-<g class="legende" data-n="6" data-terme="Voile d’une cellule en pilastre">
-<line class="appel" x1="1229.0" y1="694.0" x2="1036.0" y2="643.0"/><circle cx="1036.0" cy="643.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
-<text x="1235" y="689" font-size="19" text-anchor="start" fill="#111" >Voile d’une cellule</text>
-<text x="1235" y="711" font-size="19" text-anchor="start" fill="#111" >en pilastre</text>
-</g>
-<g class="legende" data-n="7" data-terme="Cellule en pilastre">
+<g class="legende" data-n="6" data-terme="Cellule en pilastre">
 <line class="appel" x1="206.0" y1="559.0" x2="330.0" y2="530.0"/><circle cx="330.0" cy="530.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
 <text x="200" y="565" font-size="19" text-anchor="end" fill="#111" >Cellule en pilastre</text>
 </g>
-<g class="legende" data-n="8" data-terme="Eau">
+<g class="legende" data-n="7" data-terme="Eau">
 <text x="300" y="300" font-size="19" text-anchor="middle" fill="#111" font-weight="bold">Eau</text>
 </g>
-<g class="legende" data-n="9" data-terme="O₂">
+<g class="legende" data-n="8" data-terme="Sens de circulation du sang">
+<text x="1235" y="79" font-size="19" text-anchor="end" fill="#111" >Sens de circulation</text>
+<text x="1235" y="101" font-size="19" text-anchor="end" fill="#111" >du sang</text>
+</g>
+<g class="legende" data-n="9" data-terme="2 µm">
+<text x="150" y="948" font-size="19" text-anchor="middle" fill="#111" >2 µm</text>
+</g>
+<g class="texte-clair">
 <text x="585" y="958" font-size="19" text-anchor="middle" fill="#111" >O₂</text>
 </g>
-<g class="legende" data-n="10" data-terme="CO₂">
+<g class="texte-clair">
 <text x="662" y="958" font-size="19" text-anchor="middle" fill="#111" >CO₂</text>
 </g>
-<g class="legende" data-n="11" data-terme="Gradient de pression partielle en O₂">
+<g class="texte-clair">
 <line class="appel" x1="476.0" y1="834.0" x2="520.0" y2="860.0"/><circle cx="520.0" cy="860.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
 <text x="470" y="829" font-size="19" text-anchor="end" fill="#111" >Gradient de pression</text>
 <text x="470" y="851" font-size="19" text-anchor="end" fill="#111" >partielle en O₂</text>
 </g>
-<g class="legende" data-n="12" data-terme="Gradient de pression partielle en CO₂">
+<g class="texte-clair">
 <line class="appel" x1="764.0" y1="834.0" x2="735.0" y2="860.0"/><circle cx="735.0" cy="860.0" r="3.2" fill="#111" stroke="#fff" stroke-width="1"/>
 <text x="770" y="829" font-size="19" text-anchor="start" fill="#111" >Gradient de pression</text>
 <text x="770" y="851" font-size="19" text-anchor="start" fill="#111" >partielle en CO₂</text>
 </g>
-<g class="legende" data-n="13" data-terme="Sens de circulation du sang">
-<text x="1235" y="79" font-size="19" text-anchor="end" fill="#111" >Sens de circulation</text>
-<text x="1235" y="101" font-size="19" text-anchor="end" fill="#111" >du sang</text>
-</g>
-<g class="legende" data-n="14" data-terme="Sens de circulation de l’eau">
+<g class="texte-clair">
 <text x="1275" y="239" font-size="19" text-anchor="end" fill="#111" >Sens de circulation</text>
 <text x="1275" y="261" font-size="19" text-anchor="end" fill="#111" >de l’eau</text>
-</g>
-<g class="legende" data-n="15" data-terme="2 µm">
-<text x="150" y="948" font-size="19" text-anchor="middle" fill="#111" >2 µm</text>
 </g>
 </svg>
