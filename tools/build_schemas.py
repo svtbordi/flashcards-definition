@@ -35,6 +35,8 @@ TITRES = {
     'hemidesmosome': 'Pôle basal d’une cellule épithéliale (1)',
     'point-focal': 'Pôle basal d’une cellule épithéliale (2)',
     'jonction-communicante': 'Jonction entre deux cellules épithéliales (4)',
+    # « pulmonaire » contient « air » (légende) : titre neutre
+    'surface-pulmonaire': 'Surface d’échange respiratoire chez un Mammifère',
 }
 
 

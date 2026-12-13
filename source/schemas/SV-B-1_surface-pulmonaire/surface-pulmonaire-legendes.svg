@@ -67,9 +67,7 @@
 <line class="appel" x1="908" y1="214" x2="889" y2="228"/>
 <text x="912.0" y="219.0" font-size="16" text-anchor="start" fill="#1D9BD8" >Gradient de pression</text><text x="912.0" y="236.0" font-size="16" text-anchor="start" fill="#1D9BD8" >partielle en CO₂</text>
 </g>
-<text x="450.0" y="208.0" font-size="21" text-anchor="middle" fill="#7A3E9D" font-weight="bold">Air</text>
-<text x="1000.0" y="508.0" font-size="21" text-anchor="middle" fill="#7A3E9D" font-weight="bold">Air</text>
-<text x="760.0" y="600.0" font-size="21" text-anchor="middle" fill="#111" >S = 100 m² chez l’humain</text>
+<text x="745.0" y="600.0" font-size="21" text-anchor="start" fill="#111" >chez l’humain</text>
 <g id="echelle" stroke="#111" stroke-width="2.5"><line x1="275" y1="456.0" x2="275" y2="470.0"/><line x1="266" y1="456.0" x2="284" y2="456.0"/><line x1="266" y1="470.0" x2="284" y2="470.0"/></g>
 </g>
 <g class="legende" data-n="1" data-terme="Alvéole pulmonaire">
@@ -89,24 +87,31 @@
 <text x="1290.0" y="459.0" font-size="20" text-anchor="start" fill="#111" >Épithélium</text>
 <text x="1290.0" y="482.0" font-size="20" text-anchor="start" fill="#111" >pulmonaire</text>
 </g>
-<g class="legende" data-n="5" data-terme="Endothélium">
-<line class="appel" x1="1283.0" y1="318.0" x2="918.0" y2="318.0"/><circle cx="918.0" cy="318.0" r="3.5" fill="#111" stroke="#fff" stroke-width="1"/>
-<text x="1290.0" y="325.0" font-size="20" text-anchor="start" fill="#111" >Endothélium</text>
-</g>
-<g class="legende" data-n="6" data-terme="Globule rouge">
-<line class="appel" x1="1283.0" y1="368.0" x2="867.0" y2="334.0"/><circle cx="867.0" cy="334.0" r="3.5" fill="#111" stroke="#fff" stroke-width="1"/>
-<text x="1290.0" y="375.0" font-size="20" text-anchor="start" fill="#111" >Globule rouge</text>
-</g>
-<g class="legende" data-n="7" data-terme="Surfactant">
+<g class="legende" data-n="5" data-terme="Surfactant">
 <line class="appel" x1="1293.0" y1="238.0" x2="1215.0" y2="178.0"/><circle cx="1215.0" cy="178.0" r="3.5" fill="#111" stroke="#fff" stroke-width="1"/>
 <text x="1300.0" y="245.0" font-size="20" text-anchor="start" fill="#111" >Surfactant</text>
 </g>
-<g class="legende" data-n="8" data-terme="Matrice extracellulaire">
+<g class="legende" data-n="6" data-terme="Air">
+<text x="450.0" y="208.0" font-size="21" text-anchor="middle" fill="#7A3E9D" font-weight="bold">Air</text>
+<text x="1000.0" y="508.0" font-size="21" text-anchor="middle" fill="#7A3E9D" font-weight="bold">Air</text>
+</g>
+<g class="legende" data-n="7" data-terme="e = 0,2 µm">
+<text x="250.0" y="470.0" font-size="20" text-anchor="end" fill="#111" >e = 0,2 µm</text>
+</g>
+<g class="legende" data-n="8" data-terme="S = 100 m²">
+<text x="735.0" y="600.0" font-size="20" text-anchor="end" fill="#111" >S = 100 m²</text>
+</g>
+<g class="texte-clair">
+<line class="appel" x1="1283.0" y1="318.0" x2="918.0" y2="318.0"/><circle cx="918.0" cy="318.0" r="3.5" fill="#111" stroke="#fff" stroke-width="1"/>
+<text x="1290.0" y="325.0" font-size="20" text-anchor="start" fill="#111" >Endothélium</text>
+</g>
+<g class="texte-clair">
+<line class="appel" x1="1283.0" y1="368.0" x2="867.0" y2="334.0"/><circle cx="867.0" cy="334.0" r="3.5" fill="#111" stroke="#fff" stroke-width="1"/>
+<text x="1290.0" y="375.0" font-size="20" text-anchor="start" fill="#111" >Globule rouge</text>
+</g>
+<g class="texte-clair">
 <line class="appel" x1="257.0" y1="373.0" x2="520.0" y2="372.0"/><circle cx="520.0" cy="372.0" r="3.5" fill="#111" stroke="#fff" stroke-width="1"/>
 <text x="250.0" y="369.0" font-size="20" text-anchor="end" fill="#111" >Matrice</text>
 <text x="250.0" y="392.0" font-size="20" text-anchor="end" fill="#111" >extracellulaire</text>
-</g>
-<g class="legende" data-n="9" data-terme="e = 0,2 µm">
-<text x="250.0" y="470.0" font-size="20" text-anchor="end" fill="#111" >e = 0,2 µm</text>
 </g>
 </svg>
