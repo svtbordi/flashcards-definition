@@ -48,8 +48,8 @@
 <g class="legende" data-n="4" data-terme="P₅₀">
 <circle cx="555.0" cy="691.0" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="555.0" y="697.0" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">4</text>
 </g>
-<g class="legende" data-n="5" data-terme="P’₅₀">
-<circle cx="654.8" cy="691.0" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="654.8" y="697.0" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">5</text>
+<g class="legende" data-n="5" data-terme="P₅₀ modifié">
+<circle cx="676.8" cy="691.0" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="676.8" y="697.0" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">5</text>
 </g>
 <g class="legende" data-n="6" data-terme="Effet Bohr">
 <circle cx="206.0" cy="555.0" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="206.0" y="561.0" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">6</text>

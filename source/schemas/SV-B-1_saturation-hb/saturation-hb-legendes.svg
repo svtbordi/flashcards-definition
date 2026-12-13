@@ -54,8 +54,8 @@
 <g class="legende" data-n="4" data-terme="P₅₀">
 <text x="555.0" y="698.0" font-size="21" text-anchor="middle" fill="#111" >P<tspan font-size="70%" dy="6">50</tspan><tspan dy="-6">​</tspan></text>
 </g>
-<g class="legende" data-n="5" data-terme="P’₅₀">
-<text x="654.8" y="698.0" font-size="21" text-anchor="middle" fill="#111" >P’<tspan font-size="70%" dy="6">50</tspan><tspan dy="-6">​</tspan></text>
+<g class="legende" data-n="5" data-terme="P₅₀ modifié">
+<text x="676.8" y="698.0" font-size="21" text-anchor="middle" fill="#111" >P<tspan font-size="70%" dy="6">50</tspan><tspan dy="-6">​</tspan> modifié</text>
 </g>
 <g class="legende" data-n="6" data-terme="Effet Bohr">
 <text x="222.0" y="562.0" font-size="21" text-anchor="end" fill="#1E8A3E" >Effet Bohr</text>
