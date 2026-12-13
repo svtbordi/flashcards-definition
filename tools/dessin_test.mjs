@@ -17,6 +17,8 @@ const browser = await chromium.launch();
 async function newStudent(ctxOpts) {
   const ctx = await browser.newContext({ ...ctxOpts, serviceWorkers: 'block' });
   const page = await ctx.newPage();
+  // fenêtre d'installation (téléphone non installé) : fermée dès qu'elle apparaît
+  await page.addLocatorHandler(page.locator('#ban-inst-later'), l => l.click());
   page.on('pageerror', e => errors.push(e.message));
   page.on('dialog', d => d.accept());
   await page.goto(URL);

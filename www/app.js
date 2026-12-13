@@ -15,7 +15,7 @@ const QCM_SIZE = 10; // questions de l'échauffement
 const FREE_NEW_PER_DAY = 50; // entraînement libre : jusqu'à 50 nouvelles cartes par jour (toutes séances confondues)
 const STEP = 10; // une séance est découpée en paliers de 10 réponses, avec une pause entre deux
 const BACKLOG_FACTOR = 2; // au plus 2 fois l'objectif du jour en révisions espacées : le retard s'étale sur plusieurs jours
-const BACKUP_DAYS = 7; // rappel de sauvegarde une fois par semaine
+const BACKUP_DAYS = 14; // rappel de sauvegarde toutes les deux semaines (fenêtre à l'ouverture)
 
 const DEFAULT_SETTINGS = {
   newPerDay: 20,
@@ -50,7 +50,7 @@ function saveJSON(key, value) {
 }
 
 const store = Object.assign(
-  { cards: {}, log: [], days: {}, settings: {}, selection: [], picked: [], qcmLog: [], revLog: [], pendingReports: [], schemaCards: {}, schemaLog: [], schemaDraw: {} },
+  { cards: {}, log: [], days: {}, settings: {}, selection: [], picked: [], qcmLog: [], revLog: [], pendingReports: [], schemaCards: {}, schemaLog: [], schemaDraw: {}, schemaDrawCards: {} },
   loadJSON(STORE_KEY, {})
 );
 store.settings = Object.assign({}, DEFAULT_SETTINGS, store.settings);
@@ -615,7 +615,7 @@ function back() {
 }
 
 backBtn.addEventListener('click', back);
-document.getElementById('btn-settings').addEventListener('click', () => go('settings'));
+document.getElementById('btn-menu').addEventListener('click', toggleMenu);
 document.getElementById('btn-lexicon').addEventListener('click', () => go('lexicon'));
 
 function esc(s) {
@@ -657,23 +657,22 @@ function bar(s) {
 }
 
 function render() {
+  document.querySelector('.top-menu-wrap')?.remove();
+  if (view !== 'home') document.querySelector('.modal.home-pop')?.remove();
   backBtn.hidden = view === 'home';
   // pas de lexique pendant une séance : chercher la réponse avant de la donner annule l'effet du test
   document.getElementById('btn-lexicon').hidden = view === 'session' || view === 'lexicon' || view === 'schema';
   renderDiscToggle();
-  const titles = { home: 'Flashcards BCPST', choose: 'Choisir des chapitres', mine: 'Mes chapitres', session: 'Entraînement', progress: 'Ma progression', settings: 'Réglages', privacy: 'Données et confidentialité', install: 'Installer l’application', bilan: 'Mon bilan', lexicon: 'Lexique', schemas: 'Schémas', schema: 'Schéma', dessin: 'Dessin' };
+  const titles = { home: 'Flashcards BCPST', choose: 'Choisir des chapitres', mine: 'Mes chapitres', session: 'Entraînement', progress: 'Ma progression', settings: 'Réglages', privacy: 'Données et confidentialité', install: 'Installer l’application', bilan: 'Mon bilan', lexicon: 'Lexique', schemas: 'Schémas', schema: 'Schéma', dessin: 'Dessin', libre: 'Flashcards', methodes: 'Méthodes', schemasday: 'Schémas du jour' };
   // petit écran : la bascule Bio / Géol prend de la place dans le bandeau
   titleEl.textContent = view === 'home' && window.innerWidth < 400 ? 'Flashcards' : (titles[view] || 'Flashcards BCPST');
-  ({ home: renderHome, choose: renderChoose, mine: renderMine, session: renderSession, progress: renderProgress, settings: renderSettings, privacy: renderPrivacy, install: renderInstall, bilan: renderBilan, lexicon: renderLexicon, schemas: renderSchemas, schema: renderSchema, dessin: renderDessin })[view]();
+  ({ home: renderHome, choose: renderChoose, mine: renderMine, session: renderSession, progress: renderProgress, settings: renderSettings, privacy: renderPrivacy, install: renderInstall, bilan: renderBilan, lexicon: renderLexicon, schemas: renderSchemas, schema: renderSchema, dessin: renderDessin, libre: renderLibre, methodes: renderMethodes, schemasday: renderSchemasDay })[view]();
 }
 
 function renderHome() {
   queueSuivi();
-  const all = statsFor(deck.cards);
   const openList = openChapters();
   const revs = statsFor(deck.cards.filter(c => inDisc(c) && inScope(c, openList, true)));
-  const started = startedCodes();
-  const startedStats = started.length ? statsFor(deck.cards.filter(c => matchesSelection(c, started))) : null;
   const d = today();
   const plan = dailyPlan(revs.due, revs.new);
   const goal = dayGoal(plan);
@@ -682,79 +681,121 @@ function renderHome() {
   const newToday = plan.fresh;
   const lateWarning = d.reviews < goal && new Date().getHours() >= reminderHour();
   const steps = Math.ceil((plan.due + plan.fresh) / STEP);
-  const picked = pickedCards();
-  const pickedStats = picked.length ? statsFor(picked) : null;
   const mine = myCodesHere();
   const mineLabel = mine.length ? `${plural(mine.length, 'chapitre ou sous-partie', 'chapitres ou sous-parties')}${openList.includes(METHODS) && methodsHere().length ? ' et méthodes' : ''}`
     : openList.includes(METHODS) && methodsHere().length ? 'méthodes et techniques seulement' : 'aucun chapitre choisi';
+  const empty = myListEmpty() && !plan.due;
+  const hasSchemas = schemasHere().length > 0;
+  const sd = hasSchemas ? schemaDayPlan() : null;
+  const sdLeft = sd ? sd.items.filter(x => !x.done) : [];
+  const sdInfo = !sd ? '' : !sd.items.length ? (schemasHere().some(schemaInMine) ? 'rien aujourd’hui' : 'aucun dans mes chapitres')
+    : !sdLeft.length ? 'fait ✓'
+    : [['fill', 'à légender'], ['draw', 'à dessiner']].map(([m, w]) => { const n = sdLeft.filter(x => x.mode === m).length; return n ? `${n} ${w}` : ''; }).filter(Boolean).join('<br>');
   app.innerHTML = `
     ${chaptersNotice()}
-    ${myListEmpty() && !plan.due ? '' : homeBanners()}
-    ${myListEmpty() && !plan.due ? welcomeCard() : `<section class="card hero">
-      <p class="big">${plural(plan.due, 'carte à revoir', 'cartes à revoir')} aujourd’hui</p>
-      <p class="muted">${newToday ? `+ ${plural(newToday, 'nouvelle carte disponible', 'nouvelles cartes disponibles')}`
-        : plan.deferred ? 'Pas de nouvelles cartes tant qu’il reste du retard' : 'Limite de nouvelles cartes atteinte pour aujourd’hui'}</p>
-      ${plan.deferred ? `<p class="muted small">Retard étalé : ${plural(plan.deferred, 'carte reportée', 'cartes reportées')} aux jours suivants (au plus ${BACKLOG_FACTOR * store.settings.dailyGoal} cartes par jour), les plus menacées d’oubli passent d’abord.</p>` : ''}
-      <div class="goal"><div class="goal-fill" style="width:${pct}%"></div></div>
-      <p class="muted">${goal ? `Objectif du jour : ${Math.min(d.reviews, goal)} / ${goal} cartes` : 'Rien à faire aujourd’hui'}${steps > 1 ? ` · ${steps} paliers de ${STEP}` : ''}${st ? ` · ${plural(st, 'jour', 'jours')} d’affilée` : ''}</p>
-      ${lateWarning ? `<p class="warn">Il vous reste ${plural(goal - d.reviews, 'carte', 'cartes')} pour atteindre votre objectif du jour.</p>` : ''}
-    </section>`}
-    ${gainsCard()}
-    <div class="actions">
-      <button class="primary" id="go-all" ${plan.due + newToday ? '' : 'disabled'}>Révisions espacées du jour : ${DISC_NAME[disc()]}
-        <small>dans mes chapitres (${mineLabel})</small></button>
-      <button id="go-mine">＋ Ajouter des chapitres à mes révisions <small>Mes chapitres : à compléter à chaque nouveau chapitre vu en cours</small></button>
+    ${empty ? '' : restoreHint()}
+    <h2 class="band-title">Aujourd’hui</h2>
+    ${empty ? welcomeCard() : ''}
+    <div class="tiles ${hasSchemas ? '' : 'one'}">
+      <button class="tile primary" id="go-all" ${plan.due + newToday ? '' : 'disabled'}>
+        <span class="t">Flashcards</span><b>${plan.due + newToday}</b>
+        <span class="s">${plural(plan.due, 'à revoir', 'à revoir')}${newToday ? `<br>+ ${plural(newToday, 'nouvelle', 'nouvelles')}` : ''}</span></button>
+      ${hasSchemas ? `<button class="tile ${sd.items.length && !sdLeft.length ? 'done' : ''}" id="go-schemas-day" ${sd.items.length ? '' : 'disabled'}>
+        <span class="t">Schémas</span><b>${sdLeft.length}</b><span class="s">${sdInfo}</span></button>` : ''}
     </div>
-    ${canDiscover(plan, revs) ? `<div class="actions"><button id="go-discover">Découvrir ${DISCOVER} nouvelles définitions <small>en plus de la limite du jour, dans mes chapitres</small></button></div>` : ''}
-    <h2 class="section">Entraînement libre</h2>
-    <p class="muted small">N’importe quel chapitre, par exemple pour anticiper une révision. Les cartes commencées ici entrent ensuite dans vos révisions espacées.</p>
-    <label class="dir">Sens des cartes
+    ${empty ? '' : `<div class="goal"><div class="goal-fill" style="width:${pct}%"></div></div>
+    <p class="muted small">${goal ? `Objectif du jour : ${Math.min(d.reviews, goal)} / ${goal} cartes` : 'Rien à faire aujourd’hui en flashcards'}${steps > 1 ? ` · ${steps} paliers de ${STEP}` : ''}${st ? ` · ${plural(st, 'jour', 'jours')} d’affilée` : ''}
+      · <span class="nowrap">dans mes chapitres (${mineLabel})</span></p>
+    ${!newToday && !empty && revs.new ? `<p class="muted small">${plan.deferred ? 'Pas de nouvelles cartes tant qu’il reste du retard.' : 'Limite de nouvelles cartes atteinte pour aujourd’hui.'}</p>` : ''}
+    ${plan.deferred ? `<p class="muted small">Retard étalé : ${plural(plan.deferred, 'carte reportée', 'cartes reportées')} aux jours suivants (au plus ${BACKLOG_FACTOR * store.settings.dailyGoal} cartes par jour), les plus menacées d’oubli passent d’abord.</p>` : ''}
+    ${lateWarning ? `<p class="warn">Il vous reste ${plural(goal - d.reviews, 'carte', 'cartes')} pour atteindre votre objectif du jour.</p>` : ''}
+    ${canDiscover(plan, revs) ? `<div class="actions"><button id="go-discover">Découvrir ${DISCOVER} nouvelles définitions <small>en plus de la limite du jour, dans mes chapitres</small></button></div>` : ''}`}
+    ${gainsCard()}
+    <h2 class="band-title">Entraînement libre</h2>
+    <div class="free ${methodsHere().length ? '' : 'two'}">
+      <button id="go-libre">Flashcards</button>
+      ${methodsHere().length ? '<button id="go-methodes">Objectifs et méthodes</button>' : ''}
+      ${hasSchemas ? '<button id="go-schemas">Schémas</button>' : ''}
+    </div>
+    <button class="mine-btn" id="go-mine">＋ Mes chapitres <small>${mineLabel} · à compléter à chaque nouveau chapitre vu en cours</small></button>
+    <button class="wide" id="go-progress">📈 Ma progression</button>
+    ${canReport() ? '<button class="wide" id="go-suggest">💬 Suggérer une amélioration ou faire une demande</button>' : ''}
+    <p class="muted small">${deck.cards.length} définitions · version ${esc(deck.version)}</p>`;
+  const on = (id, fn) => { const b = document.getElementById(id); if (b) b.onclick = fn; };
+  on('go-all', () => startSession(openList, 'Révisions espacées', { reviews: true }));
+  on('go-schemas-day', () => go('schemasday'));
+  on('go-mine', () => go('mine'));
+  on('wel-add', () => go('mine'));
+  on('chn-ok', () => { store.ui.chaptersNoticeSeen = true; persist(); render(); });
+  on('chn-mine', () => { store.ui.chaptersNoticeSeen = true; persist(); go('mine'); });
+  bindBanners();
+  on('go-discover', () => startSession(openList, 'Nouvelles définitions', { discover: true }));
+  on('go-libre', () => go('libre'));
+  on('go-methodes', () => go('methodes'));
+  on('go-schemas', () => go('schemas'));
+  on('go-progress', () => go('progress'));
+  on('go-suggest', openSuggestion);
+  if (!empty) homePopup();
+}
+
+// Lien vers « Mes chapitres » en tête de chaque page d'entraînement libre, pour ne pas repasser par l'accueil
+const mineLink = () => `<button class="mine-btn small-mine" id="go-mine">＋ Mes chapitres <small>ajouter les chapitres vus en cours à mes révisions</small></button>`;
+function bindMineLink() {
+  const b = document.getElementById('go-mine');
+  if (b) b.onclick = () => go('mine');
+}
+
+/* ---------- Entraînement libre : flashcards ---------- */
+
+function dirSelect() {
+  return `<label class="dir">Sens des cartes
       <select id="dir">${Object.entries(DIRECTIONS).map(([k, v]) => `<option value="${k}" ${store.settings.direction === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
-    ${store.settings.direction !== 'td' ? '<p class="muted small">Les cartes « définition → terme » ne modifient pas le calendrier de vos révisions espacées.</p>' : ''}
+    ${store.settings.direction !== 'td' ? '<p class="muted small">Les cartes « définition → terme » ne modifient pas le calendrier de vos révisions espacées.</p>' : ''}`;
+}
+
+function renderLibre() {
+  const started = startedCodes();
+  const startedStats = started.length ? statsFor(deck.cards.filter(c => matchesSelection(c, started))) : null;
+  const picked = pickedCards();
+  const pickedStats = picked.length ? statsFor(picked) : null;
+  app.innerHTML = `
+    ${mineLink()}
+    <p class="muted small">N’importe quel chapitre, par exemple pour anticiper une révision. Les cartes commencées ici entrent ensuite dans vos révisions espacées.</p>
+    ${dirSelect()}
     <div class="actions">
       <button id="go-choose">Choisir un ou plusieurs chapitres</button>
       ${pickedStats ? `<button id="go-picked">Réviser mes définitions cochées <small>(${plural(pickedStats.total, 'définition', 'définitions')} : ${pickedStats.due} à revoir, ${plural(pickedStats.new, 'jamais vue', 'jamais vues')})</small></button>` : ''}
       ${store.selection.length ? `<button id="go-last">Reprendre ma dernière sélection <small>(${esc(store.selection.slice(0, 3).join(', '))}${store.selection.length > 3 ? '…' : ''})</small></button>` : ''}
-      ${methodsHere().length ? `<button id="go-methods">Méthodes et techniques <small>(principe et objectif de ${plural(methodsHere().length, 'méthode', 'méthodes')}, ${DISC_NAME[disc()]})</small></button>` : ''}
-      ${schemasHere().length ? `<button id="go-schemas">Schémas à légender <small>${schemasHomeLabel()}</small></button>` : ''}
       <button id="go-started" ${startedStats ? '' : 'disabled'}>Mes chapitres commencés${startedStats ? ` <small>(${startedStats.due} à revoir)</small>` : ''}</button>
-    </div>
-    <div class="actions secondary">
-      <button id="go-progress">Ma progression</button>
-      ${installLabel() ? `<button id="go-install">${installLabel()}</button>` : ''}
-      ${canReport() ? '<button id="go-suggest">Suggérer une amélioration ou faire une demande</button>' : ''}
-    </div>
-    <p class="muted small">${deck.cards.length} définitions · version ${esc(deck.version)}</p>`;
-  document.getElementById('go-all').onclick = () => startSession(openList, 'Révisions espacées', { reviews: true });
-  document.getElementById('go-mine').onclick = () => go('mine');
-  const wel = document.getElementById('wel-add');
-  if (wel) wel.onclick = () => go('mine');
-  const cn = document.getElementById('chn-ok');
-  if (cn) cn.onclick = () => { store.ui.chaptersNoticeSeen = true; persist(); render(); };
-  const cm = document.getElementById('chn-mine');
-  if (cm) cm.onclick = () => { store.ui.chaptersNoticeSeen = true; persist(); go('mine'); };
-  bindBanners();
-  const discBtn = document.getElementById('go-discover');
-  if (discBtn) discBtn.onclick = () => startSession(openList, 'Nouvelles définitions', { discover: true });
-  document.getElementById('go-started').onclick = () => startSession(started, 'Mes chapitres commencés', { inDiscOnly: true });
-  document.getElementById('go-choose').onclick = () => go('choose');
+    </div>`;
+  bindMineLink();
+  const on = (id, fn) => { const b = document.getElementById(id); if (b) b.onclick = fn; };
+  on('go-choose', () => go('choose'));
+  on('go-picked', () => startSession([PICKED], 'Mes définitions cochées'));
+  on('go-last', () => startSession(store.selection, 'Dernière sélection'));
+  on('go-started', () => startSession(started, 'Mes chapitres commencés', { inDiscOnly: true }));
   document.getElementById('dir').onchange = e => { store.settings.direction = e.target.value; persist(); render(); };
-  const pk = document.getElementById('go-picked');
-  if (pk) pk.onclick = () => startSession([PICKED], 'Mes définitions cochées');
-  const last = document.getElementById('go-last');
-  if (last) last.onclick = () => startSession(store.selection, 'Dernière sélection');
-  const methods = document.getElementById('go-methods');
-  if (methods) methods.onclick = () => startSession([METHODS], 'Méthodes et techniques', { inDiscOnly: true });
-  document.getElementById('go-progress').onclick = () => go('progress');
-  const sch = document.getElementById('go-schemas');
-  if (sch) sch.onclick = () => go('schemas');
-  const inst = document.getElementById('go-install');
-  if (inst) inst.onclick = () => go('install');
-  const suggest = document.getElementById('go-suggest');
-  if (suggest) suggest.onclick = openSuggestion;
 }
 
-/* ---------- Bandeaux de l'accueil : installation et sauvegarde ---------- */
+/* ---------- Entraînement libre : objectifs et méthodes ---------- */
+
+function renderMethodes() {
+  const list = methodsHere();
+  const s = statsFor(list);
+  app.innerHTML = `
+    ${mineLink()}
+    <p class="muted small">Principe et objectifs des méthodes et techniques de ${DISC_NAME[disc()]}, tous chapitres confondus. Dans les révisions du jour, elles sont mêlées aux définitions de vos chapitres.</p>
+    ${dirSelect()}
+    <div class="actions">
+      <button class="primary" id="go-methods" ${list.length ? '' : 'disabled'}>Réviser les méthodes et techniques
+        <small>${plural(s.total, 'carte', 'cartes')} : ${s.due} à revoir, ${plural(s.new, 'jamais vue', 'jamais vues')}</small></button>
+    </div>`;
+  bindMineLink();
+  document.getElementById('go-methods').onclick = () => startSession([METHODS], 'Méthodes et techniques', { inDiscOnly: true });
+  document.getElementById('dir').onchange = e => { store.settings.direction = e.target.value; persist(); render(); };
+}
+
+/* ---------- Fenêtres de l'accueil : installation et sauvegarde ---------- */
 
 const isStandalone = () => window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
 const isIos = () => /iphone|ipad|ipod/i.test(navigator.userAgent);
@@ -764,18 +805,19 @@ const hasProgress = () => store.log.length > 0;
 
 // Sur téléphone, tant que l'application n'est pas installée : dès le premier jour, car sur iPhone l'application
 // installée ne reprend pas les données de Safari (WebKit, bug 181849) et Safari les efface après 7 jours sans visite.
-function installBanner() {
+// Fenêtre au plus tous les 3 jours (« Plus tard »). Ailleurs, l'installation est dans le menu ☰.
+function installPopupHtml() {
   if (isStandalone() || !isMobile() || daysSince(store.ui.installLater) < 3) return '';
   const how = installPrompt ? '<button class="primary" id="ban-install">Installer l’application</button>'
     : isIos() ? '<p>Dans <b>Safari</b> : bouton <b>Partager</b>, puis <b>Sur l’écran d’accueil</b>.</p>'
       : '<p>Menu du navigateur (<b>⋮</b>), puis <b>Installer l’application</b> ou <b>Ajouter à l’écran d’accueil</b>.</p>';
-  return `<section class="card banner" id="ban-inst">
-    <h2>Installez l’application sur votre écran d’accueil</h2>
+  return `<div class="modal-box popup" id="ban-inst" role="dialog" aria-modal="true" aria-labelledby="pop-t">
+    <h2 id="pop-t">📲 Installez l’application sur votre écran d’accueil</h2>
     <p>Elle s’ouvre en un geste, fonctionne sans connexion${isIos() ? ', et Safari n’efface plus votre progression après une semaine sans visite' : ''}.</p>
     ${how}
-    ${isIos() && hasProgress() ? '<p class="small">Sur iPhone, l’application installée repart de zéro : <b>sauvegardez d’abord</b> votre progression ici, puis restaurez-la dans l’application (Réglages, « Restaurer une sauvegarde »).</p><button id="ban-save1">Sauvegarder ma progression</button>' : ''}
+    ${isIos() && hasProgress() ? '<p class="small">Sur iPhone, l’application installée repart de zéro : <b>sauvegardez d’abord</b> votre progression ici, puis restaurez-la dans l’application (menu ☰, « Sauvegarder ou restaurer »).</p><button id="ban-save1">Sauvegarder ma progression</button>' : ''}
     <button class="link" id="ban-inst-later">Plus tard</button>
-  </section>`;
+  </div>`;
 }
 
 // Application installée sans aucune progression : l'élève avait peut-être commencé dans le navigateur.
@@ -787,31 +829,78 @@ function restoreHint() {
   </section>`;
 }
 
-// Une fois par semaine : rappel de sauvegarde en un geste (un site ne peut pas écrire un fichier sans geste de l'élève).
-function backupBanner() {
+// Toutes les deux semaines : rappel de sauvegarde en un geste (un site ne peut pas écrire un fichier sans geste de
+// l'élève). « Plus tard » le repousse de 2 jours.
+function backupPopupHtml() {
   if (!hasProgress() || daysSince(store.ui.backupLater) < 2) return '';
   const first = store.log[0] && store.log[0].t;
   const ref = store.ui.lastBackup || first;
   if (daysSince(ref) < BACKUP_DAYS) return '';
-  return `<section class="card banner" id="ban-back">
-    <p>${store.ui.lastBackup ? `Dernière sauvegarde il y a ${Math.floor(daysSince(store.ui.lastBackup))} jours.` : 'Votre progression n’a jamais été sauvegardée.'} Une sauvegarde par semaine évite de tout perdre en changeant de téléphone ou si le navigateur efface ses données.</p>
-    <div class="actions"><button class="primary" id="ban-save">Sauvegarder ma progression</button><button class="link" id="ban-back-later">Plus tard</button></div>
-  </section>`;
+  return `<div class="modal-box popup" id="ban-back" role="dialog" aria-modal="true" aria-labelledby="pop-t">
+    <h2 id="pop-t">💾 Sauvegarder ma progression</h2>
+    <p>${store.ui.lastBackup ? `Dernière sauvegarde il y a ${Math.floor(daysSince(store.ui.lastBackup))} jours.` : 'Votre progression n’a jamais été sauvegardée.'} Une sauvegarde toutes les deux semaines évite de tout perdre en changeant de téléphone ou si le navigateur efface ses données.</p>
+    <button class="primary" id="ban-save">Sauvegarder maintenant</button>
+    <button class="link" id="ban-back-later">Plus tard (dans 2 jours)</button>
+  </div>`;
 }
 
-function homeBanners() {
-  return installBanner() || restoreHint() || backupBanner();
+// Une seule fenêtre à la fois, l'installation d'abord (elle protège la progression sur iPhone).
+let popupShown = false; // une fenêtre au plus par ouverture de l'application
+function homePopup() {
+  if (popupShown) return;
+  const html = installPopupHtml() || backupPopupHtml();
+  if (!html) return;
+  popupShown = true;
+  const box = document.createElement('div');
+  box.className = 'modal home-pop';
+  box.innerHTML = html;
+  document.body.appendChild(box);
+  const close = () => box.remove();
+  const on = (id, fn) => { const b = box.querySelector('#' + id); if (b) b.onclick = fn; };
+  on('ban-install', async () => { installPrompt.prompt(); await installPrompt.userChoice; installPrompt = null; close(); render(); });
+  on('ban-inst-later', () => { store.ui.installLater = new Date().toISOString(); persist(); close(); });
+  on('ban-save1', exportBackup);
+  on('ban-save', () => { exportBackup(); close(); });
+  on('ban-back-later', () => { store.ui.backupLater = new Date().toISOString(); persist(); close(); });
+  box.querySelector('button').focus();
 }
 
 function bindBanners() {
   const on = (id, fn) => { const b = document.getElementById(id); if (b) b.onclick = fn; };
-  on('ban-install', async () => { installPrompt.prompt(); await installPrompt.userChoice; installPrompt = null; render(); });
-  on('ban-inst-later', () => { store.ui.installLater = new Date().toISOString(); persist(); render(); });
-  on('ban-save1', exportBackup);
-  on('ban-save', () => { exportBackup(); render(); });
-  on('ban-back-later', () => { store.ui.backupLater = new Date().toISOString(); persist(); render(); });
   on('ban-restore', () => go('settings'));
   on('ban-rest-no', () => { store.ui.restoreSeen = true; persist(); render(); });
+}
+
+/* ---------- Menu ☰ en haut à droite ---------- */
+
+function toggleMenu() {
+  const btn = document.getElementById('btn-menu');
+  const old = document.querySelector('.top-menu');
+  if (old) { old.remove(); btn.setAttribute('aria-expanded', 'false'); return; }
+  const m = document.createElement('div');
+  m.className = 'top-menu-wrap';
+  m.innerHTML = `<div class="top-menu" role="menu">
+    <button role="menuitem" data-m="install">📲 Installer l’application <small>${isStandalone() ? 'déjà installée' : 'sur l’écran d’accueil'}</small></button>
+    <button role="menuitem" data-m="install">⏰ Rappel quotidien <small>${store.ui.reminderAdded ? 'déjà ajouté' : 'dans le calendrier du téléphone'}</small></button>
+    <button role="menuitem" data-m="save">💾 Sauvegarder ma progression <small>${store.ui.lastBackup ? `dernière il y a ${Math.floor(daysSince(store.ui.lastBackup))} j` : 'jamais faite'}</small></button>
+    <button role="menuitem" data-m="settings">⚙ Réglages <small>objectif, nouvelles cartes, restaurer une sauvegarde</small></button>
+    <button role="menuitem" data-m="privacy">🔒 Données et confidentialité</button>
+  </div>`;
+  document.body.appendChild(m);
+  btn.setAttribute('aria-expanded', 'true');
+  const close = () => { m.remove(); btn.setAttribute('aria-expanded', 'false'); };
+  // toucher à côté du menu le ferme (pointerdown : aussi au doigt, avant tout clic)
+  m.addEventListener('pointerdown', e => { if (!e.target.closest('.top-menu')) { e.preventDefault(); close(); } });
+  m.addEventListener('keydown', e => { if (e.key === 'Escape') { close(); btn.focus(); } });
+  m.onclick = e => {
+    const b = e.target.closest('[data-m]');
+    if (!b) return;
+    close();
+    const k = b.dataset.m;
+    if (k === 'save') { exportBackup(); toast('Sauvegarde téléchargée.'); return; }
+    go(k);
+  };
+  m.querySelector('[data-m]').focus();
 }
 
 /* ---------- Bascule Bio / Géol ---------- */
@@ -859,7 +948,7 @@ function welcomeCard() {
     <h2>${first ? 'Bienvenue ! Choisissez ce que vous travaillez' : `Ajoutez des chapitres de ${DISC_NAME[disc()]}`}</h2>
     <p>Vos révisions du jour piochent leurs nouvelles définitions dans <b>vos chapitres</b>. Pour l’instant, vous n’en avez choisi aucun en ${DISC_NAME[disc()]}.</p>
     <ol>
-      <li>Touchez <b>« Ajouter des chapitres »</b> ci-dessous (ou plus tard <b>« ＋ Ajouter des chapitres à mes révisions »</b> sur l’accueil).</li>
+      <li>Touchez <b>« Ajouter des chapitres »</b> ci-dessous (ou plus tard <b>« ＋ Mes chapitres »</b> sur l’accueil).</li>
       <li>Cochez les chapitres ou sous-parties déjà vus en cours. Touchez « Voir les sous-parties » pour choisir plus finement.</li>
       <li>Touchez <b>« Terminé »</b> : vos révisions espacées du jour sont prêtes.</li>
     </ol>
@@ -2263,7 +2352,7 @@ async function importBackup(file) {
     const data = JSON.parse(await file.text());
     if (data.app !== 'flashcards-bcpst' || !data.store || typeof data.store.cards !== 'object') throw new Error('fichier non reconnu');
     if (!await askConfirm(`Restaurer la sauvegarde du ${data.exported.slice(0, 10)} ? Elle remplace la progression actuelle de cet appareil.`, 'Restaurer')) return;
-    Object.assign(store, { cards: {}, log: [], days: {}, selection: [], picked: [], mesChapitres: undefined, schemaCards: {}, schemaLog: [], schemaDraw: {} }, data.store);
+    Object.assign(store, { cards: {}, log: [], days: {}, selection: [], picked: [], mesChapitres: undefined, schemaCards: {}, schemaLog: [], schemaDraw: {}, schemaDrawCards: {} }, data.store);
     pickedSet = new Set(store.picked);
     migrateRenames(deckRenames); // sauvegarde faite avant un renommage de terme
     // sauvegarde faite avant « Mes chapitres » : la liste est recréée comme pour une mise à jour
@@ -2300,15 +2389,6 @@ function icsReminder(time) {
     'DESCRIPTION:Ouvre l\'application Flashcards BCPST et faites vos cartes à revoir.',
     'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Flashcards BCPST', 'TRIGGER:PT0M', 'END:VALARM',
     'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
-}
-
-// Bouton de l'accueil : disparaît quand l'application est installée (ouverte par son icône) et que le rappel a été
-// ajouté. L'application ne peut pas lire le calendrier : « rappel ajouté » veut dire que l'élève a téléchargé le
-// fichier du rappel, ou a indiqué en avoir déjà un. La page reste accessible depuis les réglages.
-function installLabel() {
-  const reminder = !!store.ui.reminderAdded;
-  if (!isStandalone()) return reminder ? 'Installer l’application' : 'Installer l’application et les rappels';
-  return reminder ? '' : 'Ajouter le rappel quotidien';
 }
 
 function markReminder() {
@@ -2406,11 +2486,106 @@ function schemaStats(sc, now = new Date()) {
   return { total: sc.legendes.length, fresh, due };
 }
 
-function schemasHomeLabel() {
-  const list = schemasHere().filter(schemaInMine);
-  if (!list.length) return `(${plural(schemasHere().length, 'schéma', 'schémas')} en ${DISC_NAME[disc()]}, aucun dans mes chapitres)`;
-  const due = list.reduce((n, sc) => n + schemaStats(sc).due, 0);
-  return `(${plural(list.length, 'schéma', 'schémas')} dans mes chapitres${due ? ` : ${plural(due, 'légende à revoir', 'légendes à revoir')}` : ''})`;
+/* ---------- Schémas du jour : répétition espacée à l'échelle du schéma ---------- */
+// Au plus SCHEMA_DAY_MAX schémas par jour, pris dans « Mes chapitres » : les plus en retard d'abord, au plus un
+// nouveau. Un schéma se légende tant que ses légendes ne sont pas sues (toutes en révision, stabilité ≥ DRAW_READY_DAYS),
+// puis se dessine, avec son propre calendrier FSRS (store.schemaDrawCards) noté d'après le score du dessin.
+// Un dessin (10 à 15 min) compte pour deux schémas. La liste du jour est figée dans store.ui.schemaDay.
+const SCHEMA_DAY_MAX = 2;
+const DRAW_READY_DAYS = 7;
+
+function drawReady(sc) {
+  return sc.legendes.every(l => {
+    const st = store.schemaCards[schemaLabelId(sc, l)];
+    return st && st.state === State.Review && st.stability >= DRAW_READY_DAYS;
+  });
+}
+
+// mode et échéance d'un schéma, ou null s'il n'y a rien à faire aujourd'hui
+function schemaDue(sc, endDay) {
+  if (drawReady(sc)) {
+    const dc = store.schemaDrawCards[sc.id];
+    if (dc && new Date(dc.due) > endDay) return null;
+    return { mode: 'draw', due: dc ? dc.due : '0', fresh: false };
+  }
+  const st = schemaStats(sc);
+  if (st.fresh === st.total) return { mode: 'fill', due: '', fresh: true };
+  if (!st.due && !st.fresh) return null;
+  let due = '9';
+  for (const l of sc.legendes) {
+    const c = store.schemaCards[schemaLabelId(sc, l)];
+    if (c && c.state !== State.New && c.due < due) due = c.due;
+  }
+  return { mode: 'fill', due, fresh: false };
+}
+
+function schemaDayPlan() {
+  const key = dayKey();
+  let p = store.ui.schemaDay;
+  // refaite si le jour change, ou tant que rien n'est fait si la discipline ou « Mes chapitres » ont changé
+  const sig = disc() + ':' + myChapterCodes().join(',');
+  if (!p || p.day !== key || (p.sig !== sig && !p.items.some(x => x.done))) {
+    const endDay = endOfStudyDay();
+    const cand = schemasHere().filter(schemaInMine).map(sc => ({ sc, d: schemaDue(sc, endDay) })).filter(x => x.d);
+    const old = cand.filter(x => !x.d.fresh).sort((a, b) => (a.d.due < b.d.due ? -1 : a.d.due > b.d.due ? 1 : 0));
+    const fresh = cand.filter(x => x.d.fresh).sort((a, b) => (chapterOrder[a.sc.chapitre] ?? 999) - (chapterOrder[b.sc.chapitre] ?? 999));
+    let budget = SCHEMA_DAY_MAX;
+    const items = [];
+    for (const x of old) {
+      const cost = x.d.mode === 'draw' ? 2 : 1;
+      if (cost <= budget) { items.push({ id: x.sc.id, mode: x.d.mode, done: false }); budget -= cost; }
+    }
+    if (budget && fresh.length) items.push({ id: fresh[0].sc.id, mode: 'fill', done: false });
+    p = store.ui.schemaDay = { day: key, sig, items };
+    persist();
+  }
+  p.items = p.items.filter(x => schemaList.some(sc => sc.id === x.id));
+  return p;
+}
+
+function markSchemaDayDone(id, mode) {
+  const p = store.ui.schemaDay;
+  if (!p || p.day !== dayKey()) return;
+  const it = p.items.find(x => x.id === id && x.mode === mode);
+  if (it && !it.done) { it.done = true; persist(); }
+}
+
+// note du dessin pour son calendrier : < 60 % à revoir vite, < 90 % difficile, sinon su
+function gradeDraw(sc, ok, n) {
+  if (!drawReady(sc)) return; // dessin fait en avance, avant que les légendes soient sues : pas de calendrier
+  const pct = ok / Math.max(1, n);
+  const rating = pct < 0.6 ? Rating.Again : pct < 0.9 ? Rating.Hard : Rating.Good;
+  const now = new Date();
+  const saved = store.schemaDrawCards[sc.id];
+  const card = saved ? toCard(saved) : createEmptyCard(now);
+  store.schemaDrawCards[sc.id] = fromCard(scheduler.next(card, now, rating).card);
+}
+
+let schemaReturn = 'schemas'; // page où revenir après un schéma : liste libre ou schémas du jour
+
+function renderSchemasDay() {
+  const p = schemaDayPlan();
+  const left = p.items.filter(x => !x.done);
+  app.innerHTML = `
+    <p class="muted small">Au plus ${SCHEMA_DAY_MAX} schémas par jour, pris dans vos chapitres. Un schéma se légende tant que ses légendes ne sont pas sues, puis se dessine de mémoire. Un schéma réussi revient de plus en plus tard, un schéma raté revient vite. Un dessin compte pour deux schémas.</p>
+    ${p.items.map(x => {
+      const sc = schemaList.find(s => s.id === x.id);
+      const st = schemaStats(sc);
+      const tag = x.mode === 'draw' ? `À dessiner · ${plural(drawLabels(sc).length, 'légende', 'légendes')}`
+        : st.fresh === st.total ? `Nouveau · ${plural(st.total, 'légende', 'légendes')} à légender`
+        : `À légender · ${plural(st.due + st.fresh, 'légende à revoir', 'légendes à revoir')}`;
+      return `<section class="card sday ${x.done ? 'done' : ''}">
+        <span class="tag ${x.mode}">${x.done ? 'Fait ✓' : tag}</span>
+        <h3>${esc(x.mode === 'draw' ? sc.dessin || sc.titre : sc.titre)}</h3>
+        <button class="${x.done ? '' : 'primary'}" data-sd="${esc(x.id)}" data-mode="${x.mode}">${x.done ? 'Refaire' : x.mode === 'draw' ? 'Dessiner' : 'Légender'}</button>
+      </section>`;
+    }).join('') || '<p class="card">Rien à faire aujourd’hui en schémas.</p>'}
+    ${p.items.length && !left.length ? '<p class="card center">C’est tout pour aujourd’hui. L’entraînement libre reste ouvert pour en faire plus.</p>' : ''}
+    <div class="actions"><button id="go-schemas">Entraînement libre : tous les schémas</button></div>`;
+  app.querySelectorAll('[data-sd]').forEach(b => {
+    b.onclick = () => { schemaReturn = 'schemasday'; return b.dataset.mode === 'draw' ? startDraw(b.dataset.sd) : startSchema(b.dataset.sd); };
+  });
+  document.getElementById('go-schemas').onclick = () => go('schemas');
 }
 
 function renderSchemas() {
@@ -2423,6 +2598,7 @@ function renderSchemas() {
   for (const sc of list) (byChap[sc.chapitre] = byChap[sc.chapitre] || []).push(sc);
   const codes = Object.keys(byChap).sort((a, b) => (chapterOrder[a] ?? 999) - (chapterOrder[b] ?? 999) || a.localeCompare(b));
   app.innerHTML = `
+    ${mineLink()}
     <div class="seg mode" role="radiogroup" aria-label="Façon de s’entraîner">
       <button role="radio" data-mode="fill" aria-checked="${mode === 'fill'}">Compléter les légendes</button>
       <button role="radio" data-mode="draw" aria-checked="${mode === 'draw'}">Dessiner</button>
@@ -2450,7 +2626,8 @@ function renderSchemas() {
       : `<p class="card">Aucun schéma dans vos chapitres de ${DISC_NAME[disc()]} pour l’instant. Ajoutez des chapitres, ou choisissez « Tous les chapitres ».</p>`}`;
   app.querySelectorAll('[data-scope]').forEach(b => { b.onclick = () => { schemaScope = b.dataset.scope; render(); }; });
   app.querySelectorAll('[data-mode]').forEach(b => { b.onclick = () => { store.ui.schemaMode = b.dataset.mode; persist(); render(); }; });
-  app.querySelectorAll('[data-sc]').forEach(b => { b.onclick = () => (mode === 'draw' ? startDraw(b.dataset.sc) : startSchema(b.dataset.sc)); });
+  app.querySelectorAll('[data-sc]').forEach(b => { b.onclick = () => { schemaReturn = 'schemas'; return mode === 'draw' ? startDraw(b.dataset.sc) : startSchema(b.dataset.sc); }; });
+  bindMineLink();
 }
 
 function schemaOptions(sc, l) {
@@ -2531,6 +2708,8 @@ function renderSchema() {
   const left = asked.filter(x => !x.ok);
   const finished = asked.every(x => x.graded) && !left.length;
   const firstOk = asked.filter(x => x.firstOk).length;
+  if (finished) markSchemaDayDone(r.sc.id, 'fill');
+  const fromDay = schemaReturn === 'schemasday';
   app.innerHTML = `
     <h2 class="section">${esc(r.sc.titre)}</h2>
     ${r.ahead ? '<p class="muted small">Toutes les légendes de ce schéma sont à jour : révision en avance.</p>' : ''}
@@ -2546,7 +2725,7 @@ function renderSchema() {
     }).join('')}</ol>
     ${finished ? `<section class="card center"><p class="big">${firstOk} / ${asked.length} du premier coup</p>
       <p class="muted">${firstOk === asked.length ? 'Toutes les légendes sont justes.' : 'Les légendes ratées reviendront plus vite.'}</p></section>` : ''}
-    <div class="actions">${finished ? `${schemaNextId() ? '<button class="primary" id="sch-next">Schéma suivant</button>' : ''}<button id="sch-list">Retour aux schémas</button>`
+    <div class="actions">${finished ? `${!fromDay && schemaNextId() ? '<button class="primary" id="sch-next">Schéma suivant</button>' : ''}<button id="sch-list" class="${fromDay ? 'primary' : ''}">${fromDay ? 'Retour aux schémas du jour' : 'Retour aux schémas'}</button>`
       : `<button id="sch-list">Arrêter là <small>les réponses déjà données sont enregistrées</small></button>`}</div>`;
   // numéros du schéma : zone de toucher agrandie, couleur selon la réponse
   const svg = app.querySelector('#plate svg');
@@ -2574,7 +2753,7 @@ function renderSchema() {
     li.onclick = () => openSchemaMenu(+li.dataset.n);
     li.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openSchemaMenu(+li.dataset.n); } };
   });
-  document.getElementById('sch-list').onclick = () => { schemaRun = null; viewStack = viewStack.filter(v => v !== 'schema'); view = 'schemas'; render(); };
+  document.getElementById('sch-list').onclick = () => { schemaRun = null; viewStack = viewStack.filter(v => v !== 'schema'); view = schemaReturn; if (viewStack[viewStack.length - 1] === view) viewStack.pop(); render(); };
   const nx = document.getElementById('sch-next');
   if (nx) nx.onclick = () => { const id = schemaNextId(); view = 'schemas'; startSchema(id); viewStack = viewStack.filter(v => v !== 'schema'); };
 }
@@ -2590,7 +2769,8 @@ function schemaNextId() {
 /* ---------- Schémas : dessiner de mémoire ---------- */
 // L'élève dessine le schéma (stylo 8 couleurs, gomme, trait de légende, texte au clavier), puis affiche le schéma
 // légendé et coche les légendes justes de son dessin. Seul le score est gardé (store.schemaDraw), jamais le dessin.
-// Ce score est auto-évalué : il reste séparé du calendrier et des statistiques du mode « Compléter ».
+// Ce score est auto-évalué : il reste séparé des statistiques du mode « Compléter ». Une fois les légendes sues, il
+// règle le calendrier du dessin (store.schemaDrawCards, voir « Schémas du jour »).
 const DRAW_COLORS = [['#1d2321', 'noir'], ['#d62828', 'rouge'], ['#f77f00', 'orange'], ['#e6b800', 'jaune'],
   ['#2a9d4f', 'vert'], ['#1d4ed8', 'bleu'], ['#7b2cbf', 'violet'], ['#8b5a2b', 'marron']];
 const DRAW_KEEP = 30; // essais gardés par schéma
@@ -2680,7 +2860,7 @@ function renderDessin() {
         <div class="actions"><button class="primary" id="d-save">Enregistrer : ${r.checks.size} / ${labels.length}</button></div>`
       : `<section class="card center"><p class="big">${r.result.ok} / ${r.result.n} légendes justes (${Math.round(100 * r.result.ok / Math.max(1, r.result.n))} %)</p>
         <p class="muted">${drawSummary(r.sc)}</p></section>
-        <div class="actions"><button class="primary" id="d-again">Redessiner ce schéma</button><button id="d-list">Retour aux schémas</button></div>`}`;
+        <div class="actions"><button class="primary" id="d-again">Redessiner ce schéma</button><button id="d-list">${schemaReturn === 'schemasday' ? 'Retour aux schémas du jour' : 'Retour aux schémas'}</button></div>`}`;
   setupCanvas();
   app.querySelectorAll('[data-tool]').forEach(b => { b.onclick = () => { r.tool = b.dataset.tool; renderTools(); }; });
   app.querySelectorAll('[data-color]').forEach(b => { b.onclick = () => { r.color = b.dataset.color; if (r.tool === 'eraser') r.tool = 'pen'; renderTools(); }; });
@@ -2697,11 +2877,13 @@ function renderDessin() {
     const h = store.schemaDraw[r.sc.id] || (store.schemaDraw[r.sc.id] = []);
     h.push(r.result);
     if (h.length > DRAW_KEEP) h.splice(0, h.length - DRAW_KEEP);
+    gradeDraw(r.sc, r.result.ok, r.result.n);
+    markSchemaDayDone(r.sc.id, 'draw');
     persist();
     r.phase = 'done'; render();
   });
-  on('d-again', () => { viewStack = viewStack.filter(v => v !== 'dessin'); view = 'schemas'; startDraw(r.sc.id); });
-  on('d-list', () => { drawRun = null; viewStack = viewStack.filter(v => v !== 'dessin'); view = 'schemas'; render(); });
+  on('d-again', () => { viewStack = viewStack.filter(v => v !== 'dessin'); view = schemaReturn; if (viewStack[viewStack.length - 1] === view) viewStack.pop(); startDraw(r.sc.id); });
+  on('d-list', () => { drawRun = null; viewStack = viewStack.filter(v => v !== 'dessin'); view = schemaReturn; if (viewStack[viewStack.length - 1] === view) viewStack.pop(); render(); });
 }
 
 function drawSummary(sc) {

@@ -36,6 +36,8 @@ check('tout décocher', (await p.$$('input.pick:checked')).length === 0);
 for (const i of [0, 1, 2]) await (await p.$$('input.pick'))[i].click();
 // conservation après rechargement
 await p.reload();
+if (await p.$('#ban-inst-later')) await p.click('#ban-inst-later'); // fenêtre d'installation (téléphone)
+await p.click('#go-libre'); // entraînement libre
 await p.waitForSelector('#go-picked');
 const label = (await p.textContent('#go-picked')).replace(/\s+/g, ' ').trim();
 check('accueil : ' + label, /3 définitions/.test(label) && /3 jamais vues/.test(label));
@@ -49,6 +51,7 @@ await p.evaluate(() => {
   localStorage.setItem('fc-bcpst-v1', JSON.stringify(s));
 });
 await p.reload();
+await p.click('#go-libre');
 await p.click('#go-picked');
 if (await p.$('#cards-go')) await p.click('#cards-go');
 await p.waitForSelector('.flash');

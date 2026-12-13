@@ -16,6 +16,8 @@ const saved = page => page.evaluate(() => JSON.parse(localStorage.getItem('fc-bc
 const browser = await chromium.launch();
 const ctx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block', acceptDownloads: true });
 const page = await ctx.newPage();
+// fenêtre d'installation (téléphone non installé) : fermée dès qu'elle apparaît
+await page.addLocatorHandler(page.locator('#ban-inst-later'), l => l.click());
 const errors = [];
 page.on('pageerror', e => errors.push(e.message));
 page.on('dialog', d => d.accept());
@@ -104,16 +106,20 @@ await page.click('#sch-list');
 // 6. Sauvegarde puis restauration dans un navigateur neuf
 await page.goto(URL);
 await page.waitForSelector('#go-all');
-await page.click('#btn-settings');
+await page.click('#btn-menu');
+await page.click('.top-menu [data-m="settings"]');
 const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#export')]);
 const backupPath = '/tmp/sauvegarde-schemas.json';
 await dl.saveAs(backupPath);
 const ctx2 = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
 const p2 = await ctx2.newPage();
+// fenêtre d'installation (téléphone non installé) : fermée dès qu'elle apparaît
+await p2.addLocatorHandler(p2.locator('#ban-inst-later'), l => l.click());
 p2.on('pageerror', e => errors.push(e.message));
 await p2.goto(URL);
 await p2.waitForSelector('#wel-add');
-await p2.click('#btn-settings');
+await p2.click('#btn-menu');
+await p2.click('.top-menu [data-m="settings"]');
 await p2.setInputFiles('#import', backupPath);
 await p2.waitForSelector('#m-ok');
 await p2.click('#m-ok');
@@ -125,6 +131,8 @@ check(JSON.stringify(r.cards) === JSON.stringify(after.cards), 'sauvegarde resta
 // 7. Ancien stockage sans schémas (élève qui met à jour) : l'appli démarre et le mode fonctionne
 const ctx3 = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
 const p3 = await ctx3.newPage();
+// fenêtre d'installation (téléphone non installé) : fermée dès qu'elle apparaît
+await p3.addLocatorHandler(p3.locator('#ban-inst-later'), l => l.click());
 p3.on('pageerror', e => errors.push(e.message));
 const legacy = { ...before }; delete legacy.schemaCards; delete legacy.schemaLog;
 await p3.addInitScript(s => { if (!localStorage.getItem('fc-bcpst-v1')) localStorage.setItem('fc-bcpst-v1', s); }, JSON.stringify(legacy));
