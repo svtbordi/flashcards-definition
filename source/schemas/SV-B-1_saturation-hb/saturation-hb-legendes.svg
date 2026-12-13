@@ -21,7 +21,7 @@
 <line x1="321" y1="390" x2="330" y2="390" stroke="#111" stroke-width="3"/><text x="314.0" y="397.0" font-size="21" text-anchor="end" fill="#111" >50</text>
 <line x1="321" y1="140" x2="330" y2="140" stroke="#111" stroke-width="3"/><text x="314.0" y="147.0" font-size="21" text-anchor="end" fill="#111" >100</text>
 <text x="320.0" y="78.0" font-size="23" text-anchor="start" fill="#111" >% de saturation en O<tspan font-size="70%" dy="6">2</tspan><tspan dy="-6">​</tspan></text>
-<text x="1297.2" y="648.0" font-size="23" text-anchor="start" fill="#111" >P<tspan font-size="70%" dy="6">O2</tspan><tspan dy="-6">​</tspan> (kPa)</text>
+<text x="1297.2" y="648.0" font-size="23" text-anchor="start" fill="#111" >P<tspan font-size="70%" dy="6">O<tspan font-size="80%" dy="4">2</tspan></tspan><tspan dy="-10">​</tspan> (kPa)</text>
 <line x1="272.0" y1="144.0" x2="272.0" y2="255.2" stroke="#7BC86C" stroke-width="4" marker-start="url(#mVC)" marker-end="url(#mVC)"/>
 <line x1="244.0" y1="144.0" x2="244.0" y2="473.0" stroke="#1E8A3E" stroke-width="4" marker-start="url(#mVF)" marker-end="url(#mVF)"/>
 <line x1="244.0" y1="479.0" x2="244.0" y2="552.8" stroke="#1E8A3E" stroke-width="4" stroke-dasharray="7 6" marker-end="url(#mVF)"/>
@@ -43,11 +43,11 @@
 <g class="legende" data-n="2" data-terme="pH bas, T plus élevée, hausse de la PCO₂">
 <text x="735.0" y="547.0" font-size="21" text-anchor="start" fill="#1F5FBF" >pH bas,</text>
 <text x="735.0" y="574.0" font-size="21" text-anchor="start" fill="#1F5FBF" >T plus élevée,</text>
-<text x="735.0" y="601.0" font-size="21" text-anchor="start" fill="#1F5FBF" >hausse de la P<tspan font-size="70%" dy="6">CO2</tspan><tspan dy="-6">​</tspan></text>
+<text x="735.0" y="601.0" font-size="21" text-anchor="start" fill="#1F5FBF" >hausse de la P<tspan font-size="70%" dy="6">CO<tspan font-size="80%" dy="4">2</tspan></tspan><tspan dy="-10">​</tspan></text>
 </g>
 <g class="legende" data-n="3" data-terme="Diminution du pH, hausse de la PCO₂, augmentation de la température">
 <text x="735.0" y="370.0" font-size="21" text-anchor="start" fill="#1E8A3E" >Diminution du pH,</text>
-<text x="735.0" y="397.0" font-size="21" text-anchor="start" fill="#1E8A3E" >hausse de la P<tspan font-size="70%" dy="6">CO2</tspan><tspan dy="-6">​</tspan>,</text>
+<text x="735.0" y="397.0" font-size="21" text-anchor="start" fill="#1E8A3E" >hausse de la P<tspan font-size="70%" dy="6">CO<tspan font-size="80%" dy="4">2</tspan></tspan><tspan dy="-10">​</tspan>,</text>
 <text x="735.0" y="424.0" font-size="21" text-anchor="start" fill="#1E8A3E" >augmentation de la</text>
 <text x="735.0" y="451.0" font-size="21" text-anchor="start" fill="#1E8A3E" >température</text>
 </g>
