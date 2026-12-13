@@ -25,6 +25,7 @@ async function open(direction) {
     if (!localStorage.getItem('fc-bcpst-v1')) localStorage.setItem('fc-bcpst-v1', JSON.stringify({ selection: ['SV-A'], settings: { direction: d } }));
   }, direction);
   await p.goto(`${base}/`);
+  await p.click('#go-libre'); // entraînement libre
   await p.waitForSelector('#go-last');
   return p;
 }

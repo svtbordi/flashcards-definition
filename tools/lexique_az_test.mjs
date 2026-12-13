@@ -48,6 +48,7 @@ check('sommaire par chapitre', !!(await p.$('[data-part="SV-A"]')) && !(await p.
 await p.click('[data-mode="az"]');
 check('lettre gardée en revenant', (await p.getAttribute('[data-letter="#"]', 'aria-pressed')) === 'true');
 await p.click('#btn-back');
+await p.click('#go-libre'); // entraînement libre
 await p.waitForSelector('#go-picked');
 check('accueil : 3 cochées', (await p.textContent('#go-picked')).includes('3 définitions'));
 const wide = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth);

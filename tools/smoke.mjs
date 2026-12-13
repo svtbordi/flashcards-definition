@@ -11,6 +11,7 @@ const okModal = async () => { await page.waitForSelector('#m-ok'); await page.cl
 await page.goto('http://localhost:8765/');
 await page.waitForSelector('#go-all');
 await page.screenshot({ path: `${shots}/1-accueil.png` });
+await page.click('#go-libre');
 await page.click('#go-choose');
 await page.click('[data-toggle="SV-G"]');
 await page.check('input[data-code="SV-G-1"]');
@@ -37,14 +38,17 @@ const state = await page.evaluate(() => JSON.parse(localStorage.getItem('fc-bcps
 console.log('cartes notées', Object.keys(state.cards).length, 'jour', JSON.stringify(Object.values(state.days)[0]), 'log', state.log.length);
 await page.click('#btn-back');
 await page.click('#btn-back');
-await page.waitForSelector('#go-started');
+await page.waitForSelector('#go-started'); // entraînement libre
 await page.screenshot({ path: `${shots}/5-accueil-apres.png` });
-console.log('accueil :', (await page.textContent('.hero')).replace(/\s+/g, ' ').trim());
 console.log('commencés :', (await page.textContent('#go-started')).replace(/\s+/g, ' ').trim());
+await page.click('#btn-back');
+if (await page.$('#ban-inst-later')) await page.click('#ban-inst-later'); // fenêtre d'installation (téléphone)
+console.log('accueil :', (await page.textContent('.tiles')).replace(/\s+/g, ' ').trim());
 await page.click('#go-progress');
 await page.screenshot({ path: `${shots}/6-progression.png`, fullPage: true });
 await page.click('#btn-back');
-await page.click('#btn-settings');
+await page.click('#btn-menu');
+await page.click('.top-menu [data-m="settings"]');
 await page.setInputFiles('#xlsx', '/mnt/project-files/definitions/definitions_SVT.xlsx');
 await okModal();
 console.log('toast :', await page.textContent('#toast'));
@@ -52,7 +56,8 @@ await page.screenshot({ path: `${shots}/7-reglages.png`, fullPage: true });
 const after = await page.evaluate(() => JSON.parse(localStorage.getItem('fc-bcpst-v1')));
 console.log('progression conservée après import :', Object.keys(after.cards).length);
 await page.click('#btn-back');
-await page.click('#go-install');
+await page.click('#btn-menu');
+await page.click('.top-menu [data-m="install"]');
 await page.screenshot({ path: `${shots}/8-installer.png` });
 const sw = await page.evaluate(async () => (await navigator.serviceWorker.getRegistration()) ? 'sw ok' : 'pas de sw');
 console.log(sw, 'erreurs :', errors);
