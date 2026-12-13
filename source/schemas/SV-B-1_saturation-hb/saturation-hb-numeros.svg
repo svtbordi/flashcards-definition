@@ -34,7 +34,7 @@
 <line x1="679.8" y1="640" x2="679.8" y2="649" stroke="#111" stroke-width="3"/><text x="679.8" y="670.0" font-size="19" text-anchor="middle" fill="#1F5FBF" >5,3</text>
 <line x1="1207.8" y1="640" x2="1207.8" y2="649" stroke="#111" stroke-width="3"/><text x="1207.8" y="670.0" font-size="19" text-anchor="middle" fill="#D62828" >13,3</text>
 <line x1="563.0" y1="716.0" x2="644.8" y2="716.0" stroke="#111" stroke-width="2.6" marker-end="url(#mK)"/>
-<text x="350.0" y="800.0" font-size="22" text-anchor="start" fill="#111" >P<tspan font-size="70%" dy="6">50</tspan><tspan dy="-6">​</tspan> augmente ⇒ forme T stabilisée ⇒ affinité diminue ⇒ relargage favorisé</text>
+<text x="560.0" y="800.0" font-size="22" text-anchor="end" fill="#111" >P<tspan font-size="70%" dy="6">50</tspan><tspan dy="-6">​</tspan> augmente ⇒</text>
 </g>
 <g class="legende" data-n="1" data-terme="pH plus élevé, T plus faible">
 <circle cx="1036.0" cy="260.0" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="1036.0" y="266.0" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">1</text>
@@ -53,5 +53,8 @@
 </g>
 <g class="legende" data-n="6" data-terme="Effet Bohr">
 <circle cx="206.0" cy="555.0" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="206.0" y="561.0" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">6</text>
+</g>
+<g class="legende" data-n="7" data-terme="forme T stabilisée ⇒ affinité diminue ⇒ relargage favorisé">
+<circle cx="584.0" cy="793.0" r="15" fill="#fff" stroke="#111" stroke-width="2"/><text x="584.0" y="799.0" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">7</text>
 </g>
 </svg>
