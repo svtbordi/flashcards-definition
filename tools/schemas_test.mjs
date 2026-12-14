@@ -47,7 +47,14 @@ check(Object.keys(before.cards).length > 0, `définitions travaillées : ${Objec
 // 2. Bascule Bio / Géol
 check(await page.$('#go-schemas') !== null, `Bio : bouton présent (« ${await text(page, '#go-schemas')} »)`);
 await page.click('.disc button[data-disc="geol"]');
-check(await page.$('#go-schemas') === null, 'Géol : pas de bouton (aucun schéma de géologie)');
+check(await page.$('#go-schemas') !== null, `Géol : bouton présent (« ${await text(page, '#go-schemas')} »)`);
+await page.click('#go-schemas');
+await page.waitForSelector('[data-scope]');
+await page.click('[data-scope="all"]');
+const geol = await page.$$eval('[data-sc]', bs => bs.map(b => b.dataset.sc));
+check(geol.length === 1 && geol[0] === 'lithospheres', `Géol, tous les chapitres : ${geol.join(', ')}`);
+await page.goto(URL);
+await page.waitForSelector('#go-all');
 await page.click('.disc button[data-disc="bio"]');
 
 // 3. Liste : Mes chapitres puis Tous
@@ -57,7 +64,7 @@ const mine = await page.$$eval('[data-sc]', bs => bs.map(b => b.dataset.sc));
 check(mine.length === 3 && mine.every(id => ['neurone', 'potentiel-action', 'synapse-neuromusculaire'].includes(id)), `Mes chapitres : ${mine.join(', ')}`);
 await page.click('[data-scope="all"]');
 const all = await page.$$eval('[data-sc]', bs => bs.map(b => b.dataset.sc));
-check(all.length === 32, `Tous les chapitres : ${all.length} schémas`);
+check(all.length === 32, `Bio, tous les chapitres : ${all.length} schémas`);
 await page.screenshot({ path: '/tmp/s1-liste.png', fullPage: true });
 await page.click('[data-scope="mine"]');
 
