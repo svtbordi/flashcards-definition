@@ -37,6 +37,8 @@ TITRES = {
     'jonction-communicante': 'Jonction entre deux cellules épithéliales (4)',
     # « pulmonaire » contient « air » (légende) : titre neutre
     'surface-pulmonaire': 'Surface d’échange respiratoire chez un Mammifère',
+    # « Géotherme terrestre » contient la légende « Géotherme » : titre neutre
+    'geotherme': 'Température en fonction de la profondeur dans la Terre',
 }
 
 
