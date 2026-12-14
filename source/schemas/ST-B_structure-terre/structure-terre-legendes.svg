@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1480" font-family="Arial, Helvetica, sans-serif">
+<title>Structure interne de la Terre</title>
+<style>.contour{fill:none;stroke:#111;stroke-width:2.4}</style>
+<rect width="2000" height="1480" fill="#fff"/>
+<g id="dessin">
+<path id="manteau-superieur" d="M331.7,241.0 A1250.0,1250.0 0 0 1 1268.3,241.0 L800,1400 Z" fill="#9BCB3F"/>
+<path id="manteau-inferieur" d="M501.6,661.5 A796.5,796.5 0 0 1 1098.4,661.5 L800,1400 Z" fill="#DCE23A"/>
+<path id="noyau-externe" d="M621.2,957.4 A477.3544973544974,477.3544973544974 0 0 1 978.8,957.4 L800,1400 Z" fill="#F2836B"/>
+<path id="graine" d="M737.1,1244.4 A167.8306878306878,167.8306878306878 0 0 1 862.9,1244.4 L800,1400 Z" fill="#C9C9C9"/>
+<path id="manteau-litho-c" d="M347.5,280.0 A1208.0,1208.0 0 0 1 800.0,192.0 L800.0,290.0 A1110.0,1110.0 0 0 0 384.2,370.8 Z" fill="#00A955"/>
+<path id="manteau-litho-o" d="M800.0,165.4 A1234.6,1234.6 0 0 1 1262.5,255.3 L1215.8,370.8 A1110.0,1110.0 0 0 0 800.0,290.0 Z" fill="#00A955"/>
+<path id="croute-continentale" d="M331.7,241.0 A1250.0,1250.0 0 0 1 800.0,150.0 L800.0,192.0 A1208.0,1208.0 0 0 0 347.5,280.0 Z" fill="#FBD9D6"/>
+<path id="croute-oceanique" d="M800.0,150.0 A1250.0,1250.0 0 0 1 1268.3,241.0 L1262.5,255.3 A1234.6,1234.6 0 0 0 800.0,165.4 Z" fill="#91D6E7"/>
+<g id="motifs"><path d="M355.5,264.1 h10 M360.5,259.1 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M389.2,251.6 h10 M394.2,246.6 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M423.3,240.1 h10 M428.3,235.1 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M457.7,229.6 h10 M462.7,224.6 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M492.4,220.2 h10 M497.4,215.2 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M527.4,211.8 h10 M532.4,206.8 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M562.6,204.4 h10 M567.6,199.4 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M598.0,198.0 h10 M603.0,193.0 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M633.6,192.7 h10 M638.6,187.7 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M669.3,188.5 h10 M674.3,183.5 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M705.1,185.3 h10 M710.1,180.3 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M741.1,183.2 h10 M746.1,178.2 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M777.0,182.1 h10 M782.0,177.1 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M366.7,242.7 h10 M371.7,237.7 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M401.1,230.6 h10 M406.1,225.6 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M435.8,219.4 h10 M440.8,214.4 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M470.8,209.3 h10 M475.8,204.3 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M506.1,200.3 h10 M511.1,195.3 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M541.7,192.3 h10 M546.7,187.3 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M577.5,185.3 h10 M582.5,180.3 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M613.4,179.4 h10 M618.4,174.4 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M649.5,174.6 h10 M654.5,169.6 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M685.8,170.8 h10 M690.8,165.8 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M722.1,168.2 h10 M727.1,163.2 v10" stroke="#6B6B6B" stroke-width="1.5"/><path d="M758.6,166.5 h10 M763.6,161.5 v10" stroke="#6B6B6B" stroke-width="1.5"/></g>
+<g id="limites">
+<path d="M347.5,280.0 A1208.0,1208.0 0 0 1 800.0,192.0" fill="none" stroke="#111" stroke-width="2.6"/><path d="M800.0,165.4 A1234.6,1234.6 0 0 1 1262.5,255.3" fill="none" stroke="#111" stroke-width="2.6"/>
+<line x1="800.0" y1="150.0" x2="800.0" y2="192.0" stroke="#111" stroke-width="2"/>
+<path d="M384.2,370.8 A1110.0,1110.0 0 0 1 1215.8,370.8" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="10 6"/>
+<path d="M448.1,528.9 A939.5,939.5 0 0 1 1151.9,528.9" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="6 5"/><path d="M470.7,585.0 A879.0,879.0 0 0 1 1129.3,585.0" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="6 5"/>
+<path d="M501.6,661.5 A796.5,796.5 0 0 1 1098.4,661.5" fill="none" stroke="#111" stroke-width="2.4"/><path d="M621.2,957.4 A477.3544973544974,477.3544973544974 0 0 1 978.8,957.4" fill="none" stroke="#111" stroke-width="2.6"/><path d="M737.1,1244.4 A167.8306878306878,167.8306878306878 0 0 1 862.9,1244.4" fill="none" stroke="#111" stroke-width="2.4"/>
+<path class="contour" d="M800,1400 L331.7,241.0 A1250,1250 0 0 1 1268.3,241.0 Z"/>
+</g>
+</g>
+<g id="reperes"><text x="800.0" y="1448.0" font-size="20" text-anchor="middle" fill="#555" >Centre de la Terre</text><line x1="800.0" y1="1406.0" x2="800.0" y2="1426.0" stroke="#555" stroke-width="1.5"/><text x="40.0" y="1440.0" font-size="18" text-anchor="start" fill="#555" font-style="italic">Échelle des profondeurs non respectée (0-100 km et 100-700 km dilatés)</text><text x="1415.0" y="92.0" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">Péridotite</text><text x="1665.0" y="92.0" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">Olivine (Mg,Fe)₂SiO₄</text><line x1="1266.5" y1="255.3" x2="1770.0" y2="255.3" stroke="#888" stroke-width="1.2" stroke-dasharray="4 4"/><line x1="1256.5" y1="280.0" x2="1770.0" y2="280.0" stroke="#888" stroke-width="1.2" stroke-dasharray="4 4"/><line x1="1230.3" y1="344.9" x2="1770.0" y2="344.9" stroke="#888" stroke-width="1.2" stroke-dasharray="4 4"/><line x1="1219.8" y1="370.8" x2="1770.0" y2="370.8" stroke="#888" stroke-width="1.2" stroke-dasharray="4 4"/><line x1="1155.9" y1="528.9" x2="1770.0" y2="528.9" stroke="#888" stroke-width="1.2" stroke-dasharray="4 4"/><line x1="1133.3" y1="585.0" x2="1770.0" y2="585.0" stroke="#888" stroke-width="1.2" stroke-dasharray="4 4"/><line x1="1102.4" y1="661.5" x2="1770.0" y2="661.5" stroke="#888" stroke-width="1.2" stroke-dasharray="4 4"/><text x="1415.0" y="273.6" font-size="18" text-anchor="middle" fill="#111" >à plagioclase</text><text x="1415.0" y="318.4" font-size="18" text-anchor="middle" fill="#111" >à spinelle</text><text x="1415.0" y="509.2" font-size="18" text-anchor="middle" fill="#111" >à grenat</text><text x="1415.0" y="695.5" font-size="18" text-anchor="middle" fill="#111" >à bridgmanite</text><text x="1400.0" y="392.8" font-size="17" text-anchor="start" fill="#555" >LVZ</text><text x="1328.0" y="350.9" font-size="15" text-anchor="end" fill="#555" >80 km</text><text x="1816.0" y="591.2" font-size="21" text-anchor="start" fill="#111" >Zone de</text><text x="1816.0" y="616.2" font-size="21" text-anchor="start" fill="#111" >transition</text><text x="333.5" y="288.0" font-size="20" text-anchor="end" fill="#111" >30 km</text><text x="370.2" y="378.8" font-size="20" text-anchor="end" fill="#111" >100 km</text><text x="434.1" y="536.9" font-size="20" text-anchor="end" fill="#111" >410 km</text><text x="487.6" y="669.5" font-size="20" text-anchor="end" fill="#111" >670 km</text><text x="607.2" y="965.4" font-size="20" text-anchor="end" fill="#111" >2 900 km</text><text x="723.1" y="1252.4" font-size="20" text-anchor="end" fill="#111" >5 150 km</text><text x="786.0" y="1408.0" font-size="20" text-anchor="end" fill="#111" >6 370 km</text><text x="456.7" y="593.0" font-size="18" text-anchor="end" fill="#555" >520 km</text><text x="317.7" y="249.0" font-size="18" text-anchor="end" fill="#555" >0 km</text><line x1="321.7" y1="241.0" x2="331.7" y2="241.0" stroke="#111" stroke-width="1.8"/><line x1="337.5" y1="280.0" x2="347.5" y2="280.0" stroke="#111" stroke-width="1.8"/><line x1="374.2" y1="370.8" x2="384.2" y2="370.8" stroke="#111" stroke-width="1.8"/><line x1="438.1" y1="528.9" x2="448.1" y2="528.9" stroke="#111" stroke-width="1.8"/><line x1="460.7" y1="585.0" x2="470.7" y2="585.0" stroke="#111" stroke-width="1.8"/><line x1="491.6" y1="661.5" x2="501.6" y2="661.5" stroke="#111" stroke-width="1.8"/><line x1="611.2" y1="957.4" x2="621.2" y2="957.4" stroke="#111" stroke-width="1.8"/><line x1="727.1" y1="1244.4" x2="737.1" y2="1244.4" stroke="#111" stroke-width="1.8"/><path d="M78,243.0 h-8 v125.8 h8" fill="none" stroke="#111" stroke-width="2.2"/><path d="M78,372.8 h-8 v286.7 h8" fill="none" stroke="#111" stroke-width="2.2"/><line x1="80.0" y1="372.8" x2="294.2" y2="372.8" stroke="#888" stroke-width="1" stroke-dasharray="3 4"/><line x1="80.0" y1="661.5" x2="411.6" y2="661.5" stroke="#888" stroke-width="1" stroke-dasharray="3 4"/><line x1="80.0" y1="370.8" x2="294.2" y2="370.8" stroke="#888" stroke-width="1" stroke-dasharray="3 4"/><path d="M1782,528.9 h8 v132.6 h-8" fill="none" stroke="#111" stroke-width="2.2"/></g>
+<g id="legendes">
+<g class="legende" data-n="1" data-terme="Croûte continentale">
+<line x1="500.0" y1="80.0" x2="566.3" y2="197.7" stroke="#111" stroke-width="1.8"/>
+<text x="500.0" y="70.0" font-size="21" text-anchor="middle" fill="#111" >Croûte continentale</text>
+</g>
+<g class="legende" data-n="2" data-terme="Croûte océanique">
+<line x1="1130.0" y1="80.0" x2="1036.9" y2="181.2" stroke="#111" stroke-width="1.8"/>
+<text x="1130.0" y="70.0" font-size="21" text-anchor="middle" fill="#111" >Croûte océanique</text>
+</g>
+<g class="legende" data-n="3" data-terme="Lithosphère">
+<text x="85.0" y="313.9" font-size="21" text-anchor="start" fill="#111" >Lithosphère</text>
+</g>
+<g class="legende" data-n="4" data-terme="Asthénosphère">
+<text x="85.0" y="524.2" font-size="21" text-anchor="start" fill="#111" >Asthénosphère</text>
+</g>
+<g class="legende" data-n="5" data-terme="Moho">
+<line x1="565.2" y1="241.6" x2="560.4" y2="218.0" stroke="#111" stroke-width="1.8"/>
+<text x="560.0" y="268.1" font-size="21" text-anchor="middle" fill="#111" >Moho</text>
+<line x1="1038.1" y1="225.3" x2="1044.9" y2="192.0" stroke="#111" stroke-width="1.8"/>
+<text x="1045.3" y="252.0" font-size="21" text-anchor="middle" fill="#111" >Moho</text>
+</g>
+<g class="legende" data-n="6" data-terme="Discontinuité de Gutenberg">
+<text x="1018.8" y="951.4" font-size="21" text-anchor="start" fill="#111" >Discontinuité</text>
+<text x="1018.8" y="976.4" font-size="21" text-anchor="start" fill="#111" >de Gutenberg</text>
+</g>
+<g class="legende" data-n="7" data-terme="Discontinuité de Lehmann">
+<text x="902.9" y="1238.4" font-size="21" text-anchor="start" fill="#111" >Discontinuité</text>
+<text x="902.9" y="1263.4" font-size="21" text-anchor="start" fill="#111" >de Lehmann</text>
+</g>
+<g class="legende" data-n="8" data-terme="Manteau supérieur solide">
+<text x="800.0" y="372.5" font-size="21" text-anchor="middle" fill="#111" >Manteau supérieur</text>
+<text x="800.0" y="397.5" font-size="21" text-anchor="middle" fill="#111" >solide</text>
+</g>
+<g class="legende" data-n="9" data-terme="Manteau inférieur solide">
+<text x="800.0" y="730.1" font-size="21" text-anchor="middle" fill="#111" >Manteau inférieur</text>
+<text x="800.0" y="755.1" font-size="21" text-anchor="middle" fill="#111" >solide</text>
+</g>
+<g class="legende" data-n="10" data-terme="Noyau externe liquide">
+<text x="800.0" y="1032.7" font-size="21" text-anchor="middle" fill="#111" >Noyau externe</text>
+<text x="800.0" y="1057.7" font-size="21" text-anchor="middle" fill="#111" >liquide</text>
+</g>
+<g class="legende" data-n="11" data-terme="Graine solide">
+<line x1="945.0" y1="1322.0" x2="840.0" y2="1300.0" stroke="#111" stroke-width="1.8"/>
+<text x="950.0" y="1330.0" font-size="21" text-anchor="start" fill="#111" >Graine</text>
+<text x="950.0" y="1355.0" font-size="21" text-anchor="start" fill="#111" >solide</text>
+</g>
+<g class="legende" data-n="12" data-terme="Olivine">
+<text x="1665.0" y="398.1" font-size="21" text-anchor="middle" fill="#111" >Olivine</text>
+</g>
+<g class="legende" data-n="13" data-terme="Wadsleyite">
+<text x="1665.0" y="563.0" font-size="21" text-anchor="middle" fill="#111" >Wadsleyite</text>
+</g>
+<g class="legende" data-n="14" data-terme="Ringwoodite">
+<text x="1665.0" y="629.3" font-size="21" text-anchor="middle" fill="#111" >Ringwoodite</text>
+</g>
+<g class="legende" data-n="15" data-terme="Bridgmanite + magnésiowüstite (ferropériclase)">
+<text x="1665.0" y="695.5" font-size="21" text-anchor="middle" fill="#111" >Bridgmanite</text>
+<text x="1665.0" y="720.5" font-size="21" text-anchor="middle" fill="#111" >+ magnésiowüstite</text>
+<text x="1665.0" y="745.5" font-size="21" text-anchor="middle" fill="#111" >(ferropériclase)</text>
+</g>
+</g></svg>
