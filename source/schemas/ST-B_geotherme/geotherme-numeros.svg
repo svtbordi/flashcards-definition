@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1500" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Géotherme terrestre</title>
+<style>.geo{fill:none;stroke:#D7261E;stroke-width:4.5;stroke-linejoin:round}</style>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker></defs>
+<rect width="2000" height="1500" fill="#fff"/>
+<g id="colonnes">
+<rect id="croute" x="150" y="200.0" width="190" height="22.0" fill="#91D6E7" stroke="#111" stroke-width="1.6"/>
+<rect id="manteau-lithospherique" x="150" y="222.0" width="190" height="178.0" fill="#00A955" stroke="#111" stroke-width="1.6"/>
+<rect id="asthenosphere" x="150" y="400.0" width="190" height="513.0" fill="#9BCB3F" stroke="#111" stroke-width="1.6"/>
+<rect id="manteau-inferieur" x="150" y="913.0" width="190" height="467.0" fill="#DCE23A" stroke="#111" stroke-width="1.6"/>
+<rect x="340" y="200" width="220" height="1180.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<rect x="560" y="200" width="230" height="1180.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<rect x="340" y="200" width="450" height="22.0" fill="#91D6E7" stroke="#111" stroke-width="1.6"/>
+</g>
+<g id="graphe">
+<line x1="900.0" y1="200.0" x2="1910.0" y2="200.0" stroke="#111" stroke-width="2.2" marker-end="url(#fl)"/>
+<line x1="900.0" y1="200.0" x2="900.0" y2="1420.0" stroke="#111" stroke-width="2.2" marker-end="url(#fl)"/>
+<line x1="900.0" y1="192.0" x2="900.0" y2="200.0" stroke="#111" stroke-width="2"/>
+<text x="900.0" y="184.0" font-size="19" text-anchor="middle" fill="#111" >0</text>
+<line x1="1145.0" y1="192.0" x2="1145.0" y2="200.0" stroke="#111" stroke-width="2"/>
+<text x="1145.0" y="184.0" font-size="19" text-anchor="middle" fill="#111" >1 000</text>
+<line x1="1390.0" y1="192.0" x2="1390.0" y2="200.0" stroke="#111" stroke-width="2"/>
+<text x="1390.0" y="184.0" font-size="19" text-anchor="middle" fill="#111" >2 000</text>
+<line x1="1635.0" y1="192.0" x2="1635.0" y2="200.0" stroke="#111" stroke-width="2"/>
+<text x="1635.0" y="184.0" font-size="19" text-anchor="middle" fill="#111" >3 000</text>
+<line x1="1880.0" y1="192.0" x2="1880.0" y2="200.0" stroke="#111" stroke-width="2"/>
+<text x="1880.0" y="184.0" font-size="19" text-anchor="middle" fill="#111" >4 000</text>
+<text x="1390.0" y="148.0" font-size="22" text-anchor="middle" fill="#111" font-weight="bold">Température (°C)</text>
+<text x="900.0" y="1452.0" font-size="22" text-anchor="middle" fill="#111" font-weight="bold">Profondeur</text>
+<path class="geo" id="geotherme" d="M900.0,200.0 L912.0,204.0 L923.8,208.0 L935.3,212.0 L946.7,216.0 L957.8,220.0 L968.7,224.0 L979.4,228.0 L989.8,232.0 L1000.0,236.0 L1010.1,240.0 L1019.8,244.0 L1029.4,248.0 L1038.8,252.0 L1047.9,256.0 L1056.8,260.0 L1065.4,264.0 L1073.9,268.0 L1082.1,272.0 L1090.1,276.0 L1097.8,280.0 L1105.4,284.0 L1112.7,288.0 L1119.7,292.0 L1126.6,296.0 L1133.2,300.0 L1139.5,304.0 L1145.7,308.0 L1151.6,312.0 L1157.2,316.0 L1162.6,320.0 L1167.8,324.0 L1172.8,328.0 L1177.5,332.0 L1181.9,336.0 L1186.2,340.0 L1190.1,344.0 L1193.9,348.0 L1197.3,352.0 L1200.6,356.0 L1203.5,360.0 L1206.3,364.0 L1208.7,368.0 L1210.9,372.0 L1212.8,376.0 L1214.5,380.0 L1215.9,384.0 L1217.0,388.0 L1217.8,392.0 L1218.3,396.0 L1218.5,400.0 L1243.0,679.0 L1292.0,913.0 L1441.2,1340.0 L1757.5,1380.0"/>
+<circle cx="1218.5" cy="400.0" r="6.5" fill="#D7261E"/>
+<circle cx="1243.0" cy="679.0" r="6.5" fill="#D7261E"/>
+<circle cx="1292.0" cy="913.0" r="6.5" fill="#D7261E"/>
+</g>
+<g id="limites">
+<line x1="340.0" y1="400.0" x2="1900.0" y2="400.0" stroke="#2E8B57" stroke-width="1.6" stroke-dasharray="10 6"/>
+<line x1="340.0" y1="679.0" x2="1900.0" y2="679.0" stroke="#666" stroke-width="1.6" stroke-dasharray="6 5"/>
+<line x1="340.0" y1="778.0" x2="1900.0" y2="778.0" stroke="#666" stroke-width="1.6" stroke-dasharray="6 5"/>
+<line x1="340.0" y1="913.0" x2="1900.0" y2="913.0" stroke="#2E8B57" stroke-width="1.6" stroke-dasharray="10 6"/>
+<line x1="340.0" y1="1380.0" x2="1900.0" y2="1380.0" stroke="#2E8B57" stroke-width="1.6" stroke-dasharray="10 6"/>
+<line x1="340.0" y1="260.0" x2="560.0" y2="260.0" stroke="#666" stroke-width="1.2" stroke-dasharray="4 4"/><line x1="340.0" y1="360.0" x2="560.0" y2="360.0" stroke="#666" stroke-width="1.2" stroke-dasharray="4 4"/>
+</g>
+<g id="reperes">
+<text x="245.0" y="180.0" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">Enveloppes</text>
+<text x="450.0" y="180.0" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">Péridotite</text>
+<text x="675.0" y="156.0" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">Olivine</text>
+<text x="675.0" y="180.0" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">(Mg,Fe)₂SiO₄</text>
+<text x="450.0" y="248.0" font-size="18" text-anchor="middle" fill="#111" >à plagioclase</text>
+<text x="450.0" y="317.0" font-size="18" text-anchor="middle" fill="#111" >à spinelle</text>
+<text x="450.0" y="643.5" font-size="18" text-anchor="middle" fill="#111" >à grenat</text>
+<text x="450.0" y="1153.5" font-size="18" text-anchor="middle" fill="#111" >à bridgmanite</text>
+<text x="782.0" y="422.0" font-size="16" text-anchor="end" fill="#555" >LVZ</text>
+<line x1="140.0" y1="200.0" x2="150.0" y2="200.0" stroke="#111" stroke-width="1.8"/>
+<text x="134.0" y="207.0" font-size="19" text-anchor="end" fill="#111" >0</text>
+<line x1="140.0" y1="260.0" x2="150.0" y2="260.0" stroke="#111" stroke-width="1.8"/>
+<text x="134.0" y="267.0" font-size="19" text-anchor="end" fill="#111" >30</text>
+<line x1="140.0" y1="360.0" x2="150.0" y2="360.0" stroke="#111" stroke-width="1.8"/>
+<text x="134.0" y="367.0" font-size="19" text-anchor="end" fill="#111" >80</text>
+<line x1="140.0" y1="400.0" x2="150.0" y2="400.0" stroke="#111" stroke-width="1.8"/>
+<text x="134.0" y="407.0" font-size="19" text-anchor="end" fill="#111" >100</text>
+<line x1="140.0" y1="679.0" x2="150.0" y2="679.0" stroke="#111" stroke-width="1.8"/>
+<text x="134.0" y="686.0" font-size="19" text-anchor="end" fill="#111" >410</text>
+<line x1="140.0" y1="778.0" x2="150.0" y2="778.0" stroke="#111" stroke-width="1.8"/>
+<text x="134.0" y="785.0" font-size="19" text-anchor="end" fill="#111" >520</text>
+<line x1="140.0" y1="913.0" x2="150.0" y2="913.0" stroke="#111" stroke-width="1.8"/>
+<text x="134.0" y="920.0" font-size="19" text-anchor="end" fill="#111" >670</text>
+<line x1="140.0" y1="1380.0" x2="150.0" y2="1380.0" stroke="#111" stroke-width="1.8"/>
+<text x="134.0" y="1387.0" font-size="19" text-anchor="end" fill="#111" >2 900</text>
+<text x="134.0" y="180.0" font-size="19" text-anchor="end" fill="#111" >km</text>
+<text x="245.0" y="220.0" font-size="1" text-anchor="middle" fill="#111" ></text>
+<text x="1757.5" y="1330.0" font-size="19" text-anchor="middle" fill="#555" >D''</text>
+<text x="40.0" y="1474.0" font-size="18" text-anchor="start" fill="#555" font-style="italic">Échelle des profondeurs non respectée (0-100 km et 100-700 km dilatés)</text>
+</g>
+<g id="legendes">
+<g class="legende" data-n="1" data-terme="Lithosphère">
+<circle cx="245.0" cy="311.0" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="245.0" y="317.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">1</text>
+</g>
+<g class="legende" data-n="2" data-terme="Asthénosphère">
+<circle cx="245.0" cy="656.5" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="245.0" y="662.5" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">2</text>
+</g>
+<g class="legende" data-n="3" data-terme="Manteau inférieur">
+<circle cx="245.0" cy="1134.5" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="245.0" y="1140.5" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">3</text>
+</g>
+<g class="legende" data-n="4" data-terme="Olivine">
+<circle cx="675.0" cy="450.5" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="675.0" y="456.5" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">4</text>
+</g>
+<g class="legende" data-n="5" data-terme="Wadsleyite">
+<circle cx="675.0" cy="728.5" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="675.0" y="734.5" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">5</text>
+</g>
+<g class="legende" data-n="6" data-terme="Ringwoodite">
+<circle cx="675.0" cy="845.5" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="675.0" y="851.5" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">6</text>
+</g>
+<g class="legende" data-n="7" data-terme="Bridgmanite + magnésiowüstite (ferropériclase)">
+<circle cx="675.0" cy="1094.5" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="675.0" y="1100.5" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">7</text>
+</g>
+<g class="legende" data-n="8" data-terme="Géotherme">
+<line x1="1473.3" y1="1100.0" x2="1361.0" y2="1100.0" stroke="#111" stroke-width="1.8"/>
+<circle cx="1491.8" cy="1100.0" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="1491.8" y="1106.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">8</text>
+</g>
+<g class="legende" data-n="9" data-terme="1 300 °C">
+<circle cx="1256.5" cy="381.0" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="1256.5" y="387.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">9</text>
+</g>
+<g class="legende" data-n="10" data-terme="1 400 °C">
+<circle cx="1281.0" cy="660.0" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="1281.0" y="666.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">10</text>
+</g>
+<g class="legende" data-n="11" data-terme="1 600 °C">
+<circle cx="1330.0" cy="894.0" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="1330.0" y="900.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">11</text>
+</g>
+<g class="legende" data-n="12" data-terme="0,3 °C/km">
+<circle cx="1448.2" cy="1220.0" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="1448.2" y="1226.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">12</text>
+</g>
+<g class="legende" data-n="13" data-terme="Conduction">
+<line x1="1473.3" y1="287.0" x2="1144.8" y2="290.0" stroke="#111" stroke-width="1.8"/>
+<circle cx="1491.8" cy="287.0" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="1491.8" y="293.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">13</text>
+</g>
+<g class="legende" data-n="14" data-terme="Convection">
+<line x1="1473.3" y1="796.0" x2="1277.5" y2="796.0" stroke="#111" stroke-width="1.8"/>
+<circle cx="1491.8" cy="796.0" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="1491.8" y="802.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">14</text>
+</g>
+</g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplNDk3YWZhYS1kYTc5LTQ0OGItOTYzMi02MGQ4MjE2YzI1M2EAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOrkBEu5d0/AorNx2ef2xcEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphODA4NTQ4Yi1hZWFkLTQ2YmMtYWUwZS1iYTQwZTVlZjlkZmFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoiytySkluPdlGpW3bUEma9gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggcU5DW0oyn7RUQrSgNe4j0QUvJ53lXSqP1QEzr0stn32kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaA6Oa+IUQC6BWmVYH5nZaj8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIANFkIsHfrqBDWlO3fsUo2Qq3BK3SU0pgjd/CeKCWU+TZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSp8Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmU0OTdhZmFhLWRhNzktNDQ4Yi05NjMyLTYwZDgyMTZjMjUzYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFhY2ZhZjJjLTNiYzItNDJkZC04ODI0LWU2N2JjYTJkMjFhZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBxTkNbSjKftFRCtKA17iPRBS8nneVdKo/VATOvSy2ffaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggm5FDhnaBn7uX6aw644keD85sDuyVnaiWqOLAuwMkexSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggLISaJKbrUoCWezoQy4wCL3W0S4e+/IQnu59iYdL4wK90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQILnbOvPLn1kAKdZ37xVC3Kct4bx6c298DnIK0JsUiUAFKXCU2r8aNmAQ1E2WHdkL/GKfZ00NXubtGS8CKn6eIY=</c2pa:manifest></metadata></svg>
