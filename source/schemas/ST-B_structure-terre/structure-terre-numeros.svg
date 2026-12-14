@@ -50,7 +50,7 @@
 <circle cx="918.9" cy="1231.4" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="918.9" y="1237.4" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">7</text>
 </g>
 <g class="legende" data-n="8" data-terme="Manteau supérieur solide">
-<circle cx="800.0" cy="437.0" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="800.0" y="443.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">8</text>
+<circle cx="800.0" cy="365.5" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="800.0" y="371.5" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">8</text>
 </g>
 <g class="legende" data-n="9" data-terme="Manteau inférieur solide">
 <circle cx="800.0" cy="723.1" r="16" fill="#fff" stroke="#111" stroke-width="2"/><text x="800.0" y="729.1" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">9</text>

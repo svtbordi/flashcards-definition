@@ -52,8 +52,8 @@
 <text x="902.9" y="1263.4" font-size="21" text-anchor="start" fill="#111" >de Lehmann</text>
 </g>
 <g class="legende" data-n="8" data-terme="Manteau supérieur solide">
-<text x="800.0" y="444.0" font-size="21" text-anchor="middle" fill="#111" >Manteau supérieur</text>
-<text x="800.0" y="469.0" font-size="21" text-anchor="middle" fill="#111" >solide</text>
+<text x="800.0" y="372.5" font-size="21" text-anchor="middle" fill="#111" >Manteau supérieur</text>
+<text x="800.0" y="397.5" font-size="21" text-anchor="middle" fill="#111" >solide</text>
 </g>
 <g class="legende" data-n="9" data-terme="Manteau inférieur solide">
 <text x="800.0" y="730.1" font-size="21" text-anchor="middle" fill="#111" >Manteau inférieur</text>
