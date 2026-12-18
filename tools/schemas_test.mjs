@@ -52,7 +52,7 @@ await page.click('#go-schemas');
 await page.waitForSelector('[data-scope]');
 await page.click('[data-scope="all"]');
 const geol = await page.$$eval('[data-sc]', bs => bs.map(b => b.dataset.sc));
-check(geol.length === 6 && geol.includes('magmatisme-subduction') && geol.includes('suites-reactionnelles') && geol.includes('lithospheres') && geol.includes('structure-terre') && geol.includes('geotherme') && geol.includes('fusion-partielle'), `Géol, tous les chapitres : ${geol.join(', ')}`);
+check(geol.length === 7 && geol.includes('alteration-mineraux') && geol.includes('magmatisme-subduction') && geol.includes('suites-reactionnelles') && geol.includes('lithospheres') && geol.includes('structure-terre') && geol.includes('geotherme') && geol.includes('fusion-partielle'), `Géol, tous les chapitres : ${geol.join(', ')}`);
 await page.goto(URL);
 await page.waitForSelector('#go-all');
 await page.click('.disc button[data-disc="bio"]');
