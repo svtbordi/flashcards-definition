@@ -2701,6 +2701,46 @@ function openSchemaMenu(n) {
   box.querySelector('[data-o]').focus();
 }
 
+// Zoom des schémas : boutons − / + / Ajuster au-dessus de la figure. Agrandie, la figure défile dans son cadre
+// (un doigt) et ses numéros restent touchables pour placer les légendes. Le zoom et la position sont gardés dans
+// « state » (le schéma en cours), pour survivre au réaffichage qui suit chaque réponse.
+const ZOOMS = [1, 1.5, 2, 3, 4];
+function setupZoom(plate, state) {
+  const svg = plate && plate.querySelector('svg');
+  if (!svg) return;
+  const bar = document.createElement('div');
+  bar.className = 'zoom-bar';
+  bar.setAttribute('role', 'toolbar');
+  bar.setAttribute('aria-label', 'Zoom du schéma');
+  bar.innerHTML = '<button data-z="-1" aria-label="Réduire le schéma">−</button><span class="zoom-val" aria-live="polite"></span>'
+    + '<button data-z="1" aria-label="Agrandir le schéma">+</button><button data-z="0">Ajuster</button>';
+  plate.before(bar);
+  const apply = (z, keepCenter) => {
+    const cx = (plate.scrollLeft + plate.clientWidth / 2) / (plate.scrollWidth || 1);
+    const cy = (plate.scrollTop + plate.clientHeight / 2) / (plate.scrollHeight || 1);
+    state.zoom = z;
+    plate.classList.toggle('zoomed', z > 1);
+    svg.style.width = `${z * 100}%`;
+    if (keepCenter) {
+      plate.scrollLeft = cx * plate.scrollWidth - plate.clientWidth / 2;
+      plate.scrollTop = cy * plate.scrollHeight - plate.clientHeight / 2;
+    }
+    bar.querySelector('.zoom-val').textContent = `${Math.round(z * 100)} %`;
+    bar.querySelector('[data-z="-1"]').disabled = z <= ZOOMS[0];
+    bar.querySelector('[data-z="1"]').disabled = z >= ZOOMS[ZOOMS.length - 1];
+    bar.querySelector('[data-z="0"]').disabled = z === 1;
+  };
+  bar.onclick = e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    const d = +b.dataset.z, i = Math.max(0, ZOOMS.indexOf(state.zoom || 1));
+    apply(d === 0 ? 1 : ZOOMS[Math.max(0, Math.min(ZOOMS.length - 1, i + d))], true);
+  };
+  apply(state.zoom || 1, false);
+  if (state.zoom > 1 && state.scroll) { plate.scrollLeft = state.scroll[0]; plate.scrollTop = state.scroll[1]; }
+  plate.addEventListener('scroll', () => { state.scroll = [plate.scrollLeft, plate.scrollTop]; }, { passive: true });
+}
+
 function renderSchema() {
   const r = schemaRun;
   if (!r) { view = 'schemas'; return render(); }
@@ -2714,7 +2754,7 @@ function renderSchema() {
     <h2 class="section">${esc(r.sc.titre)}</h2>
     ${r.ahead ? '<p class="muted small">Toutes les légendes de ce schéma sont à jour : révision en avance.</p>' : ''}
     <div class="plate" id="plate">${r.sc.svg}</div>
-    <p class="muted small">Touchez un numéro (ou une ligne ci-dessous). Écartez deux doigts pour agrandir le schéma.</p>
+    <p class="muted small">Touchez un numéro (ou une ligne ci-dessous). Agrandissez le schéma avec le bouton +, puis faites-le glisser avec un doigt.</p>
     <ol class="sch-rows">${r.rows.map(x => {
       const cls = !x.ask ? 'known' : x.ok ? 'ok' : x.answer ? 'ko' : 'todo';
       const body = !x.ask ? `<span class="term">${esc(x.l.terme)}</span> <small>déjà sue</small>`
@@ -2748,6 +2788,7 @@ function renderSchema() {
       }
       if (x.ask && !x.ok) { g.classList.add('tap'); g.onclick = () => openSchemaMenu(x.l.n); }
     });
+    setupZoom(app.querySelector('#plate'), r);
   }
   app.querySelectorAll('.sch-row[role="button"]').forEach(li => {
     li.onclick = () => openSchemaMenu(+li.dataset.n);
@@ -2862,6 +2903,7 @@ function renderDessin() {
         <p class="muted">${drawSummary(r.sc)}</p></section>
         <div class="actions"><button class="primary" id="d-again">Redessiner ce schéma</button><button id="d-list">${schemaReturn === 'schemasday' ? 'Retour aux schémas du jour' : 'Retour aux schémas'}</button></div>`}`;
   setupCanvas();
+  setupZoom(app.querySelector('.draw-grid .plate'), r.zoomState || (r.zoomState = {}));
   app.querySelectorAll('[data-tool]').forEach(b => { b.onclick = () => { r.tool = b.dataset.tool; renderTools(); }; });
   app.querySelectorAll('[data-color]').forEach(b => { b.onclick = () => { r.color = b.dataset.color; if (r.tool === 'eraser') r.tool = 'pen'; renderTools(); }; });
   const on = (id, f) => { const el = document.getElementById(id); if (el) el.onclick = f; };

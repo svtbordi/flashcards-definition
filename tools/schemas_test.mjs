@@ -76,6 +76,13 @@ check(!/data-terme|<title>/.test(html), 'le SVG publié ne contient pas les rép
 const n = await page.$$eval('#plate g.legende', gs => gs.length);
 check(n === 7, `${n} numéros sur le schéma`);
 await page.screenshot({ path: '/tmp/s2-schema.png', fullPage: true });
+// zoom : + deux fois → 200 %, la figure défile dans son cadre
+await page.click('.zoom-bar [data-z="1"]');
+await page.click('.zoom-bar [data-z="1"]');
+const z = await page.evaluate(() => ({ w: document.querySelector('#plate svg').style.width, cls: document.querySelector('#plate').className,
+  val: document.querySelector('.zoom-val').textContent, sw: document.querySelector('#plate').scrollWidth, cw: document.querySelector('#plate').clientWidth }));
+check(z.w === '200%' && /zoomed/.test(z.cls) && z.val === '200 %' && z.sw > 1.8 * z.cw, `zoom 200 % : figure 2 fois plus large que son cadre (${z.sw} / ${z.cw} px)`);
+await page.screenshot({ path: '/tmp/s2b-zoom.png' });
 
 const answers = await page.evaluate(() => Object.fromEntries(schemaRun.rows.map(r => [r.l.n, r.l.terme])));
 // numéro 1 : d'abord une mauvaise réponse en touchant le numéro sur le schéma
@@ -86,6 +93,8 @@ check(opts.length === 6 && opts.includes(answers[1]), `menu du n° 1 : ${opts.le
 await page.screenshot({ path: '/tmp/s3-menu.png' });
 await page.click(`.sheet-opts button:not(:text-is("${answers[1]}"))`);
 check(await page.$('.sch-row.ko[data-n="1"]') !== null, 'mauvaise réponse marquée en rouge');
+const z2 = await page.evaluate(() => [document.querySelector('#plate svg').style.width, document.querySelector('.zoom-val').textContent]);
+check(z2[0] === '200%' && z2[1] === '200 %', `zoom gardé après une réponse (${z2.join(', ')})`);
 // puis la bonne, via la ligne de la liste
 await page.click('.sch-row[data-n="1"]');
 await page.click(`.sheet-opts button:text-is("${answers[1]}")`);
@@ -93,6 +102,8 @@ for (let k = 2; k <= 7; k++) {
   await page.locator(`#plate g.legende[data-n="${k}"] circle.hit`).tap();
   await page.click(`.sheet-opts button:text-is("${answers[k]}")`);
 }
+await page.click('.zoom-bar [data-z="0"]');
+check(await page.evaluate(() => document.querySelector('#plate svg').style.width) === '100%', 'Ajuster : retour à 100 %');
 const score = await text(page, '.card.center .big');
 check(score === '6 / 7 du premier coup', `score final : « ${score} »`);
 await page.screenshot({ path: '/tmp/s4-fini.png', fullPage: true });
