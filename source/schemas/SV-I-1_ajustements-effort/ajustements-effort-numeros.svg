@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 1010" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1820" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
 <title>Ajustements cardiovasculaires au cours d'un effort physique</title>
 <style>
-  .txt{font-size:21px;fill:#222;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+  .txt{font-size:27px;fill:#222;paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
   .b{font-weight:bold}
   .na{fill:#2E9E3C}.a{fill:#8DC63F}.ach{fill:#1D9FDB}.rouge{fill:#E30613}.vert{fill:#2E9E3C}
   .n-na{stroke:#2E9E3C;stroke-width:3.5;fill:none}
@@ -99,6 +99,7 @@
 <path id="medullosurrenale" class="medulla" d="M842,420 C846,408 860,402 872,403 C886,404 894,412 894,423 C878,416 858,415 842,420 Z"/>
 </g>
 <g id="arterioles">
+<g transform="translate(-900,760)">
 <g id="arteriole-autres" transform="translate(1090,525) rotate(-24)">
 <path class="arteriole" d="M-75.0,-36 L75.0,-36 A12.6,36 0 0 1 75.0,36 L-75.0,36 Z"/>
 <ellipse class="arteriole" cx="-75.0" cy="0" rx="12.6" ry="36"/>
@@ -109,6 +110,8 @@
 <path class="anneau" d="M1,36 C1,14.4 19,14.4 19,36 Z"/>
 <path class="anneau" d="M46,36 C46,14.4 64,14.4 64,36 Z"/>
 </g>
+</g>
+<g transform="translate(-775,760)">
 <g id="arteriole-muscles" transform="translate(1295,512) rotate(-24)">
 <path class="arteriole" d="M-85.0,-46 L85.0,-46 A16.099999999999998,46 0 0 1 85.0,46 L-85.0,46 Z"/>
 <ellipse class="arteriole" cx="-85.0" cy="0" rx="16.099999999999998" ry="46"/>
@@ -119,6 +122,8 @@
 <path class="anneau" d="M-9,46 C-9,18.400000000000002 9,18.400000000000002 9,46 Z"/>
 <path class="anneau" d="M41,46 C41,18.400000000000002 59,18.400000000000002 59,46 Z"/>
 </g>
+</g>
+<g transform="translate(-700,760)">
 <g id="arteriole-coronaires" transform="translate(1530,500) rotate(-24)">
 <path class="arteriole" d="M-85.0,-40 L85.0,-40 A14.0,40 0 0 1 85.0,40 L-85.0,40 Z"/>
 <ellipse class="arteriole" cx="-85.0" cy="0" rx="14.0" ry="40"/>
@@ -130,137 +135,163 @@
 <path class="anneau" d="M36,40 C36,16.0 54,16.0 54,40 Z"/>
 </g>
 </g>
+</g>
 <g id="voies">
 <path class="n-ach" d="M772,250 C640,232 470,236 400,250 C372,256 372,280 372,320 L372,410 C372,428 395,438 414,440" marker-end="url(#m-ach)"/>
 <path class="n-na" d="M790,270 C700,312 560,318 470,318 C445,320 440,340 440,360 L440,418" marker-end="url(#m-na)"/>
 <path class="n-na" d="M790,288 C770,330 815,380 852,408" marker-end="url(#m-na)"/>
-<path class="n-na" d="M800,262 C900,270 1060,282 1090,300 C1120,318 1110,400 1107,484" marker-end="url(#m-na)"/>
-<path class="n-na" d="M1090,300 C1180,310 1240,380 1255,488" marker-end="url(#m-na)"/>
-<path class="n-na" d="M1090,300 C1250,262 1480,258 1541,458" marker-end="url(#m-na)"/>
+<path class="n-na" d="M800,262 C900,266 1040,262 1040,340 L1040,1160 Q1040,1180 1020,1180 L227,1180 Q207,1180 207,1200 L207,1236" marker-end="url(#m-na)"/>
+<path class="n-na" d="M480,1180 L480,1238" marker-end="url(#m-na)"/>
+<path class="n-na" d="M841,1180 L841,1208" marker-end="url(#m-na)"/>
 <path class="n-a" d="M852,418 C760,430 640,440 620,460 C590,490 500,470 444,444" marker-end="url(#m-a)"/>
-<path class="n-a" d="M880,412 C960,415 1040,440 1062,503" marker-end="url(#m-a)"/>
+<path class="n-a" d="M880,412 C960,415 1010,430 1010,480 L1010,1140 Q1010,1158 992,1158 L168,1158 Q150,1158 152,1176 L158,1252" marker-end="url(#m-a)"/>
 </g>
 <g id="fleches">
 <path class="f-noire" d="M478.9,100.9 L680.1,126.6 L678.5,139.5 L715.0,122.0 L684.1,95.9 L682.4,108.8 L481.1,83.1 Z"/>
 <path class="f-noire" d="M526.9,658.9 L557.3,723.1 L545.6,728.7 L580.0,750.0 L585.3,709.9 L573.6,715.4 L543.1,651.1 Z"/>
-<path class="f-noire" d="M173.0,785.0 L173.0,816.0 L164.0,816.0 L180.0,840.0 L196.0,816.0 L187.0,816.0 L187.0,785.0 Z"/>
+<path class="f-noire" d="M173.0,798.0 L173.0,818.0 L164.0,818.0 L180.0,842.0 L196.0,818.0 L187.0,818.0 L187.0,798.0 Z"/>
 <path class="f-noire" d="M235.0,882.0 L319.0,882.0 L319.0,891.0 L345.0,875.0 L319.0,859.0 L319.0,868.0 L235.0,868.0 Z"/>
-<path fill="#E30613" d="M1033,712 L1047,712 L1047,740 L1056,740 L1040,756 L1024,740 L1033,740 Z"/>
-<path fill="#E30613" d="M1033,800 L1047,800 L1047,828 L1056,828 L1040,844 L1024,828 L1033,828 Z"/>
-<path fill="#2E9E3C" d="M1268,712 L1282,712 L1282,740 L1291,740 L1275,756 L1259,740 L1268,740 Z"/>
-<path fill="#2E9E3C" d="M1268,800 L1282,800 L1282,828 L1291,828 L1275,844 L1259,828 L1268,828 Z"/>
-<path fill="#2E9E3C" d="M1503,712 L1517,712 L1517,740 L1526,740 L1510,756 L1494,740 L1503,740 Z"/>
-<path fill="#2E9E3C" d="M1503,800 L1517,800 L1517,828 L1526,828 L1510,844 L1494,828 L1503,828 Z"/>
+<g transform="translate(-900,760)">
+<path fill="#E30613" d="M1033,724 L1047,724 L1047,744 L1056,744 L1040,760 L1024,744 L1033,744 Z"/>
+<path fill="#E30613" d="M1033,812 L1047,812 L1047,832 L1056,832 L1040,848 L1024,832 L1033,832 Z"/>
+</g>
+<g transform="translate(-775,760)">
+<path fill="#2E9E3C" d="M1268,724 L1282,724 L1282,744 L1291,744 L1275,760 L1259,744 L1268,744 Z"/>
+<path fill="#2E9E3C" d="M1268,812 L1282,812 L1282,832 L1291,832 L1275,848 L1259,832 L1268,832 Z"/>
+</g>
+<g transform="translate(-700,760)">
+<path fill="#2E9E3C" d="M1503,724 L1517,724 L1517,744 L1526,744 L1510,760 L1494,744 L1503,744 Z"/>
+<path fill="#2E9E3C" d="M1503,812 L1517,812 L1517,832 L1526,832 L1510,848 L1494,832 L1503,832 Z"/>
+</g>
 </g>
 <g id="legendes">
 <text x="420" y="100" class="txt b" text-anchor="end">Effort</text>
 <text x="800" y="82" class="txt b" text-anchor="middle">Commande</text>
-<text x="800" y="106" class="txt b" text-anchor="middle">centrale</text>
-<text x="440" y="146" class="txt b" text-anchor="end">Centre cardiaque bulbaire</text>
-<line class="appel" x1="445" y1="140" x2="768" y2="258"/><circle cx="768" cy="258" r="3" fill="#222"/>
-<text x="440" y="182" class="txt b" text-anchor="end">Voies nerveuses parasympathiques</text>
-<line class="appel" x1="445" y1="176" x2="640" y2="236"/><circle cx="640" cy="236" r="3" fill="#222"/>
-<text x="1180" y="230" class="txt b" text-anchor="start">Voies nerveuses sympathiques</text>
-<line class="appel" x1="1176" y1="224" x2="1010" y2="280"/><circle cx="1010" cy="280" r="3" fill="#222"/>
+<text x="800" y="112" class="txt b" text-anchor="middle">centrale</text>
+<text x="440" y="140" class="txt b" text-anchor="end">Centre cardiaque bulbaire</text>
+<line class="appel" x1="445" y1="132" x2="768" y2="258"/><circle cx="768" cy="258" r="3" fill="#222"/>
+<text x="440" y="174" class="txt b" text-anchor="end">Voies nerveuses</text>
+<text x="440" y="205" class="txt b" text-anchor="end">parasympathiques</text>
+<line class="appel" x1="445" y1="196" x2="640" y2="236"/><circle cx="640" cy="236" r="3" fill="#222"/>
+<text x="1025" y="668" class="txt b" text-anchor="end">Voies nerveuses</text>
+<text x="1025" y="699" class="txt b" text-anchor="end">sympathiques</text>
+<line class="appel" x1="1025" y1="642" x2="1040" y2="610"/><circle cx="1040" cy="610" r="3" fill="#222"/>
 <text x="318" y="530" class="txt b" text-anchor="start">Nœud</text>
-<text x="318" y="554" class="txt b" text-anchor="start">sinusal</text>
+<text x="318" y="560" class="txt b" text-anchor="start">sinusal</text>
 <line class="appel" x1="350" y1="512" x2="424" y2="446"/><circle cx="424" cy="446" r="3" fill="#222"/>
 <text x="420" y="650" class="txt b" text-anchor="end">Cœur</text>
 <line class="appel" x1="424" y1="644" x2="470" y2="590"/><circle cx="470" cy="590" r="3" fill="#222"/>
 <text x="700" y="548" class="txt b" text-anchor="middle">Voie sanguine</text>
 <text x="700" y="574" class="txt a" text-anchor="middle">(communication</text>
-<text x="700" y="598" class="txt a" text-anchor="middle">hormonale)</text>
-<text x="940" y="300" class="txt b" text-anchor="middle">Glande surrénale</text>
-<line class="appel" x1="930" y1="306" x2="905" y2="405"/><circle cx="905" cy="405" r="3" fill="#222"/>
+<text x="700" y="604" class="txt a" text-anchor="middle">hormonale)</text>
+<text x="995" y="332" class="txt b" text-anchor="end">Glande</text>
+<text x="995" y="363" class="txt b" text-anchor="end">surrénale</text>
+<line class="appel" x1="935" y1="370" x2="905" y2="403"/><circle cx="905" cy="403" r="3" fill="#222"/>
 <text x="762" y="412" class="txt b" text-anchor="end">Médullosurrénale</text>
 <line class="appel" x1="766" y1="406" x2="850" y2="415"/><circle cx="850" cy="415" r="3" fill="#222"/>
 <text x="860" y="505" class="txt b" text-anchor="middle">Rein</text>
-<text x="962" y="362" class="txt b" text-anchor="start">Autres</text>
-<text x="962" y="386" class="txt b" text-anchor="start">artérioles</text>
-<text x="962" y="410" class="txt b" text-anchor="start">(viscérales,…)</text>
-<text x="1330" y="316" class="txt b" text-anchor="middle">Artérioles des</text>
-<text x="1330" y="340" class="txt b" text-anchor="middle">muscles striés</text>
-<text x="1330" y="364" class="txt b" text-anchor="middle">squelettiques en</text>
-<text x="1330" y="388" class="txt b" text-anchor="middle">activité</text>
-<text x="1560" y="318" class="txt b" text-anchor="middle">Artérioles</text>
-<text x="1560" y="342" class="txt b" text-anchor="middle">coronaires</text>
-<text x="1588" y="572" class="txt b" text-anchor="start">Cellule</text>
-<text x="1588" y="596" class="txt b" text-anchor="start">musculaire</text>
-<text x="1588" y="620" class="txt b" text-anchor="start">lisse</text>
-<line class="appel" x1="1610" y1="552" x2="1590" y2="488"/><circle cx="1590" cy="488" r="3" fill="#222"/>
-<text x="1040" y="640" class="txt b" text-anchor="middle">Récepteur</text>
-<text x="1040" y="664" class="txt b" text-anchor="middle">α-adrénergique</text>
-<text x="1275" y="610" class="txt b" text-anchor="middle">Récepteur</text>
-<text x="1275" y="634" class="txt b" text-anchor="middle">α-adrénergique +</text>
-<text x="1275" y="658" class="txt b" text-anchor="middle">β2-adrénergique</text>
-<text x="1275" y="682" class="txt b" text-anchor="middle">+ facteurs locaux</text>
-<text x="1510" y="640" class="txt b" text-anchor="middle">Récepteur</text>
-<text x="1510" y="664" class="txt b" text-anchor="middle">β2-adrénergique</text>
-<path class="accolade" d="M915,908 L915,918 L1395,918 L1395,908 M1155,918 L1155,928"/>
-<text x="1155" y="952" class="txt b" text-anchor="middle">Redistribution du débit</text>
-<text x="1155" y="976" class="txt b" text-anchor="middle">sanguin vers les muscles</text>
-<text x="1155" y="1000" class="txt b" text-anchor="middle">en activité</text>
-<path class="accolade" d="M1415,908 L1415,918 L1610,918 L1610,908 M1512,918 L1512,928"/>
-<text x="1512" y="952" class="txt b" text-anchor="middle">Maintien</text>
-<text x="1512" y="976" class="txt b" text-anchor="middle">activité</text>
-<text x="1512" y="1000" class="txt b" text-anchor="middle">cardiaque</text>
+<text x="14" y="1062" class="txt b" text-anchor="start">Autres artérioles</text>
+<text x="14" y="1093" class="txt b" text-anchor="start">(viscérales,…)</text>
+<text x="515" y="1040" class="txt b" text-anchor="middle">Artérioles des muscles</text>
+<text x="515" y="1071" class="txt b" text-anchor="middle">striés squelettiques</text>
+<text x="515" y="1102" class="txt b" text-anchor="middle">en activité</text>
+<text x="860" y="1062" class="txt b" text-anchor="middle">Artérioles</text>
+<text x="860" y="1093" class="txt b" text-anchor="middle">coronaires</text>
+<g transform="translate(-700,760)">
+<text x="1625" y="530" class="txt b" text-anchor="start">Cellule</text>
+<text x="1625" y="561" class="txt b" text-anchor="start">musculaire</text>
+<text x="1625" y="592" class="txt b" text-anchor="start">lisse</text>
+<line class="appel" x1="1640" y1="506" x2="1590" y2="488"/><circle cx="1590" cy="488" r="3" fill="#222"/>
+</g>
+<g transform="translate(-900,760)">
+<text x="1040" y="650" class="txt b" text-anchor="middle">Récepteur</text>
+<text x="1040" y="681" class="txt b" text-anchor="middle">α-adrénergique</text>
+</g>
+<g transform="translate(-775,760)">
+<text x="1275" y="625" class="txt b" text-anchor="middle">Récepteur</text>
+<text x="1275" y="656" class="txt b" text-anchor="middle">α-adrénergique +</text>
+<text x="1275" y="687" class="txt b" text-anchor="middle">β2-adrénergique</text>
+<text x="1275" y="718" class="txt b" text-anchor="middle">+ facteurs locaux</text>
+</g>
+<g transform="translate(-700,760)">
+<text x="1510" y="650" class="txt b" text-anchor="middle">Récepteur</text>
+<text x="1510" y="681" class="txt b" text-anchor="middle">β2-adrénergique</text>
+</g>
+<path class="accolade" d="M30,1692 L30,1702 L700,1702 L700,1692 M365,1702 L365,1712"/>
+<text x="365" y="1740" class="txt b" text-anchor="middle">Redistribution du débit sanguin</text>
+<text x="365" y="1771" class="txt b" text-anchor="middle">vers les muscles en activité</text>
+<path class="accolade" d="M720,1692 L720,1702 L1060,1702 L1060,1692 M890,1702 L890,1712"/>
+<text x="890" y="1740" class="txt b" text-anchor="middle">Maintien</text>
+<text x="890" y="1771" class="txt b" text-anchor="middle">activité cardiaque</text>
 <text x="40" y="224" class="txt b" text-anchor="start">Veine</text>
 <line class="appel" x1="70" y1="230" x2="156" y2="262"/><circle cx="156" cy="262" r="3" fill="#222"/>
-<text x="215" y="224" class="txt b" text-anchor="start">Valvules</text>
-<line class="appel" x1="240" y1="230" x2="186" y2="300"/><circle cx="186" cy="300" r="3" fill="#222"/>
+<text x="222" y="240" class="txt b" text-anchor="start">Valvules</text>
+<line class="appel" x1="244" y1="246" x2="186" y2="300"/><circle cx="186" cy="300" r="3" fill="#222"/>
 <text x="20" y="640" class="txt b" text-anchor="start">Muscles</text>
 <line class="appel" x1="60" y1="622" x2="82" y2="560"/><circle cx="82" cy="560" r="3" fill="#222"/>
-<text x="40" y="690" class="txt b" text-anchor="start">Activité musculaire</text>
-<text x="40" y="716" class="txt b" text-anchor="start">➡ Pompe du muscle</text>
-<text x="64" y="740" class="txt b" text-anchor="start">squelettique</text>
-<text x="40" y="764" class="txt b" text-anchor="start">➡ Pompe respiratoire</text>
-<text x="290" y="822" class="txt b" text-anchor="middle">Loi de</text>
-<text x="290" y="846" class="txt b" text-anchor="middle">Starling</text>
+<text x="40" y="688" class="txt b" text-anchor="start">Activité musculaire</text>
+<text x="40" y="720" class="txt b" text-anchor="start">➡ Pompe du muscle</text>
+<text x="70" y="751" class="txt b" text-anchor="start">squelettique</text>
+<text x="40" y="783" class="txt b" text-anchor="start">➡ Pompe respiratoire</text>
+<text x="296" y="824" class="txt b" text-anchor="middle">Loi de</text>
+<text x="296" y="854" class="txt b" text-anchor="middle">Starling</text>
 <path class="accolade" d="M350,908 L350,918 L740,918 L740,908 M545,918 L545,928"/>
-<text x="545" y="980" class="txt b" text-anchor="middle">Dc = Ves × Fc</text>
+<text x="545" y="994" class="txt b" text-anchor="middle">Dc = Ves × Fc</text>
 <g class="legende" data-n="1" data-terme="↘ Fréquence des potentiels d'action">
-<circle cx="440" cy="275" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="440" y="281" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<circle cx="440" cy="275" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="440" y="283" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">1</text>
 </g>
 <g class="legende" data-n="2" data-terme="↗ Fréquence des potentiels d'action">
-<circle cx="665" cy="350" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="665" y="356" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">2</text>
+<circle cx="690" cy="348" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="690" y="356" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">2</text>
 </g>
 <g class="legende" data-n="3" data-terme="Acétylcholine">
-<circle cx="346" cy="463" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="346" y="469" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">3</text>
+<circle cx="346" cy="463" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="346" y="471" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">3</text>
 </g>
 <g class="legende" data-n="4" data-terme="Noradrénaline">
-<circle cx="474" cy="470" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="474" y="476" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">4</text>
-<circle cx="1140" cy="423" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1140" y="429" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">4</text>
-<circle cx="1218" cy="423" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1218" y="429" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">4</text>
-<circle cx="1510" cy="423" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1510" y="429" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<circle cx="474" cy="470" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="474" y="478" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<circle cx="238" cy="1210" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="238" y="1218" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<circle cx="520" cy="1210" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="520" y="1218" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<circle cx="880" cy="1196" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="880" y="1204" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">4</text>
 </g>
 <g class="legende" data-n="5" data-terme="Adrénaline">
-<circle cx="1003" cy="452" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1003" y="458" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<circle cx="130" cy="1210" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="130" y="1218" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">5</text>
 </g>
 <g class="legende" data-n="6" data-terme="Vasoconstriction">
-<circle cx="1040" cy="777" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1040" y="783" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">6</text>
+<g transform="translate(-900,760)">
+<circle cx="1040" cy="786" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="1040" y="794" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">6</text>
+</g>
 </g>
 <g class="legende" data-n="7" data-terme="Vasodilatation">
-<circle cx="1275" cy="777" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1275" y="783" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">7</text>
-<circle cx="1510" cy="777" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1510" y="783" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">7</text>
+<g transform="translate(-775,760)">
+<circle cx="1275" cy="786" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="1275" y="794" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">7</text>
+</g>
+<g transform="translate(-700,760)">
+<circle cx="1510" cy="786" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="1510" y="794" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">7</text>
+</g>
 </g>
 <g class="legende" data-n="8" data-terme="↘ Débit sanguin local">
-<circle cx="1040" cy="876" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1040" y="882" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">8</text>
+<g transform="translate(-900,760)">
+<circle cx="1040" cy="884" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="1040" y="892" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">8</text>
+</g>
 </g>
 <g class="legende" data-n="9" data-terme="↗ Débit sanguin local">
-<circle cx="1275" cy="876" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1275" y="882" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">9</text>
-<circle cx="1510" cy="876" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="1510" y="882" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">9</text>
+<g transform="translate(-775,760)">
+<circle cx="1275" cy="884" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="1275" y="892" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">9</text>
+</g>
+<g transform="translate(-700,760)">
+<circle cx="1510" cy="884" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="1510" y="892" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">9</text>
+</g>
 </g>
 <g class="legende" data-n="10" data-terme="↗ Retour veineux">
-<circle cx="180" cy="870" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="180" y="876" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">10</text>
+<circle cx="180" cy="870" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="180" y="878" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">10</text>
 </g>
 <g class="legende" data-n="11" data-terme="↗ Fréquence cardiaque">
-<circle cx="610" cy="840" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="610" y="846" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">11</text>
+<circle cx="610" cy="840" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="610" y="848" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">11</text>
 </g>
 <g class="legende" data-n="12" data-terme="↗ Volume d'éjection systolique">
-<circle cx="405" cy="845" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="405" y="851" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">12</text>
+<circle cx="405" cy="845" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="405" y="853" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">12</text>
 </g>
 <g class="legende" data-n="13" data-terme="↗ Débit cardiaque">
-<circle cx="545" cy="946" r="17" fill="#fff" stroke="#222" stroke-width="2.2"/><text x="545" y="952" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">13</text>
+<circle cx="545" cy="946" r="22" fill="#fff" stroke="#222" stroke-width="2.4"/><text x="545" y="954" font-size="23" font-weight="bold" fill="#222" text-anchor="middle">13</text>
 </g>
 </g>
-</svg>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0ZTBiZjI1MC0xMTYyLTRlNmUtYjY5Ny0yNGUxOTc5OGMzNjgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCTZteX3pYfELkyiYaZ4o4UAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplMzhkY2E3Yi1iZjg3LTQ1YWMtOTcwZS1mZDJmMzE4NWZjMDlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNohIqAwOOhNz0tOB/8p1JBTgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggOVQG6uMoHW01mCQbJIzuFKLoKHkm4TD7/U3CG3RKl2ekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCFDMRN6FUFSJwwGRRep26UAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIClURlKbIOrATNnthb37oe2DnYECdThXFjrIEeSze8GfZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVSMZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjRlMGJmMjUwLTExNjItNGU2ZS1iNjk3LTI0ZTE5Nzk4YzM2OC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM3NTdlZGRjLTU5MWItNDk1ZS1iZjBkLTU4ZGUxY2I2NTY0ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA5VAbq4ygdbTWYJBskjO4UougoeSbhMPv9TcIbdEqXZ6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggyacHkLNxOcpJnzz4XeS7/DIsOYceFeUN0FHbTiR8KP+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggtlcrtaR3c1umrMCAWhPz46eysySKwVcJe9L7W9mz9+p0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFGzlEpo4yrOHi+keKO4w53sgIvYlR10ayZxJJi9FSbIXjmidtrfML+HkfSr05+HNsgyXBxmBdgSyQEyAR5e54A=</c2pa:manifest></metadata></svg>
