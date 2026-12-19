@@ -2630,6 +2630,16 @@ function renderSchemas() {
   bindMineLink();
 }
 
+// un terme proposé en image (petit bloc-diagramme…) : schemas.json « images », sinon le texte
+// les identifiants internes des SVG (marqueurs de flèches) sont rendus uniques, plusieurs images partageant la page
+let schemaImgSeq = 0;
+function schemaTerm(sc, t) {
+  const img = sc.images && sc.images[t];
+  if (!img) return esc(t);
+  const k = `si${++schemaImgSeq}-`;
+  return `<span class="opt-img" role="img" aria-label="${esc(t)}">${img.replace(/id="([^"]+)"/g, `id="${k}$1"`).replace(/url\(#([^)]+)\)/g, `url(#${k}$1)`)}</span>`;
+}
+
 function schemaOptions(sc, l) {
   // légende d'un groupe (vaisseaux, cavités…) : on ne propose que les termes du même groupe
   if (l.groupe) {
@@ -2683,7 +2693,7 @@ function openSchemaMenu(n) {
   box.className = 'sheet';
   box.innerHTML = `<div class="sheet-box" role="dialog" aria-modal="true" aria-label="Légende du numéro ${n}">
     <p class="sheet-title"><span class="num">${n}</span> Choisissez la légende</p>
-    <div class="sheet-opts">${row.options.map((o, i) => `<button data-o="${i}">${esc(o)}</button>`).join('')}</div>
+    <div class="sheet-opts${row.options.some(o => schemaRun.sc.images && schemaRun.sc.images[o]) ? ' imgs' : ''}">${row.options.map((o, i) => `<button data-o="${i}">${schemaTerm(schemaRun.sc, o)}</button>`).join('')}</div>
     <button class="sheet-cancel">Annuler</button></div>`;
   document.body.appendChild(box);
   const close = () => box.remove();
@@ -2757,9 +2767,9 @@ function renderSchema() {
     <p class="muted small">Touchez un numéro (ou une ligne ci-dessous). Agrandissez le schéma avec le bouton +, puis faites-le glisser avec un doigt.</p>
     <ol class="sch-rows">${r.rows.map(x => {
       const cls = !x.ask ? 'known' : x.ok ? 'ok' : x.answer ? 'ko' : 'todo';
-      const body = !x.ask ? `<span class="term">${esc(x.l.terme)}</span> <small>déjà sue</small>`
-        : x.ok ? `<span class="term">${esc(x.l.terme)}</span>${x.firstOk ? ' ✓' : ' <small>(retrouvée après une erreur)</small>'}`
-        : x.answer ? `<span class="wrong">${esc(x.answer)}</span> ✗ <small>réessayez</small>`
+      const body = !x.ask ? `<span class="term">${schemaTerm(r.sc, x.l.terme)}</span> <small>déjà sue</small>`
+        : x.ok ? `<span class="term">${schemaTerm(r.sc, x.l.terme)}</span>${x.firstOk ? ' ✓' : ' <small>(retrouvée après une erreur)</small>'}`
+        : x.answer ? `<span class="wrong">${schemaTerm(r.sc, x.answer)}</span> ✗ <small>réessayez</small>`
         : '<span class="muted">légende à trouver</span>';
       return `<li class="sch-row ${cls}" data-n="${x.l.n}" ${x.ask && !x.ok ? 'tabindex="0" role="button"' : ''}><span class="num">${x.l.n}</span> ${body}</li>`;
     }).join('')}</ol>
@@ -2897,7 +2907,7 @@ function renderDessin() {
     </div>
     ${drawing ? `<div class="actions"><button class="primary" id="d-correct">Correction</button></div>`
       : r.phase === 'check' ? `<fieldset class="keys"><legend>Cochez les légendes justes de votre dessin (bien placées, bien écrites) :</legend>
-        ${labels.map((l, i) => `<label><input type="checkbox" data-k="${i}" ${r.checks.has(i) ? 'checked' : ''}> ${esc(l.terme)}</label>`).join('')}</fieldset>
+        ${labels.map((l, i) => `<label><input type="checkbox" data-k="${i}" ${r.checks.has(i) ? 'checked' : ''}> ${schemaTerm(r.sc, l.terme)}</label>`).join('')}</fieldset>
         <div class="actions"><button class="primary" id="d-save">Enregistrer : ${r.checks.size} / ${labels.length}</button></div>`
       : `<section class="card center"><p class="big">${r.result.ok} / ${r.result.n} légendes justes (${Math.round(100 * r.result.ok / Math.max(1, r.result.n))} %)</p>
         <p class="muted">${drawSummary(r.sc)}</p></section>

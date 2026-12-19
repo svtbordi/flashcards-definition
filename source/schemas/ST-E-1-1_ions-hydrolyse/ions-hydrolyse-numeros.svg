@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1500" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Comportement des cations après hydrolyse des minéraux</title>
+<rect width="1080" height="1500" fill="#fff"/>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker><clipPath id="zone"><rect x="120" y="230.0" width="880.0" height="1020.0"/></clipPath></defs>
+<g id="domaines" clip-path="url(#zone)"><polygon points="120,1250 883.1,230.0 120,230.0" fill="#F2B8C2"/><polygon points="120,1250 1000.0,897.1 1000.0,1250" fill="#F2B8C2"/></g>
+<g id="droites" stroke="#111" stroke-width="2.6"><line x1="120" y1="1250" x2="374.4" y2="230.0" stroke-dasharray="14 8"/><line x1="120" y1="1250" x2="883.1" y2="230.0"/><line x1="120" y1="1250" x2="1000.0" y2="897.1"/></g>
+<g id="axes"><line x1="120" y1="1250" x2="1045.0" y2="1250" stroke="#111" stroke-width="2.6" marker-end="url(#fl)"/><line x1="120" y1="1250" x2="120" y2="185.0" stroke="#111" stroke-width="2.6" marker-end="url(#fl)"/>
+<line x1="257.5" y1="1250" x2="257.5" y2="1262" stroke="#111" stroke-width="2"/><text x="257.5" y="1296.0" font-size="30" text-anchor="middle" fill="#111">1</text>
+<line x1="395.0" y1="1250" x2="395.0" y2="1262" stroke="#111" stroke-width="2"/><text x="395.0" y="1296.0" font-size="30" text-anchor="middle" fill="#111">2</text>
+<line x1="532.5" y1="1250" x2="532.5" y2="1262" stroke="#111" stroke-width="2"/><text x="532.5" y="1296.0" font-size="30" text-anchor="middle" fill="#111">3</text>
+<line x1="670.0" y1="1250" x2="670.0" y2="1262" stroke="#111" stroke-width="2"/><text x="670.0" y="1296.0" font-size="30" text-anchor="middle" fill="#111">4</text>
+<line x1="807.5" y1="1250" x2="807.5" y2="1262" stroke="#111" stroke-width="2"/><text x="807.5" y="1296.0" font-size="30" text-anchor="middle" fill="#111">5</text>
+<line x1="945.0" y1="1250" x2="945.0" y2="1262" stroke="#111" stroke-width="2"/><text x="945.0" y="1296.0" font-size="30" text-anchor="middle" fill="#111">6</text>
+<line x1="108" y1="974.3" x2="120" y2="974.3" stroke="#111" stroke-width="2"/><text x="102.0" y="984.3" font-size="30" text-anchor="end" fill="#111">0,5</text>
+<line x1="108" y1="698.6" x2="120" y2="698.6" stroke="#111" stroke-width="2"/><text x="102.0" y="708.6" font-size="30" text-anchor="end" fill="#111">1,0</text>
+<line x1="108" y1="423.0" x2="120" y2="423.0" stroke="#111" stroke-width="2"/><text x="102.0" y="433.0" font-size="30" text-anchor="end" fill="#111">1,5</text>
+<text x="110.0" y="1296.0" font-size="30" text-anchor="end" fill="#111">0</text>
+<text x="142.0" y="212.0" font-size="30" text-anchor="start" fill="#111">(Å)</text></g>
+<g id="ions">
+<circle cx="257.5" cy="329.2" r="8" fill="#111"/>
+<text x="273.5" y="339.2" font-size="30" text-anchor="start" fill="#111">Cs</text>
+<circle cx="257.5" cy="439.5" r="8" fill="#111"/>
+<text x="273.5" y="449.5" font-size="30" text-anchor="start" fill="#111">Rb</text>
+<circle cx="257.5" cy="516.7" r="8" fill="#111"/>
+<text x="273.5" y="526.7" font-size="30" text-anchor="start" fill="#111">K</text>
+<circle cx="257.5" cy="715.2" r="8" fill="#111"/>
+<text x="273.5" y="725.2" font-size="30" text-anchor="start" fill="#111">Na</text>
+<circle cx="257.5" cy="875.1" r="8" fill="#111"/>
+<text x="273.5" y="885.1" font-size="30" text-anchor="start" fill="#111">Li</text>
+<circle cx="395.0" cy="511.2" r="8" fill="#111"/>
+<text x="411.0" y="521.2" font-size="30" text-anchor="start" fill="#111">Ba</text>
+<circle cx="395.0" cy="588.4" r="8" fill="#111"/>
+<text x="411.0" y="598.4" font-size="30" text-anchor="start" fill="#111">Pb</text>
+<circle cx="395.0" cy="632.5" r="8" fill="#111"/>
+<text x="411.0" y="642.5" font-size="30" text-anchor="start" fill="#111">Sr</text>
+<circle cx="395.0" cy="704.2" r="8" fill="#111"/>
+<text x="411.0" y="714.2" font-size="30" text-anchor="start" fill="#111">Ca</text>
+<circle cx="395.0" cy="886.1" r="8" fill="#111"/>
+<text x="379.0" y="896.1" font-size="30" text-anchor="end" fill="#111">Mg</text>
+<circle cx="395.0" cy="1057.0" r="8" fill="#111"/>
+<text x="411.0" y="1067.0" font-size="30" text-anchor="start" fill="#111">Be</text>
+<circle cx="532.5" cy="897.1" r="8" fill="#111"/>
+<text x="548.5" y="907.1" font-size="30" text-anchor="start" fill="#111">Fe</text>
+<circle cx="532.5" cy="968.8" r="8" fill="#111"/>
+<text x="548.5" y="978.8" font-size="30" text-anchor="start" fill="#111">Al</text>
+<circle cx="532.5" cy="1123.2" r="8" fill="#111"/>
+<text x="548.5" y="1133.2" font-size="30" text-anchor="start" fill="#111">B</text>
+<circle cx="670.0" cy="875.1" r="8" fill="#111"/>
+<text x="686.0" y="885.1" font-size="30" text-anchor="start" fill="#111">Ti</text>
+<circle cx="670.0" cy="919.2" r="8" fill="#111"/>
+<text x="686.0" y="929.2" font-size="30" text-anchor="start" fill="#111">Mn</text>
+<circle cx="670.0" cy="1018.4" r="8" fill="#111"/>
+<text x="684.0" y="1002.4" font-size="30" text-anchor="start" fill="#111">Si</text>
+<circle cx="670.0" cy="1161.8" r="8" fill="#111"/>
+<text x="686.0" y="1171.8" font-size="30" text-anchor="start" fill="#111">C</text>
+<circle cx="807.5" cy="1057.0" r="8" fill="#111"/>
+<text x="823.5" y="1067.0" font-size="30" text-anchor="start" fill="#111">P</text>
+<circle cx="807.5" cy="1189.4" r="8" fill="#111"/>
+<text x="791.5" y="1199.4" font-size="30" text-anchor="end" fill="#111">N</text>
+<circle cx="945.0" cy="1084.6" r="8" fill="#111"/>
+<text x="961.0" y="1094.6" font-size="30" text-anchor="start" fill="#111">S</text>
+</g>
+<g id="note" font-style="italic"><text x="20.0" y="1440.0" font-size="28" text-anchor="start" fill="#111" fill-opacity="0.75">Rayons ioniques d’après Ahrens (1952) ; Fe et Mn placés</text><text x="20.0" y="1478.0" font-size="28" text-anchor="start" fill="#111" fill-opacity="0.75">sous forme Fe(III) et Mn(IV). e = charge, r = rayon ionique.</text></g>
+<g class="legende" data-n="1" data-terme="Rayon ionique">
+<circle cx="60.0" cy="140.0" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="60.0" y="150.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">1</text>
+</g>
+<g class="legende" data-n="2" data-terme="Charge">
+<circle cx="1030.0" cy="1340.0" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="1030.0" y="1350.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">2</text>
+</g>
+<g class="legende" data-n="3" data-terme="e/r = 1">
+<circle cx="374.4" cy="200.0" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="374.4" y="210.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">3</text>
+</g>
+<g class="legende" data-n="4" data-terme="e/r = 3">
+<circle cx="883.1" cy="200.0" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="883.1" y="210.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">4</text>
+</g>
+<g class="legende" data-n="5" data-terme="e/r = 10">
+<circle cx="1035.0" cy="861.1" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="1035.0" y="871.1" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">5</text>
+</g>
+<g class="legende" data-n="6" data-terme="Cations solubles">
+<circle cx="532.5" cy="355.8" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="532.5" y="365.8" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">6</text>
+</g>
+<g class="legende" data-n="7" data-terme="Cations précipitants (hydrolysats)">
+<circle cx="848.8" cy="632.5" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="848.8" y="642.5" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">7</text>
+</g>
+<g class="legende" data-n="8" data-terme="Oxyanions solubles">
+<circle cx="931.2" cy="1194.9" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="931.2" y="1204.9" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">8</text>
+</g>
+<g class="legende" data-n="9" data-terme="Diagramme de Goldschmidt">
+<circle cx="540.0" cy="83.0" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="540.0" y="93.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">9</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozNDhlNmZjYy0zMTE4LTQyYjAtYTFiNi1iOWZjNzNjZDE1ODYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHRpSqtglngqx81xJw6vcE0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowYTRjODZjNC0xYzRhLTRiOGYtOGQ2MC03YTI5MjJjNjcwMGRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoTglLnHl6sphvGf3nnSI2hwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg+gR+3Y0mnw3ESKk0sNWlBFQvrcY7SznhZsGVLK7H0RqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMQ3y5Bo2kJpMv0IoS8gEi4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHljTwKNp4yyOKPJobRUBB7VvlnfUTNQCpgT+r4+jfwEZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSAcZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjM0OGU2ZmNjLTMxMTgtNDJiMC1hMWI2LWI5ZmM3M2NkMTU4Ni9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY1MTIzYWEzLTE3YTMtNDAyZS1hZGQzLTg4YmZlOTA5ZTA1MnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD6BH7djSafDcRIqTSw1aUEVC+txjtLOeFmwZUsrsfRGqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggYDGux5hQKuYQncGkNZD7yEReabuSmyGLvsribmCuAoWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggq5BB6/znt/r13wqO7CQACuVSyA9mUCquR0c53YxV+F50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQE7ftV2ZyrRJNAnsvktZkC3SLwrDKTelMOE/yWz4chXkLjbYHsIf24mn3BVQrVvOr6+APu8bbc6ZPwxodjD9OVI=</c2pa:manifest></metadata></svg>

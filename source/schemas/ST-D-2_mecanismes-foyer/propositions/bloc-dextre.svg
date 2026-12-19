@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -26 344 322"><defs><marker id="fr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c0392b"/></marker></defs><polygon points="0.0,70.0 118.0,70.0 188.0,20.0 70.0,20.0" fill="#f4f1e8" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="0.0,70.0 118.0,70.0 118.0,250.0 0.0,250.0" fill="#d8c9a3" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="0.0,135.0 118.0,135.0 118.0,175.0 0.0,175.0" fill="#a8743e" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="35.0" y1="45.0" x2="153.0" y2="45.0" stroke="#555" stroke-width="5"/>
+<polygon points="91.4,89.0 208.4,89.0 278.4,39.0 161.4,39.0" fill="#f4f1e8" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="126.4" y1="64.0" x2="243.4" y2="64.0" stroke="#555" stroke-width="5"/>
+<polygon points="91.4,89.0 208.4,89.0 208.4,269.0 91.4,269.0" fill="#d8c9a3" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="91.4,154.0 208.4,154.0 208.4,194.0 91.4,194.0" fill="#a8743e" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="208.4,89.0 278.4,39.0 278.4,219.0 208.4,269.0" fill="#b9a77c" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="208.4,154.0 278.4,104.0 278.4,144.0 208.4,194.0" fill="#8d5a2c" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="111.6" y1="56.0" x2="142.4" y2="34.0" stroke="#c0392b" stroke-width="4" marker-end="url(#fr)"/>
+<line x1="165.8" y1="53.0" x2="135.0" y2="75.0" stroke="#c0392b" stroke-width="4" marker-end="url(#fr)"/></svg>

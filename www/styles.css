@@ -386,3 +386,10 @@ button.wide { display: block; width: 100%; margin-bottom: 10px; font-weight: 600
 .sday.done { opacity: .75; }
 .tag { display: inline-block; font-size: 12px; padding: 2px 10px; border-radius: 10px; font-weight: 600; background: var(--warn-bg); color: var(--text); }
 .tag.draw { background: #e8eefa; color: #1f3f78; }
+/* propositions en image (petits blocs-diagrammes) */
+.opt-img { display: inline-block; vertical-align: middle; }
+.opt-img svg { display: block; width: 100%; height: auto; }
+.sheet-opts.imgs { grid-template-columns: 1fr 1fr; }
+.sheet-opts.imgs button { text-align: center; padding: 6px; }
+.sheet-opts .opt-img { width: 100%; max-width: 170px; }
+.sch-row .opt-img, fieldset label .opt-img { width: 90px; }

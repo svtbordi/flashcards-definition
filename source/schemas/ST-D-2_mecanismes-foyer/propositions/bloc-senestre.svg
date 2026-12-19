@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -26 344 322"><defs><marker id="fr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c0392b"/></marker></defs><polygon points="0.0,70.0 118.0,70.0 188.0,20.0 70.0,20.0" fill="#f4f1e8" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="0.0,70.0 118.0,70.0 118.0,250.0 0.0,250.0" fill="#d8c9a3" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="0.0,135.0 118.0,135.0 118.0,175.0 0.0,175.0" fill="#a8743e" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="118.0,70.0 144.6,51.0 144.6,231.0 118.0,250.0" fill="#e3e0d8" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="118.0" y1="115.0" x2="144.6" y2="96.0" stroke="#888" stroke-width="1.5"/>
+<line x1="118.0" y1="160.0" x2="144.6" y2="141.0" stroke="#888" stroke-width="1.5"/>
+<line x1="118.0" y1="205.0" x2="144.6" y2="186.0" stroke="#888" stroke-width="1.5"/>
+<line x1="35.0" y1="45.0" x2="153.0" y2="45.0" stroke="#555" stroke-width="5"/>
+<polygon points="144.6,51.0 261.6,51.0 331.6,1.0 214.6,1.0" fill="#f4f1e8" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="179.6" y1="26.0" x2="296.6" y2="26.0" stroke="#555" stroke-width="5"/>
+<polygon points="144.6,51.0 261.6,51.0 261.6,231.0 144.6,231.0" fill="#d8c9a3" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="144.6,116.0 261.6,116.0 261.6,156.0 144.6,156.0" fill="#a8743e" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="261.6,51.0 331.6,1.0 331.6,181.0 261.6,231.0" fill="#b9a77c" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="261.6,116.0 331.6,66.0 331.6,106.0 261.6,156.0" fill="#8d5a2c" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="142.4" y1="34.0" x2="111.6" y2="56.0" stroke="#c0392b" stroke-width="4" marker-end="url(#fr)"/>
+<line x1="188.2" y1="37.0" x2="219.0" y2="15.0" stroke="#c0392b" stroke-width="4" marker-end="url(#fr)"/></svg>
