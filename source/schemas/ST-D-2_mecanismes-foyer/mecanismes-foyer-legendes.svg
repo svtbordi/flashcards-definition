@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1450" font-family="Arial, Helvetica, sans-serif">
+<title>Mécanismes au foyer des séismes</title>
+<defs><marker id="fr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c0392b"/></marker></defs>
+<rect width="1080" height="1450" fill="#fff"/>
+<rect x="2" y="2" width="1076" height="1318" fill="none" stroke="#111" stroke-width="3"/>
+<rect x="2" y="2" width="1076" height="118" fill="#eee" stroke="#111" stroke-width="3"/>
+<line x1="440" y1="2" x2="440" y2="1320" stroke="#111" stroke-width="2"/>
+<line x1="690" y1="2" x2="690" y2="1320" stroke="#111" stroke-width="2"/>
+<line x1="2" y1="520" x2="1078" y2="520" stroke="#111" stroke-width="2"/>
+<line x1="2" y1="920" x2="1078" y2="920" stroke="#111" stroke-width="2"/>
+<text x="220.0" y="72.0" font-size="32" text-anchor="middle" fill="#111" font-weight="bold">Type de faille</text>
+<text x="565.0" y="52.0" font-size="32" text-anchor="middle" fill="#111" font-weight="bold">Mécanisme</text><text x="565.0" y="92.0" font-size="32" text-anchor="middle" fill="#111" font-weight="bold">au foyer</text>
+<text x="885.0" y="52.0" font-size="32" text-anchor="middle" fill="#111" font-weight="bold">Limite de plaque</text><text x="885.0" y="92.0" font-size="28" text-anchor="middle" fill="#111">(mécanisme majoritaire)</text>
+<g class="legende" data-n="1" data-terme="Bloc-diagramme : faille inverse">
+<g transform="translate(55 130) scale(1.0)"><polygon points="0.0,70.0 95.0,70.0 165.0,20.0 70.0,20.0" fill="#f4f1e8" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="0.0,70.0 95.0,70.0 145.0,250.0 0.0,250.0" fill="#d8c9a3" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="0.0,135.0 113.1,135.0 124.2,175.0 0.0,175.0" fill="#a8743e" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="83.8,29.5 223.8,29.5 293.8,-20.5 153.8,-20.5" fill="#f4f1e8" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="83.8,29.5 223.8,29.5 223.8,209.5 133.8,209.5" fill="#d8c9a3" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="101.8,94.5 223.8,94.5 223.8,134.5 112.9,134.5" fill="#a8743e" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="223.8,29.5 293.8,-20.5 293.8,159.5 223.8,209.5" fill="#b9a77c" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="223.8,94.5 293.8,44.5 293.8,84.5 223.8,134.5" fill="#8d5a2c" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="151.8" y1="180.9" x2="142.7" y2="148.2" stroke="#c0392b" stroke-width="4" marker-end="url(#fr)"/>
+<line x1="98.0" y1="188.6" x2="107.0" y2="221.4" stroke="#c0392b" stroke-width="4" marker-end="url(#fr)"/></g>
+</g>
+<g class="legende" data-n="2" data-terme="Faille inverse">
+<text x="220.0" y="460.0" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">Faille inverse</text>
+</g>
+<circle cx="565.0" cy="320.0" r="100" fill="#fff"/>
+<path d="M565.0,220.0 A133.6,133.6 0 0 1 565.0,420.0 A133.6,133.6 0 0 1 565.0,220.0 Z" fill="#111"/>
+<circle cx="565.0" cy="320.0" r="100" fill="none" stroke="#111" stroke-width="4"/>
+<text x="885.0" y="290.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">Convergente</text>
+<text x="885.0" y="330.0" font-size="30" text-anchor="middle" fill="#111">(fosse de subduction,</text>
+<text x="885.0" y="370.0" font-size="30" text-anchor="middle" fill="#111">chaîne de collision)</text>
+<g class="legende" data-n="3" data-terme="Bloc-diagramme : faille normale">
+<g transform="translate(55 530) scale(1.0)"><polygon points="0.0,70.0 95.0,70.0 165.0,20.0 70.0,20.0" fill="#f4f1e8" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="0.0,70.0 95.0,70.0 145.0,250.0 0.0,250.0" fill="#d8c9a3" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="0.0,135.0 113.1,135.0 124.2,175.0 0.0,175.0" fill="#a8743e" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="95.0,70.0 165.0,20.0 176.2,60.5 106.2,110.5" fill="#e3e0d8" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="116.0" y1="55.0" x2="125.6" y2="89.4" stroke="#888" stroke-width="1.5"/>
+<line x1="133.5" y1="42.5" x2="143.1" y2="76.9" stroke="#888" stroke-width="1.5"/>
+<line x1="151.0" y1="30.0" x2="160.6" y2="64.4" stroke="#888" stroke-width="1.5"/>
+<polygon points="106.2,110.5 246.2,110.5 316.2,60.5 176.2,60.5" fill="#f4f1e8" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="106.2,110.5 246.2,110.5 246.2,290.5 156.2,290.5" fill="#d8c9a3" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="124.3,175.5 246.2,175.5 246.2,215.5 135.4,215.5" fill="#a8743e" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="246.2,110.5 316.2,60.5 316.2,240.5 246.2,290.5" fill="#b9a77c" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="246.2,175.5 316.2,125.5 316.2,165.5 246.2,215.5" fill="#8d5a2c" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="165.2" y1="229.1" x2="174.3" y2="261.8" stroke="#c0392b" stroke-width="4" marker-end="url(#fr)"/>
+<line x1="107.0" y1="221.4" x2="98.0" y2="188.6" stroke="#c0392b" stroke-width="4" marker-end="url(#fr)"/></g>
+</g>
+<g class="legende" data-n="4" data-terme="Faille normale">
+<text x="220.0" y="860.0" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">Faille normale</text>
+</g>
+<circle cx="565.0" cy="720.0" r="100" fill="#111"/>
+<path d="M565.0,620.0 A133.6,133.6 0 0 1 565.0,820.0 A133.6,133.6 0 0 1 565.0,620.0 Z" fill="#fff"/>
+<circle cx="565.0" cy="720.0" r="100" fill="none" stroke="#111" stroke-width="4"/>
+<text x="885.0" y="710.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">Divergente</text>
+<text x="885.0" y="750.0" font-size="30" text-anchor="middle" fill="#111">(dorsale, rift)</text>
+<g class="legende" data-n="5" data-terme="Bloc-diagramme : décrochement sénestre">
+<g transform="translate(55 930) scale(1.0)"><polygon points="0.0,70.0 118.0,70.0 188.0,20.0 70.0,20.0" fill="#f4f1e8" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="0.0,70.0 118.0,70.0 118.0,250.0 0.0,250.0" fill="#d8c9a3" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="0.0,135.0 118.0,135.0 118.0,175.0 0.0,175.0" fill="#a8743e" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="118.0,70.0 144.6,51.0 144.6,231.0 118.0,250.0" fill="#e3e0d8" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="118.0" y1="115.0" x2="144.6" y2="96.0" stroke="#888" stroke-width="1.5"/>
+<line x1="118.0" y1="160.0" x2="144.6" y2="141.0" stroke="#888" stroke-width="1.5"/>
+<line x1="118.0" y1="205.0" x2="144.6" y2="186.0" stroke="#888" stroke-width="1.5"/>
+<line x1="35.0" y1="45.0" x2="153.0" y2="45.0" stroke="#555" stroke-width="5"/>
+<polygon points="144.6,51.0 261.6,51.0 331.6,1.0 214.6,1.0" fill="#f4f1e8" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="179.6" y1="26.0" x2="296.6" y2="26.0" stroke="#555" stroke-width="5"/>
+<polygon points="144.6,51.0 261.6,51.0 261.6,231.0 144.6,231.0" fill="#d8c9a3" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="144.6,116.0 261.6,116.0 261.6,156.0 144.6,156.0" fill="#a8743e" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="261.6,51.0 331.6,1.0 331.6,181.0 261.6,231.0" fill="#b9a77c" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="261.6,116.0 331.6,66.0 331.6,106.0 261.6,156.0" fill="#8d5a2c" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="142.4" y1="34.0" x2="111.6" y2="56.0" stroke="#c0392b" stroke-width="4" marker-end="url(#fr)"/>
+<line x1="188.2" y1="37.0" x2="219.0" y2="15.0" stroke="#c0392b" stroke-width="4" marker-end="url(#fr)"/></g>
+</g>
+<g class="legende" data-n="6" data-terme="Faille décrochante">
+<text x="220.0" y="1260.0" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">Faille décrochante</text>
+</g>
+<text x="220.0" y="1302.0" font-size="30" text-anchor="middle" fill="#111" font-style="italic">(ici sénestre)</text>
+<circle cx="565.0" cy="1120.0" r="100" fill="#fff"/>
+<path d="M565.0,1120.0 L565.0,1020.0 A100,100 0 0 1 665.0,1120.0 Z" fill="#111"/>
+<path d="M565.0,1120.0 L565.0,1220.0 A100,100 0 0 1 465.0,1120.0 Z" fill="#111"/>
+<circle cx="565.0" cy="1120.0" r="100" fill="none" stroke="#111" stroke-width="4"/>
+<text x="885.0" y="1110.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">Coulissante</text>
+<text x="885.0" y="1150.0" font-size="30" text-anchor="middle" fill="#111">(faille transformante)</text>
+<text x="10.0" y="1370.0" font-size="28" text-anchor="start" fill="#111" font-style="italic" fill-opacity="0.75">Mécanisme au foyer vu de dessus : en noir, premiers</text>
+<text x="10.0" y="1408.0" font-size="28" text-anchor="start" fill="#111" font-style="italic" fill-opacity="0.75">mouvements du sol en compression ; en blanc, en dilatation.</text>
+</svg>

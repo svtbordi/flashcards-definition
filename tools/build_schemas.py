@@ -13,6 +13,9 @@ source/schemas/<chapitre>_<schema>/<…>-numeros.svg
 source/schemas/<chapitre>_<schema>/<…>-legendes.svg
   version légendée, montrée pour la correction du mode « Dessiner ».
 
+source/schemas/<chapitre>_<schema>/propositions/propositions.json (facultatif)
+  { terme: fichier.svg } : ces termes (légendes ou leurres) sont proposés en image (petit schéma) au lieu d'un texte.
+
 Le titre affiché vient de la balise <title> du SVG, sauf s'il contient une légende à trouver (« Artère musculaire »,
 « Double circulation »…) : on prend alors le titre neutre de TITRES, pour ne pas donner la réponse.
 Les attributs data-terme et la balise <title> sont retirés du SVG publié (sinon la réponse apparaîtrait au survol).
@@ -103,6 +106,16 @@ for slug, s in schemas.items():
     for g, xs in s.get('leurresGroupes', {}).items():
         s['leurresGroupes'][g] = [x for x in dict.fromkeys(xs) if norm(x) not in termes]
     s['legendes'].sort(key=lambda l: l['n'])
+    props = files[0].parent / 'propositions' / 'propositions.json'
+    if props.exists():
+        connus = termes | {norm(x) for x in s['leurres']} | {norm(x) for xs in s.get('leurresGroupes', {}).values() for x in xs}
+        images = {}
+        for terme, fichier in json.loads(props.read_text(encoding='utf8')).items():
+            assert norm(terme) in connus, f'{slug} : image « {terme} » sans légende ni leurre de ce nom'
+            img = (props.parent / fichier).read_text(encoding='utf8')
+            img = re.sub(r'<title>.*?</title>', '', img, flags=re.S)
+            images[terme] = re.sub(r'>\s+<', '><', img).strip()
+        s['images'] = images
     result.append(dict(s, titre=titre, svg=svg.strip(), dessin=dessin, corrige=corrige))
 
 result.sort(key=lambda s: (s['chapitre'], s['titre']))

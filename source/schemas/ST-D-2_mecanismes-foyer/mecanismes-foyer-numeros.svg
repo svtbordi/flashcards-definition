@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1450" font-family="Arial, Helvetica, sans-serif">
+<title>Mécanismes au foyer des séismes</title>
+<defs><marker id="fr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c0392b"/></marker></defs>
+<rect width="1080" height="1450" fill="#fff"/>
+<rect x="2" y="2" width="1076" height="1318" fill="none" stroke="#111" stroke-width="3"/>
+<rect x="2" y="2" width="1076" height="118" fill="#eee" stroke="#111" stroke-width="3"/>
+<line x1="440" y1="2" x2="440" y2="1320" stroke="#111" stroke-width="2"/>
+<line x1="690" y1="2" x2="690" y2="1320" stroke="#111" stroke-width="2"/>
+<line x1="2" y1="520" x2="1078" y2="520" stroke="#111" stroke-width="2"/>
+<line x1="2" y1="920" x2="1078" y2="920" stroke="#111" stroke-width="2"/>
+<text x="220.0" y="72.0" font-size="32" text-anchor="middle" fill="#111" font-weight="bold">Type de faille</text>
+<text x="565.0" y="52.0" font-size="32" text-anchor="middle" fill="#111" font-weight="bold">Mécanisme</text><text x="565.0" y="92.0" font-size="32" text-anchor="middle" fill="#111" font-weight="bold">au foyer</text>
+<text x="885.0" y="52.0" font-size="32" text-anchor="middle" fill="#111" font-weight="bold">Limite de plaque</text><text x="885.0" y="92.0" font-size="28" text-anchor="middle" fill="#111">(mécanisme majoritaire)</text>
+<g class="legende" data-n="1" data-terme="Bloc-diagramme : faille inverse">
+<rect x="40" y="144" width="360" height="262" rx="14" fill="#fafafa" stroke="#999" stroke-width="2" stroke-dasharray="10 7"/>
+<circle cx="220.0" cy="275.0" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="220.0" y="285.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">1</text>
+</g>
+<g class="legende" data-n="2" data-terme="Faille inverse">
+<circle cx="220.0" cy="450.0" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="220.0" y="460.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">2</text>
+</g>
+<circle cx="565.0" cy="320.0" r="100" fill="#fff"/>
+<path d="M565.0,220.0 A133.6,133.6 0 0 1 565.0,420.0 A133.6,133.6 0 0 1 565.0,220.0 Z" fill="#111"/>
+<circle cx="565.0" cy="320.0" r="100" fill="none" stroke="#111" stroke-width="4"/>
+<text x="885.0" y="290.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">Convergente</text>
+<text x="885.0" y="330.0" font-size="30" text-anchor="middle" fill="#111">(fosse de subduction,</text>
+<text x="885.0" y="370.0" font-size="30" text-anchor="middle" fill="#111">chaîne de collision)</text>
+<g class="legende" data-n="3" data-terme="Bloc-diagramme : faille normale">
+<rect x="40" y="544" width="360" height="262" rx="14" fill="#fafafa" stroke="#999" stroke-width="2" stroke-dasharray="10 7"/>
+<circle cx="220.0" cy="675.0" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="220.0" y="685.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">3</text>
+</g>
+<g class="legende" data-n="4" data-terme="Faille normale">
+<circle cx="220.0" cy="850.0" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="220.0" y="860.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">4</text>
+</g>
+<circle cx="565.0" cy="720.0" r="100" fill="#111"/>
+<path d="M565.0,620.0 A133.6,133.6 0 0 1 565.0,820.0 A133.6,133.6 0 0 1 565.0,620.0 Z" fill="#fff"/>
+<circle cx="565.0" cy="720.0" r="100" fill="none" stroke="#111" stroke-width="4"/>
+<text x="885.0" y="710.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">Divergente</text>
+<text x="885.0" y="750.0" font-size="30" text-anchor="middle" fill="#111">(dorsale, rift)</text>
+<g class="legende" data-n="5" data-terme="Bloc-diagramme : décrochement sénestre">
+<rect x="40" y="944" width="360" height="262" rx="14" fill="#fafafa" stroke="#999" stroke-width="2" stroke-dasharray="10 7"/>
+<circle cx="220.0" cy="1075.0" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="220.0" y="1085.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">5</text>
+</g>
+<g class="legende" data-n="6" data-terme="Faille décrochante">
+<circle cx="220.0" cy="1250.0" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="220.0" y="1260.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">6</text>
+</g>
+<text x="220.0" y="1302.0" font-size="30" text-anchor="middle" fill="#111" font-style="italic">(ici sénestre)</text>
+<circle cx="565.0" cy="1120.0" r="100" fill="#fff"/>
+<path d="M565.0,1120.0 L565.0,1020.0 A100,100 0 0 1 665.0,1120.0 Z" fill="#111"/>
+<path d="M565.0,1120.0 L565.0,1220.0 A100,100 0 0 1 465.0,1120.0 Z" fill="#111"/>
+<circle cx="565.0" cy="1120.0" r="100" fill="none" stroke="#111" stroke-width="4"/>
+<text x="885.0" y="1110.0" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">Coulissante</text>
+<text x="885.0" y="1150.0" font-size="30" text-anchor="middle" fill="#111">(faille transformante)</text>
+<text x="10.0" y="1370.0" font-size="28" text-anchor="start" fill="#111" font-style="italic" fill-opacity="0.75">Mécanisme au foyer vu de dessus : en noir, premiers</text>
+<text x="10.0" y="1408.0" font-size="28" text-anchor="start" fill="#111" font-style="italic" fill-opacity="0.75">mouvements du sol en compression ; en blanc, en dilatation.</text>
+</svg>
