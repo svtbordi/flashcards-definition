@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1200" font-family="Arial, Helvetica, sans-serif">
+<title>Gradients métamorphiques (roches basiques)</title>
+<style>text{fill:#111} .halo{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round} .i{font-style:italic} .b{font-weight:bold} .ax{fill:none;stroke:#111;stroke-width:2.6}</style>
+<defs><pattern id="hach" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#e6e4df"/><line x1="0" y1="0" x2="0" y2="12" stroke="#c4c0b8" stroke-width="3"/></pattern><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+<marker id="mhp" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1f4fbf"/></marker>
+<marker id="mmp" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#e07b00"/></marker>
+<marker id="mbp" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1b8a3a"/></marker>
+<linearGradient id="hydro" gradientUnits="userSpaceOnUse" x1="807.5" y1="243.6" x2="404.5" y2="243.6"><stop offset="0" stop-color="#d62828"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+<clipPath id="zone"><rect x="110" y="175" width="930.0" height="864.0"/></clipPath></defs>
+<rect width="1080" height="1200" fill="#fff"/>
+<g id="facies" clip-path="url(#zone)">
+<polygon id="f-diagenese" points="110.0,175.0 377.4,175.0 377.4,232.6 369.6,314.2 315.4,352.6 268.9,415.0 187.5,415.0" fill="#eaf2e3"/>
+<polygon id="f-pp" points="320.8,323.8 375.1,323.8 378.2,443.8 344.1,463.0 310.0,391.0" fill="#bfe3ee"/>
+<polygon id="f-verts" points="382.8,237.4 544.0,237.4 544.0,655.0 483.6,674.2 421.6,583.0 382.8,443.8" fill="#c9e3a6"/>
+<polygon id="f-bleus" points="187.5,415.0 268.9,429.4 310.0,410.2 342.5,477.4 379.7,472.6 418.4,607.0 480.4,693.4 513.0,717.4 435.5,799.0 311.5,799.0" fill="#a6d6ef"/>
+<polygon id="f-amph" points="548.7,237.4 683.5,237.4 683.5,683.8 548.7,655.0" fill="#f3eaa0"/>
+<polygon id="f-granulite" points="688.1,237.4 958.6,237.4 947.0,415.0 958.6,712.6 688.1,683.8" fill="#f7c27a"/>
+<polygon id="f-eclogite" points="438.6,808.6 520.8,727.0 688.1,707.8 962.5,751.0 997.4,1039.0 389.0,1039.0" fill="#dcc6e8"/>
+<polygon id="f-corneennes" points="382.8,182.2 885.0,182.2 885.0,225.4 382.8,225.4" fill="#e3e3e3"/>
+<polygon id="f-anatexie" points="1001.2,175.0 1040.0,175.0 1040.0,1039.0 1009.0,1039.0 962.5,655.0 954.8,367.0" fill="#dbe8f6"/>
+<polygon points="110.0,175.0 389.0,1039.0 110.0,1039.0" fill="url(#hach)"/>
+<line x1="110.0" y1="175.0" x2="389.0" y2="1039.0" class="ax"/>
+<path d="M1001.2,175.0 L954.8,367.0 L962.5,655.0 L1009.0,1039.0" fill="none" stroke="#c62828" stroke-width="4"/>
+</g>
+<g id="axes"><line x1="110" y1="175" x2="1062.0" y2="175" class="ax" marker-end="url(#fl)"/><line x1="110" y1="175" x2="110" y2="1069.0" class="ax" marker-end="url(#fl)"/>
+<line x1="265.0" y1="165" x2="265.0" y2="175" class="ax"/><text x="265.0" y="155.0" font-size="28" text-anchor="middle" class="halo ">200</text>
+<line x1="420.0" y1="165" x2="420.0" y2="175" class="ax"/><text x="420.0" y="155.0" font-size="28" text-anchor="middle" class="halo ">400</text>
+<line x1="575.0" y1="165" x2="575.0" y2="175" class="ax"/><text x="575.0" y="155.0" font-size="28" text-anchor="middle" class="halo ">600</text>
+<line x1="730.0" y1="165" x2="730.0" y2="175" class="ax"/><text x="730.0" y="155.0" font-size="28" text-anchor="middle" class="halo ">800</text>
+<line x1="885.0" y1="165" x2="885.0" y2="175" class="ax"/><text x="885.0" y="155.0" font-size="28" text-anchor="middle" class="halo ">1000</text>
+<text x="102.0" y="155.0" font-size="28" text-anchor="middle" class="halo ">0</text>
+<text x="1050.0" y="113.0" font-size="30" text-anchor="end" class="halo b">T (°C)</text>
+<line x1="100" y1="415.0" x2="110" y2="415.0" class="ax"/><text x="94.0" y="425.0" font-size="28" text-anchor="end" class="halo ">0,5</text>
+<line x1="100" y1="655.0" x2="110" y2="655.0" class="ax"/><text x="94.0" y="665.0" font-size="28" text-anchor="end" class="halo ">1</text>
+<line x1="100" y1="895.0" x2="110" y2="895.0" class="ax"/><text x="94.0" y="905.0" font-size="28" text-anchor="end" class="halo ">1,5</text>
+<line x1="110" y1="312.1" x2="120" y2="312.1" class="ax"/><text x="126.0" y="321.1" font-size="24" text-anchor="start" class="halo ">10</text>
+<line x1="110" y1="449.3" x2="120" y2="449.3" class="ax"/><text x="126.0" y="458.3" font-size="24" text-anchor="start" class="halo ">20</text>
+<line x1="110" y1="586.4" x2="120" y2="586.4" class="ax"/><text x="126.0" y="595.4" font-size="24" text-anchor="start" class="halo ">30</text>
+<line x1="110" y1="723.6" x2="120" y2="723.6" class="ax"/><text x="126.0" y="732.6" font-size="24" text-anchor="start" class="halo ">40</text>
+<line x1="110" y1="860.7" x2="120" y2="860.7" class="ax"/><text x="126.0" y="869.7" font-size="24" text-anchor="start" class="halo ">50</text>
+<line x1="110" y1="997.9" x2="120" y2="997.9" class="ax"/><text x="126.0" y="1006.9" font-size="24" text-anchor="start" class="halo ">60</text>
+<text x="10.0" y="1117.0" font-size="30" text-anchor="start" class="halo b">P (GPa)</text><text x="150.0" y="1117.0" font-size="30" text-anchor="start" class="halo b">z (km)</text>
+</g>
+<g id="ecrits">
+<text x="299.9" y="357.8" font-size="26" text-anchor="middle" class="halo ">Diagenèse</text>
+<text x="342.5" y="415.4" font-size="26" text-anchor="middle" class="halo ">P-P</text>
+<text x="482.0" y="530.6" font-size="28" text-anchor="middle" class="halo ">Schistes</text>
+<text x="482.0" y="559.4" font-size="28" text-anchor="middle" class="halo ">verts</text>
+<text x="615.3" y="525.8" font-size="28" text-anchor="middle" class="halo ">Amphi-</text>
+<text x="615.3" y="554.6" font-size="28" text-anchor="middle" class="halo ">bolites</text>
+<text x="892.8" y="569.0" font-size="28" text-anchor="middle" class="halo ">Granulite</text>
+<text x="284.4" y="631.4" font-size="28" text-anchor="middle" class="halo ">Schistes</text>
+<text x="284.4" y="660.2" font-size="28" text-anchor="middle" class="halo ">bleus</text>
+<text x="462.6" y="986.6" font-size="28" text-anchor="middle" class="halo ">Éclogites</text>
+<text x="633.9" y="225.8" font-size="26" text-anchor="middle" class="halo ">Cornéennes</text>
+<text x="191.4" y="905.0" font-size="26" text-anchor="middle" class="halo i">Conditions</text>
+<text x="191.4" y="933.8" font-size="26" text-anchor="middle" class="halo i">non réalisées</text>
+<text x="191.4" y="962.6" font-size="26" text-anchor="middle" class="halo i">sur Terre</text>
+<text x="885.0" y="247.4" font-size="26" text-anchor="middle" class="halo b">z ≈ 5 km</text>
+<text x="1018.3" y="271.0" font-size="26" text-anchor="middle" transform="rotate(-85 1018.3 271.0)" class="halo b" fill="#c62828">Solidus</text>
+</g>
+<g id="gradients">
+<line x1="110.0" y1="175.0" x2="598.2" y2="1039.0" stroke="#1f4fbf" stroke-width="9" stroke-linecap="round" marker-end="url(#mhp)"/>
+<line x1="110.0" y1="175.0" x2="923.8" y2="655.0" stroke="#e07b00" stroke-width="9" stroke-linecap="round" marker-end="url(#mmp)"/>
+<line x1="110.0" y1="175.0" x2="869.5" y2="367.0" stroke="#1b8a3a" stroke-width="9" stroke-linecap="round" marker-end="url(#mbp)"/>
+<polygon points="807.5,234.57142857142856 434.5,234.57142857142856 434.5,221.97142857142856 404.5,243.57142857142856 434.5,265.1714285714286 434.5,252.57142857142856 807.5,252.57142857142856" fill="url(#hydro)"/>
+</g>
+<g id="legendes">
+<g class="legende" data-n="1" data-terme="HP-BT">
+<text x="606.0" y="880.6" font-size="34" text-anchor="start" class="halo b" fill="#1f4fbf">HP-BT</text>
+</g>
+<g class="legende" data-n="4" data-terme="5-20 °C/km">
+<text x="606.0" y="921.4" font-size="34" text-anchor="start" class="halo ">5-20 °C/km</text>
+</g>
+<g class="legende" data-n="7" data-terme="Gradient franciscain">
+<text x="606.0" y="962.2" font-size="34" text-anchor="start" class="halo ">Gradient franciscain</text>
+</g>
+<g class="legende" data-n="10" data-terme="Subduction">
+<text x="606.0" y="1003.0" font-size="34" text-anchor="start" class="halo i">Subduction</text>
+</g>
+<g class="legende" data-n="2" data-terme="MP-MT">
+<text x="1032.2" y="775.0" font-size="34" text-anchor="end" class="halo b" fill="#e07b00">MP-MT</text>
+</g>
+<g class="legende" data-n="5" data-terme="≈ 30 °C/km">
+<text x="1032.2" y="815.8" font-size="34" text-anchor="end" class="halo ">≈ 30 °C/km</text>
+</g>
+<g class="legende" data-n="8" data-terme="Gradient dalradien">
+<text x="1032.2" y="856.6" font-size="34" text-anchor="end" class="halo ">Gradient dalradien</text>
+</g>
+<g class="legende" data-n="11" data-terme="Collision">
+<text x="1032.2" y="897.4" font-size="34" text-anchor="end" class="halo i">Collision</text>
+</g>
+<g class="legende" data-n="3" data-terme="BP-HT">
+<text x="1032.2" y="381.4" font-size="34" text-anchor="end" class="halo b" fill="#1b8a3a">BP-HT</text>
+</g>
+<g class="legende" data-n="6" data-terme="60-80 °C/km">
+<text x="1032.2" y="422.2" font-size="34" text-anchor="end" class="halo ">60-80 °C/km</text>
+</g>
+<g class="legende" data-n="9" data-terme="Gradient d’Abukuma">
+<text x="1032.2" y="463.0" font-size="34" text-anchor="end" class="halo ">Gradient d’Abukuma</text>
+</g>
+<g class="legende" data-n="12" data-terme="Arc magmatique">
+<text x="1032.2" y="503.8" font-size="34" text-anchor="end" class="halo i">Arc magmatique</text>
+</g>
+<g class="legende" data-n="13" data-terme="Métamorphisme hydrothermal">
+<text x="842.4" y="292.6" font-size="34" text-anchor="middle" class="halo b">Métamorphisme</text><text x="842.4" y="330.6" font-size="34" text-anchor="middle" class="halo b">hydrothermal</text>
+</g></g>
+<text x="20.0" y="1178.0" font-size="26" text-anchor="start" class="halo i">Profondeur estimée avec 1 GPa ≈ 35 km.</text>
+</svg>
