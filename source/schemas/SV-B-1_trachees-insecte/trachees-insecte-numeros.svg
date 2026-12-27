@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1990" font-family="Arial, Helvetica, sans-serif">
+<title>Du milieu extérieur à la mitochondrie chez un Insecte</title>
+<style>
+.cut{fill:#c9974f;stroke:#7a5520;stroke-width:1.5}
+.epi{fill:#cfe8c4;stroke:#4f7f43;stroke-width:1.3}
+.air{fill:#ffffff}
+.liq{fill:#9fd0f0}
+.mus{fill:#fbe0dd;stroke:#a04a4a;stroke-width:2}
+.mito{fill:#f6b26b;stroke:#8a4b10;stroke-width:2}
+.mitoin{fill:#fcd9ae;stroke:#8a4b10;stroke-width:1.5}
+.mb{stroke:#2f5d27;stroke-width:2;fill:none}
+.lead{stroke:#333;stroke-width:1;fill:none}
+.o2{stroke:#d40000;stroke-width:3;fill:none;marker-end:url(#f)}
+.o2t{fill:#c00000;font-weight:bold}
+.dot{stroke:#555;stroke-width:2;stroke-dasharray:5 6;fill:none}
+.b{font-weight:bold}
+.s{font-size:15px;fill:#444}
+ text{fill:#111} .halo{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round} .b{font-weight:bold}</style>
+<defs><marker id="f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#d40000"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0L10,5L0,10" fill="none" stroke="#222" stroke-width="1.5"/></marker></defs>
+<rect width="1080" height="1990" fill="#fff"/>
+<text x="540.0" y="60.0" font-size="38" text-anchor="middle" class="halo b">Trajet du O₂ chez un Insecte</text>
+<text x="540.0" y="102.0" font-size="28" text-anchor="middle" class="halo ">coupe schématique, non à l’échelle</text>
+<g id="dessin" transform="translate(867.2,150) scale(1.1) rotate(90)">
+<g id="tegument">
+<rect class="cut" x="140" y="110" width="32" height="115"/>
+<rect class="epi" x="172" y="110" width="24" height="29"/>
+<rect class="epi" x="172" y="139" width="24" height="29"/>
+<rect class="epi" x="172" y="168" width="24" height="29"/>
+<rect class="epi" x="172" y="197" width="24" height="29"/>
+<rect class="cut" x="140" y="305" width="32" height="145"/>
+<rect class="epi" x="172" y="305" width="24" height="29"/>
+<rect class="epi" x="172" y="334" width="24" height="29"/>
+<rect class="epi" x="172" y="363" width="24" height="29"/>
+<rect class="epi" x="172" y="392" width="24" height="29"/>
+<rect class="epi" x="172" y="421" width="24" height="29"/>
+</g>
+<g id="trachee-proximale">
+<rect class="epi" x="172" y="209" width="40" height="16" rx="5"/>
+<rect class="epi" x="172" y="305" width="40" height="16" rx="5"/>
+<rect class="epi" x="212" y="209" width="40" height="16" rx="5"/>
+<rect class="epi" x="212" y="305" width="40" height="16" rx="5"/>
+<rect class="epi" x="252" y="209" width="40" height="16" rx="5"/>
+<rect class="epi" x="252" y="305" width="40" height="16" rx="5"/>
+<rect class="epi" x="292" y="209" width="40" height="16" rx="5"/>
+<rect class="epi" x="292" y="305" width="40" height="16" rx="5"/>
+<rect class="epi" x="332" y="209" width="40" height="16" rx="5"/>
+<rect class="epi" x="332" y="305" width="40" height="16" rx="5"/>
+<rect class="epi" x="372" y="209" width="40" height="16" rx="5"/>
+<rect class="epi" x="372" y="305" width="40" height="16" rx="5"/>
+<rect class="epi" x="412" y="209" width="40" height="16" rx="5"/>
+<rect class="epi" x="412" y="305" width="40" height="16" rx="5"/>
+<rect class="epi" x="452" y="209" width="18" height="16" rx="5"/>
+<rect class="epi" x="452" y="305" width="18" height="16" rx="5"/>
+<rect class="air" x="172" y="231" width="298" height="68"/>
+<rect class="cut" x="172" y="225" width="298" height="6"/>
+<rect class="cut" x="172" y="299" width="298" height="6"/>
+<path d="M182,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M199,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M216,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M233,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M250,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M267,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M284,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M301,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M318,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M335,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M352,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M369,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M386,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M403,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M420,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M437,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M454,231 q14,34.0 0,68" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+</g>
+<g id="trachee-distale">
+<rect class="epi" x="610" y="221" width="40" height="16" rx="5"/>
+<rect class="epi" x="610" y="293" width="40" height="16" rx="5"/>
+<rect class="epi" x="650" y="221" width="40" height="16" rx="5"/>
+<rect class="epi" x="650" y="293" width="40" height="16" rx="5"/>
+<rect class="epi" x="690" y="221" width="40" height="16" rx="5"/>
+<rect class="epi" x="690" y="293" width="40" height="16" rx="5"/>
+<rect class="epi" x="730" y="221" width="40" height="16" rx="5"/>
+<rect class="epi" x="730" y="293" width="40" height="16" rx="5"/>
+<rect class="epi" x="770" y="221" width="10" height="16" rx="5"/>
+<rect class="epi" x="770" y="293" width="10" height="16" rx="5"/>
+<rect class="air" x="610" y="243" width="170" height="44"/>
+<rect class="cut" x="610" y="237" width="170" height="6"/>
+<rect class="cut" x="610" y="287" width="170" height="6"/>
+<path d="M620,243 q14,22.0 0,44" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M637,243 q14,22.0 0,44" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M654,243 q14,22.0 0,44" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M671,243 q14,22.0 0,44" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M688,243 q14,22.0 0,44" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M705,243 q14,22.0 0,44" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M722,243 q14,22.0 0,44" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M739,243 q14,22.0 0,44" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+<path d="M756,243 q14,22.0 0,44" fill="none" stroke="#9a6d2c" stroke-width="3.5"/>
+</g>
+<g id="distance">
+<path class="dot" d="M474,225 C520,225 560,237 606,237"/>
+<path class="dot" d="M474,231 C520,231 560,243 606,243"/>
+<path class="dot" d="M474,299 C520,299 560,287 606,287"/>
+<path class="dot" d="M474,305 C520,305 560,293 606,293"/>
+
+
+</g>
+<clipPath id="c"><rect x="1000" y="180" width="580" height="310"/></clipPath>
+<g id="cellule-musculaire"><rect class="mus" x="1000" y="185" width="570" height="300" rx="14"/>
+<path d="M1015,455 H1555" stroke="#d99a94" stroke-width="16"/><path d="M1015,455 H1555" stroke="#a04a4a" stroke-width="16" stroke-dasharray="2 24"/>
+</g>
+<g class="mitochondrie" id="mito-0">
+<rect x="1075" y="258" width="118" height="48" rx="24.0" fill="#fcd9ae" stroke="#8a4b10" stroke-width="2"/>
+<path d="M1099.0,261.6 L1103.404,261.6 L1103.404,285.6 A2.5959999999999996,2.5959999999999996 0 0 0 1108.596,285.6 L1108.596,261.6 L1126.7373333333333,261.6 L1126.7373333333333,285.6 A2.5959999999999996,2.5959999999999996 0 0 0 1131.9293333333333,285.6 L1131.9293333333333,261.6 L1150.0706666666667,261.6 L1150.0706666666667,285.6 A2.5959999999999996,2.5959999999999996 0 0 0 1155.2626666666667,285.6 L1155.2626666666667,261.6 L1169.0,261.6 A20.4,20.4 0 0 1 1169.0,302.4 L1166.9293333333333,302.4 L1166.9293333333333,278.4 A2.5959999999999996,2.5959999999999996 0 0 0 1161.7373333333333,278.4 L1161.7373333333333,302.4 L1143.596,302.4 L1143.596,278.4 A2.5959999999999996,2.5959999999999996 0 0 0 1138.404,278.4 L1138.404,302.4 L1120.2626666666667,302.4 L1120.2626666666667,278.4 A2.5959999999999996,2.5959999999999996 0 0 0 1115.0706666666667,278.4 L1115.0706666666667,302.4 L1099.0,302.4 A20.4,20.4 0 0 1 1099.0,261.6 Z" fill="#f6b26b" stroke="#8a4b10" stroke-width="1.6"/></g>
+<g class="mitochondrie" id="mito-1">
+<rect x="1210" y="256" width="118" height="48" rx="24.0" fill="#fcd9ae" stroke="#8a4b10" stroke-width="2"/>
+<path d="M1234.0,259.6 L1238.404,259.6 L1238.404,283.6 A2.5959999999999996,2.5959999999999996 0 0 0 1243.596,283.6 L1243.596,259.6 L1261.7373333333333,259.6 L1261.7373333333333,283.6 A2.5959999999999996,2.5959999999999996 0 0 0 1266.9293333333333,283.6 L1266.9293333333333,259.6 L1285.0706666666667,259.6 L1285.0706666666667,283.6 A2.5959999999999996,2.5959999999999996 0 0 0 1290.2626666666667,283.6 L1290.2626666666667,259.6 L1304.0,259.6 A20.4,20.4 0 0 1 1304.0,300.4 L1301.9293333333333,300.4 L1301.9293333333333,276.4 A2.5959999999999996,2.5959999999999996 0 0 0 1296.7373333333333,276.4 L1296.7373333333333,300.4 L1278.596,300.4 L1278.596,276.4 A2.5959999999999996,2.5959999999999996 0 0 0 1273.404,276.4 L1273.404,300.4 L1255.2626666666667,300.4 L1255.2626666666667,276.4 A2.5959999999999996,2.5959999999999996 0 0 0 1250.0706666666667,276.4 L1250.0706666666667,300.4 L1234.0,300.4 A20.4,20.4 0 0 1 1234.0,259.6 Z" fill="#f6b26b" stroke="#8a4b10" stroke-width="1.6"/></g>
+<g class="mitochondrie" id="mito-2">
+<rect x="1430" y="205" width="118" height="48" rx="24.0" fill="#fcd9ae" stroke="#8a4b10" stroke-width="2"/>
+<path d="M1454.0,208.6 L1458.404,208.6 L1458.404,232.6 A2.5959999999999996,2.5959999999999996 0 0 0 1463.596,232.6 L1463.596,208.6 L1481.7373333333333,208.6 L1481.7373333333333,232.6 A2.5959999999999996,2.5959999999999996 0 0 0 1486.9293333333333,232.6 L1486.9293333333333,208.6 L1505.0706666666667,208.6 L1505.0706666666667,232.6 A2.5959999999999996,2.5959999999999996 0 0 0 1510.2626666666667,232.6 L1510.2626666666667,208.6 L1524.0,208.6 A20.4,20.4 0 0 1 1524.0,249.4 L1521.9293333333333,249.4 L1521.9293333333333,225.4 A2.5959999999999996,2.5959999999999996 0 0 0 1516.7373333333333,225.4 L1516.7373333333333,249.4 L1498.596,249.4 L1498.596,225.4 A2.5959999999999996,2.5959999999999996 0 0 0 1493.404,225.4 L1493.404,249.4 L1475.2626666666667,249.4 L1475.2626666666667,225.4 A2.5959999999999996,2.5959999999999996 0 0 0 1470.0706666666667,225.4 L1470.0706666666667,249.4 L1454.0,249.4 A20.4,20.4 0 0 1 1454.0,208.6 Z" fill="#f6b26b" stroke="#8a4b10" stroke-width="1.6"/></g>
+<g class="mitochondrie" id="mito-3">
+<rect x="1085" y="370" width="118" height="48" rx="24.0" fill="#fcd9ae" stroke="#8a4b10" stroke-width="2"/>
+<path d="M1109.0,373.6 L1113.404,373.6 L1113.404,397.6 A2.5959999999999996,2.5959999999999996 0 0 0 1118.596,397.6 L1118.596,373.6 L1136.7373333333333,373.6 L1136.7373333333333,397.6 A2.5959999999999996,2.5959999999999996 0 0 0 1141.9293333333333,397.6 L1141.9293333333333,373.6 L1160.0706666666667,373.6 L1160.0706666666667,397.6 A2.5959999999999996,2.5959999999999996 0 0 0 1165.2626666666667,397.6 L1165.2626666666667,373.6 L1179.0,373.6 A20.4,20.4 0 0 1 1179.0,414.4 L1176.9293333333333,414.4 L1176.9293333333333,390.4 A2.5959999999999996,2.5959999999999996 0 0 0 1171.7373333333333,390.4 L1171.7373333333333,414.4 L1153.596,414.4 L1153.596,390.4 A2.5959999999999996,2.5959999999999996 0 0 0 1148.404,390.4 L1148.404,414.4 L1130.2626666666667,414.4 L1130.2626666666667,390.4 A2.5959999999999996,2.5959999999999996 0 0 0 1125.0706666666667,390.4 L1125.0706666666667,414.4 L1109.0,414.4 A20.4,20.4 0 0 1 1109.0,373.6 Z" fill="#f6b26b" stroke="#8a4b10" stroke-width="1.6"/></g>
+<g class="mitochondrie" id="mito-4">
+<rect x="1285" y="354" width="118" height="48" rx="24.0" fill="#fcd9ae" stroke="#8a4b10" stroke-width="2"/>
+<path d="M1309.0,357.6 L1313.404,357.6 L1313.404,381.6 A2.5959999999999996,2.5959999999999996 0 0 0 1318.596,381.6 L1318.596,357.6 L1336.7373333333333,357.6 L1336.7373333333333,381.6 A2.5959999999999996,2.5959999999999996 0 0 0 1341.9293333333333,381.6 L1341.9293333333333,357.6 L1360.0706666666667,357.6 L1360.0706666666667,381.6 A2.5959999999999996,2.5959999999999996 0 0 0 1365.2626666666667,381.6 L1365.2626666666667,357.6 L1379.0,357.6 A20.4,20.4 0 0 1 1379.0,398.4 L1376.9293333333333,398.4 L1376.9293333333333,374.4 A2.5959999999999996,2.5959999999999996 0 0 0 1371.7373333333333,374.4 L1371.7373333333333,398.4 L1353.596,398.4 L1353.596,374.4 A2.5959999999999996,2.5959999999999996 0 0 0 1348.404,374.4 L1348.404,398.4 L1330.2626666666667,398.4 L1330.2626666666667,374.4 A2.5959999999999996,2.5959999999999996 0 0 0 1325.0706666666667,374.4 L1325.0706666666667,398.4 L1309.0,398.4 A20.4,20.4 0 0 1 1309.0,357.6 Z" fill="#f6b26b" stroke="#8a4b10" stroke-width="1.6"/></g>
+<g class="mitochondrie" id="mito-5">
+<rect x="1420" y="320" width="118" height="48" rx="24.0" fill="#fcd9ae" stroke="#8a4b10" stroke-width="2"/>
+<path d="M1444.0,323.6 L1448.404,323.6 L1448.404,347.6 A2.5959999999999996,2.5959999999999996 0 0 0 1453.596,347.6 L1453.596,323.6 L1471.7373333333333,323.6 L1471.7373333333333,347.6 A2.5959999999999996,2.5959999999999996 0 0 0 1476.9293333333333,347.6 L1476.9293333333333,323.6 L1495.0706666666667,323.6 L1495.0706666666667,347.6 A2.5959999999999996,2.5959999999999996 0 0 0 1500.2626666666667,347.6 L1500.2626666666667,323.6 L1514.0,323.6 A20.4,20.4 0 0 1 1514.0,364.4 L1511.9293333333333,364.4 L1511.9293333333333,340.4 A2.5959999999999996,2.5959999999999996 0 0 0 1506.7373333333333,340.4 L1506.7373333333333,364.4 L1488.596,364.4 L1488.596,340.4 A2.5959999999999996,2.5959999999999996 0 0 0 1483.404,340.4 L1483.404,364.4 L1465.2626666666667,364.4 L1465.2626666666667,340.4 A2.5959999999999996,2.5959999999999996 0 0 0 1460.0706666666667,340.4 L1460.0706666666667,364.4 L1444.0,364.4 A20.4,20.4 0 0 1 1444.0,323.6 Z" fill="#f6b26b" stroke="#8a4b10" stroke-width="1.6"/></g>
+<g id="tracheoblaste"><path class="epi" d="M780,221 C830,218 850,246 885,252 L885,279 C865,285 862,335 825,340 C790,342 780,315 780,309 Z"/><ellipse cx="820" cy="315" rx="23" ry="13" fill="#6d5a9c"/></g>
+<g id="invaginations" clip-path="url(#c)" fill="none" stroke-linecap="round">
+<path d="M862,265 C930,262 940,224 1010,222 L1400,232" stroke="#a04a4a" stroke-width="33"/>
+<path d="M862,265 C930,268 940,330 1010,330 L1340,330" stroke="#a04a4a" stroke-width="33"/>
+<path d="M1180,330 C1220,330 1230,410 1290,420 L1390,420" stroke="#a04a4a" stroke-width="33"/>
+<path d="M862,265 C930,262 940,224 1010,222 L1400,232" stroke="#eef2f7" stroke-width="29"/>
+<path d="M862,265 C930,268 940,330 1010,330 L1340,330" stroke="#eef2f7" stroke-width="29"/>
+<path d="M1180,330 C1220,330 1230,410 1290,420 L1390,420" stroke="#eef2f7" stroke-width="29"/>
+</g><g id="tracheoles" fill="none" stroke-linecap="round">
+<path d="M862,265 C930,262 940,224 1010,222 L1400,232" stroke="#4f7f43" stroke-width="23"/>
+<path d="M862,265 C930,268 940,330 1010,330 L1340,330" stroke="#4f7f43" stroke-width="23"/>
+<path d="M1180,330 C1220,330 1230,410 1290,420 L1390,420" stroke="#4f7f43" stroke-width="23"/>
+<path d="M862,265 C930,262 940,224 1010,222 L1400,232" stroke="#cfe8c4" stroke-width="20"/>
+<path d="M862,265 C930,268 940,330 1010,330 L1340,330" stroke="#cfe8c4" stroke-width="20"/>
+<path d="M1180,330 C1220,330 1230,410 1290,420 L1390,420" stroke="#cfe8c4" stroke-width="20"/>
+<path d="M862,265 C930,262 940,224 1010,222 L1400,232" stroke="#7a5520" stroke-width="11"/>
+<path d="M862,265 C930,268 940,330 1010,330 L1340,330" stroke="#7a5520" stroke-width="11"/>
+<path d="M1180,330 C1220,330 1230,410 1290,420 L1390,420" stroke="#7a5520" stroke-width="11"/>
+<path d="M862,265 C930,262 940,224 1010,222 L1400,232" stroke="#ffffff" stroke-width="7"/>
+<path d="M862,265 C930,268 940,330 1010,330 L1340,330" stroke="#ffffff" stroke-width="7"/>
+<path d="M1180,330 C1220,330 1230,410 1290,420 L1390,420" stroke="#ffffff" stroke-width="7"/>
+<path d="M862,265 C930,262 940,224 1010,222 L1400,232" stroke="#c9974f" stroke-width="7" stroke-dasharray="1.5 6" stroke-linecap="butt"/>
+<path d="M862,265 C930,268 940,330 1010,330 L1340,330" stroke="#c9974f" stroke-width="7" stroke-dasharray="1.5 6" stroke-linecap="butt"/>
+<path d="M1180,330 C1220,330 1230,410 1290,420 L1390,420" stroke="#c9974f" stroke-width="7" stroke-dasharray="1.5 6" stroke-linecap="butt"/>
+</g>
+<g id="raccord"><path class="air" d="M778,243 C825,243 830,261 866,261.5 L866,268.5 C830,269 825,287 778,287 Z"/>
+<path d="M778,240 C826,240 832,259 866,260" fill="none" stroke="#7a5520" stroke-width="5"/><path d="M778,290 C826,290 832,271 866,270" fill="none" stroke="#7a5520" stroke-width="5"/>
+<path d="M788,245 q8,20 0,40" fill="none" stroke="#9a6d2c" stroke-width="2.5"/>
+<path d="M802,250 q8,15 0,30" fill="none" stroke="#9a6d2c" stroke-width="2.5"/>
+<path d="M816,255 q8,10 0,20" fill="none" stroke="#9a6d2c" stroke-width="2.5"/>
+<path d="M832,259 q8,6 0,12" fill="none" stroke="#9a6d2c" stroke-width="2.5"/>
+</g>
+<path id="liquide" d="M1250,330 H1340" stroke="#4aa8e0" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M1320,231 L1400,232 M1320,420 H1390" stroke="#4aa8e0" stroke-width="8" fill="none" stroke-linecap="round"/>
+<g id="o2"><path class="o2" d="M40,265 L466,265"/><path class="o2" d="M614,265 L866,265 C930,268 940,330 1010,330 L1290,330 Q1295,345 1293,366"/></g>
+<g id="epaisseur" stroke="#111" stroke-width="2.2" fill="none"><path d="M1180,210.5 V223"/><path d="M1173,210.5 H1187 M1173,223 H1187"/></g></g>
+<text x="300.0" y="215.0" font-size="30" text-anchor="end" class="halo ">Milieu extérieur</text>
+<text x="600.0" y="200.0" font-size="34" text-anchor="start" class="halo b" style="fill:#c00000">O₂</text>
+<text x="300.0" y="690.0" font-size="28" text-anchor="end" class="halo ">Distance au stigmate</text>
+<text x="300.0" y="726.0" font-size="28" text-anchor="end" class="halo ">(longueur non</text>
+<text x="300.0" y="762.0" font-size="28" text-anchor="end" class="halo ">représentée)</text>
+<line x1="308" y1="1820" x2="488.9" y2="1778.0" stroke="#111" stroke-width="2"/>
+<circle cx="488.9" cy="1778.0" r="3.5" fill="#111"/>
+<text x="300.0" y="1830.0" font-size="30" text-anchor="end" class="halo ">Mitochondrie</text>
+<line x1="762" y1="1915" x2="659.4" y2="1844.0" stroke="#111" stroke-width="2"/>
+<circle cx="659.4" cy="1844.0" r="3.5" fill="#111"/>
+<text x="770.0" y="1925.0" font-size="30" text-anchor="start" class="halo b">Cellule musculaire</text>
+<g id="legendes">
+<g class="legende" data-n="1" data-terme="Stigmate">
+<line x1="762" y1="288" x2="605.5" y2="321.6" stroke="#111" stroke-width="2"/>
+<circle cx="605.5" cy="321.6" r="3.5" fill="#111"/>
+<circle cx="796" cy="288" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="796" y="298" font-size="30" text-anchor="middle" font-weight="bold" fill="#111">1</text>
+</g>
+<g class="legende" data-n="2" data-terme="Air">
+<line x1="762" y1="408" x2="557.0" y2="480.0" stroke="#111" stroke-width="2"/>
+<circle cx="557.0" cy="480.0" r="3.5" fill="#111"/>
+<circle cx="796" cy="408" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="796" y="418" font-size="30" text-anchor="middle" font-weight="bold" fill="#111">2</text>
+</g>
+<g class="legende" data-n="3" data-terme="Trachée">
+<line x1="762" y1="523" x2="628.5" y2="535.0" stroke="#111" stroke-width="2"/>
+<circle cx="628.5" cy="535.0" r="3.5" fill="#111"/>
+<circle cx="796" cy="523" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="796" y="533" font-size="30" text-anchor="middle" font-weight="bold" fill="#111">3</text>
+</g>
+<g class="legende" data-n="4" data-terme="Ténidies">
+<line x1="762" y1="638" x2="594.5" y2="621.9" stroke="#111" stroke-width="2"/>
+<circle cx="594.5" cy="621.9" r="3.5" fill="#111"/>
+<circle cx="796" cy="638" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="796" y="648" font-size="30" text-anchor="middle" font-weight="bold" fill="#111">4</text>
+</g>
+<g class="legende" data-n="5" data-terme="Cuticule">
+<line x1="308" y1="438" x2="427.2" y2="321.6" stroke="#111" stroke-width="2"/>
+<circle cx="427.2" cy="321.6" r="3.5" fill="#111"/>
+<line x1="308" y1="438" x2="535.0" y2="568.0" stroke="#111" stroke-width="2"/>
+<circle cx="535.0" cy="568.0" r="3.5" fill="#111"/>
+<circle cx="274" cy="438" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="274" y="448" font-size="30" text-anchor="middle" font-weight="bold" fill="#111">5</text>
+</g>
+<g class="legende" data-n="6" data-terme="Épithélium trachéen">
+<line x1="308" y1="913" x2="536.1" y2="909.0" stroke="#111" stroke-width="2"/>
+<circle cx="536.1" cy="909.0" r="3.5" fill="#111"/>
+<circle cx="274" cy="913" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="274" y="923" font-size="30" text-anchor="middle" font-weight="bold" fill="#111">6</text>
+</g>
+<g class="legende" data-n="7" data-terme="Cellule trachéolaire">
+<line x1="308" y1="1058" x2="504.2" y2="1043.2" stroke="#111" stroke-width="2"/>
+<circle cx="504.2" cy="1043.2" r="3.5" fill="#111"/>
+<circle cx="274" cy="1058" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="274" y="1068" font-size="30" text-anchor="middle" font-weight="bold" fill="#111">7</text>
+</g>
+<g class="legende" data-n="8" data-terme="Trachéole">
+<line x1="762" y1="1318" x2="623.0" y2="1360.0" stroke="#111" stroke-width="2"/>
+<circle cx="623.0" cy="1360.0" r="3.5" fill="#111"/>
+<circle cx="796" cy="1318" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="796" y="1328" font-size="30" text-anchor="middle" font-weight="bold" fill="#111">8</text>
+</g>
+<g class="legende" data-n="9" data-terme="e ≈ 0,2 µm">
+<line x1="762" y1="1433" x2="629.1" y2="1448.0" stroke="#111" stroke-width="2"/>
+<circle cx="629.1" cy="1448.0" r="3.5" fill="#111"/>
+<circle cx="796" cy="1433" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="796" y="1443" font-size="30" text-anchor="middle" font-weight="bold" fill="#111">9</text>
+</g>
+<g class="legende" data-n="10" data-terme="Liquide trachéolaire">
+<line x1="308" y1="1628" x2="405.2" y2="1651.5" stroke="#111" stroke-width="2"/>
+<circle cx="405.2" cy="1651.5" r="3.5" fill="#111"/>
+<circle cx="274" cy="1628" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="274" y="1638" font-size="30" text-anchor="middle" font-weight="bold" fill="#111">10</text>
+</g>
+</g></svg>
