@@ -48,6 +48,7 @@ const old = {
 
 // --- ordinateur, ancienne progression ---
 const p = await open({ viewport: { width: 1100, height: 900 } }, old);
+await p.waitForSelector('.modal', { timeout: 3000 }).catch(() => {});
 check(await p.$('#ban-back') !== null, 'fenêtre de sauvegarde après 20 jours');
 check(await p.$('#ban-inst') === null, 'pas de fenêtre d’installation sur ordinateur');
 await p.click('#ban-back-later');
@@ -87,7 +88,8 @@ check((await p.textContent('#go-schemas-day')).includes('fait'), 'case Schémas 
 
 // menu ☰
 await p.click('#btn-menu');
-check(await p.$$eval('.top-menu [data-m]', b => b.length) === 5, 'menu : 5 entrées');
+const nMenu = await p.$$eval('.top-menu [data-m]', b => b.length);
+check(nMenu === 6, 'menu : 6 entrées (avec Messages du professeur) : ' + nMenu);
 const [dl] = await Promise.all([p.waitForEvent('download'), p.click('.top-menu [data-m="save"]')]);
 check(dl.suggestedFilename().startsWith('flashcards-bcpst-sauvegarde'), 'menu : sauvegarde téléchargée');
 await p.click('#btn-menu'); await p.click('.top-menu [data-m="settings"]');
@@ -109,6 +111,7 @@ for (const [btn, inner] of [['#go-libre', '#go-choose'], ['#go-methodes', '#go-m
 
 // --- téléphone non installé : fenêtre d'installation d'abord, une seule fenêtre ---
 const ph = await open(devices['iPhone 13'], old);
+await ph.waitForSelector('.modal', { timeout: 3000 }).catch(() => {}); // les fenêtres attendent les messages du professeur (1,5 s au plus)
 check(await ph.$('#ban-inst') !== null && await ph.$('#ban-back') === null, 'iPhone : fenêtre d’installation (pas les deux)');
 await ph.click('#ban-inst-later');
 check(await ph.$('.modal') === null, 'iPhone : Plus tard ferme la fenêtre');

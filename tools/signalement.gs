@@ -10,6 +10,15 @@
  * dans sa colonne A sont acceptés. La correspondance code / nom ne doit jamais être mise dans ce tableur.
  * La page enseignant de l'application lit l'onglet « Suivi » avec la clé CLE_ENSEIGNANT.
  *
+ * Messages aux élèves : la page enseignant publie un message (même clé) dans l'onglet « Annonces ». L'application
+ * des élèves lit à l'ouverture les messages actifs (…/exec?annonces=1, sans rien envoyer sur l'élève) et montre
+ * chaque nouveau message une seule fois. Décocher « Active » dans l'onglet retire un message (pris en compte en
+ * 10 minutes au plus).
+ *
+ * Après avoir collé une nouvelle version de ce fichier : Déployer > Gérer les déploiements > crayon (modifier) >
+ * Version : « Nouvelle version » > Déployer. L'adresse …/exec reste la même (un « Nouveau déploiement » en créerait
+ * une autre, qu'il faudrait remettre dans config.json).
+ *
  * À installer une fois par l'enseignant (voir README, « Recevoir les signalements ») :
  * créer un tableur Google, Extensions > Apps Script, coller ce fichier, puis Déployer > Nouveau déploiement >
  * Application Web, « Exécuter en tant que : moi », « Qui a accès : tout le monde ».
@@ -28,6 +37,8 @@ const MAX_SUIVI_PAR_CODE = 100; // envois acceptés par code et par jour
 const COLONNES_SUIVI = ['Code', 'Dernier envoi', 'Dernière utilisation', 'Cartes sues', 'Cartes ratées', 'Réponses depuis le début',
   'Jours actifs 30 j', 'Définitions vues', 'Acquises', 'À revoir', 'Les plus ratées', 'Bilan complet (lu par la page enseignant)', 'Statut'];
 const COULEUR_ARRET = '#fbd9bf'; // ligne d'un élève qui a arrêté le suivi
+const COLONNES_ANNONCES = ['Id', 'Publié le', 'Titre', 'Message', 'Chapitre conseillé', 'Afficher jusqu\'au', 'Active'];
+const MAX_ANNONCES = 5; // messages actifs envoyés aux élèves (les plus récents)
 
 function doPost(e) {
   const p = JSON.parse(e.postData.contents);
@@ -35,6 +46,7 @@ function doPost(e) {
   const jour = Utilities.formatDate(new Date(), 'Europe/Paris', 'yyyy-MM-dd');
   if (p.nature === 'suivi') return suivi(p, props, jour);
   if (p.nature === 'suivi-arret') return arretSuivi(p, props, jour);
+  if (p.nature === 'annonce' || p.nature === 'annonce-retrait') return publierAnnonce(p);
   const n = Number(props.getProperty('n-' + jour) || 0);
   if (n >= MAX_PAR_JOUR) return ContentService.createTextOutput('limite');
   props.setProperty('n-' + jour, String(n + 1));
@@ -175,9 +187,62 @@ function lireSuivi(cle) {
   return json({ bilans });
 }
 
+// Messages aux élèves : publication ou retrait depuis la page enseignant, avec la clé CLE_ENSEIGNANT.
+function publierAnnonce(p) {
+  const json = o => ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
+  if (!CLE_ENSEIGNANT) return json({ erreur: 'Renseignez CLE_ENSEIGNANT dans le script, puis déployez une nouvelle version.' });
+  if (p.cle !== CLE_ENSEIGNANT) { Utilities.sleep(1500); return json({ erreur: 'Clé incorrecte.' }); }
+  const cut = (s, max) => String(s == null ? '' : s).slice(0, max).replace(/^[=+\-@]/, '\'$&');
+  const classeur = SpreadsheetApp.getActiveSpreadsheet();
+  let feuille = classeur.getSheetByName('Annonces');
+  if (!feuille) {
+    feuille = classeur.insertSheet('Annonces');
+    feuille.appendRow(COLONNES_ANNONCES);
+    feuille.setFrozenRows(1);
+    feuille.getRange(1, 1, 1, COLONNES_ANNONCES.length).setFontWeight('bold');
+  }
+  CacheService.getScriptCache().remove('annonces');
+  if (p.nature === 'annonce-retrait') {
+    const n = feuille.getLastRow();
+    const ids = n > 1 ? feuille.getRange(2, 1, n - 1, 1).getValues() : [];
+    const i = ids.findIndex(r => String(r[0]) === String(p.id));
+    if (i < 0) return json({ erreur: 'Message introuvable.' });
+    feuille.getRange(i + 2, COLONNES_ANNONCES.length).setValue(false);
+    return json({ ok: true });
+  }
+  const texte = cut(p.texte, 1500).trim();
+  if (!texte) return json({ erreur: 'Message vide.' });
+  const id = Utilities.formatDate(new Date(), 'Europe/Paris', 'yyyyMMdd-HHmmss');
+  const fin = p.fin && !isNaN(Date.parse(p.fin)) ? new Date(p.fin + 'T23:59:59') : '';
+  feuille.appendRow([id, new Date(), cut(p.titre, 120), texte, cut(p.chapitre, 30), fin, true]);
+  feuille.getRange(feuille.getLastRow(), COLONNES_ANNONCES.length).insertCheckboxes().check();
+  return json({ ok: true, id });
+}
+
+// Messages actifs, du plus récent au plus ancien, gardés 10 minutes en cache (une lecture par ouverture d'appli).
+function lireAnnonces() {
+  const cache = CacheService.getScriptCache();
+  let texte = cache.get('annonces');
+  if (!texte) {
+    const feuille = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('Annonces');
+    const n = feuille ? feuille.getLastRow() : 0;
+    const lignes = n > 1 ? feuille.getRange(2, 1, n - 1, COLONNES_ANNONCES.length).getValues() : [];
+    const maintenant = new Date();
+    const annonces = lignes
+      .filter(l => l[0] && l[6] === true && l[3] && !(l[5] instanceof Date && l[5] < maintenant))
+      .map(l => ({ id: String(l[0]), date: l[1] instanceof Date ? l[1].toISOString() : '', titre: String(l[2]), texte: String(l[3]),
+        chapitre: String(l[4]).trim(), fin: l[5] instanceof Date ? l[5].toISOString() : '' }))
+      .reverse().slice(0, MAX_ANNONCES);
+    texte = JSON.stringify({ annonces });
+    cache.put('annonces', texte, 600);
+  }
+  return ContentService.createTextOutput(texte).setMimeType(ContentService.MimeType.JSON);
+}
+
 // Essai : ouvrir l'adresse …/exec dans un navigateur ajoute une ligne « TEST » au tableur.
-// Avec ?cle=… : lecture de l'onglet « Suivi » par la page enseignant.
+// Avec ?cle=… : lecture de l'onglet « Suivi » par la page enseignant. Avec ?annonces=1 : messages aux élèves.
 function doGet(e) {
+  if (e && e.parameter && e.parameter.annonces !== undefined) return lireAnnonces();
   if (e && e.parameter && e.parameter.cle !== undefined) return lireSuivi(e.parameter.cle);
   doPost({ postData: { contents: JSON.stringify({ terme: 'TEST', type: 'Essai depuis un navigateur', precision: 'Ligne à supprimer' }) } });
   return ContentService.createTextOutput('Essai réussi : une ligne TEST a été ajoutée à l\'onglet « Signalements » du tableur.');

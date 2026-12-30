@@ -844,13 +844,136 @@ function backupPopupHtml() {
   </div>`;
 }
 
-// Une seule fenêtre à la fois, l'installation d'abord (elle protège la progression sur iPhone).
+/* ---------- Nouveautés et messages du professeur ---------- */
+
+// Nouveautés : à chaque ouverture, on compare les définitions et les schémas à ceux de la dernière visite (liste
+// gardée à part, sous SEEN_KEY, pour ne pas alourdir la sauvegarde). Première visite : on enregistre sans rien montrer.
+const SEEN_KEY = 'fc-bcpst-vus';
+let newsCache = null;
+function currentNews() {
+  if (newsCache) return newsCache;
+  const seen = loadJSON(SEEN_KEY, null);
+  const defIds = deck.cards.map(c => c.id);
+  const schIds = schemaList.map(sc => sc.id);
+  if (!seen || !Array.isArray(seen.defs)) {
+    saveJSON(SEEN_KEY, { defs: defIds, schemas: schemaList.length ? schIds : null, at: new Date().toISOString() });
+    return (newsCache = { none: true });
+  }
+  const oldDefs = new Set(seen.defs);
+  // un terme renommé (renommages.csv) n'est pas une nouveauté
+  for (const [o, n] of Object.entries(deckRenames || {})) if (oldDefs.has(o)) oldDefs.add(n);
+  const defs = deck.cards.filter(c => !oldDefs.has(c.id));
+  // schemas.json non chargé (hors connexion au premier lancement) : pas de comparaison
+  const schemas = Array.isArray(seen.schemas) && schemaList.length ? schemaList.filter(sc => !seen.schemas.includes(sc.id)) : [];
+  if (!Array.isArray(seen.schemas) && schemaList.length) { seen.schemas = schIds; saveJSON(SEEN_KEY, seen); }
+  return (newsCache = { defs, schemas, none: !defs.length && !schemas.length });
+}
+function markNewsSeen() {
+  saveJSON(SEEN_KEY, { defs: deck.cards.map(c => c.id), schemas: schemaList.length ? schemaList.map(sc => sc.id) : null, at: new Date().toISOString() });
+  newsCache = { none: true };
+}
+
+function newsPopupHtml() {
+  const n = currentNews();
+  if (n.none) return '';
+  const mine = n.defs.filter(c => inScope(c, openChapters(), false)).length;
+  // nouvelles définitions hors de mes chapitres : regroupées par chapitre, pour suggérer de l'ajouter
+  const outside = new Map();
+  for (const c of n.defs) {
+    if (inScope(c, openChapters(), false)) continue;
+    const code = cardCodes(c)[0] || NO_CODE;
+    const three = code.split('-').slice(0, 3).join('-'); // le chapitre (SV-K-1), sinon la partie (ST-B)
+    const chap = chapterTitle[three] ? three : chapterTitle[code.split('-').slice(0, 2).join('-')] ? code.split('-').slice(0, 2).join('-') : code;
+    outside.set(chap, (outside.get(chap) || 0) + 1);
+  }
+  const top = [...outside].sort((a, b) => b[1] - a[1]).slice(0, 3);
+  const shown = n.schemas.slice(0, 6);
+  return `<div class="modal-box popup" id="ban-news" role="dialog" aria-modal="true" aria-labelledby="pop-t">
+    <h2 id="pop-t">🆕 Nouveautés depuis votre dernière visite</h2>
+    ${n.schemas.length ? `<p><b>${plural(n.schemas.length, 'nouveau schéma', 'nouveaux schémas')}</b> à légender :</p>
+      <ul class="news-list">${shown.map(sc => `<li>${esc(sc.titre)} <span class="muted small">(${esc(sc.chapitre)})</span></li>`).join('')}${n.schemas.length > shown.length ? `<li class="muted">et ${n.schemas.length - shown.length} autres</li>` : ''}</ul>` : ''}
+    ${n.defs.length ? `<p><b>${plural(n.defs.length, 'nouvelle définition', 'nouvelles définitions')}</b>${mine ? `, dont ${mine} dans vos chapitres (elles arriveront dans vos révisions)` : ''}.</p>` : ''}
+    ${top.length ? `<p class="small">Hors de vos chapitres : ${top.map(([code, k]) => `${esc(chapterTitle[code] || code)} (${k})`).join(', ')}. Ajoutez un chapitre à vos révisions quand il a été vu en cours.</p>` : ''}
+    ${n.schemas.length ? '<button class="primary" id="news-schemas">Voir les schémas</button>' : ''}
+    ${top.length ? '<button id="news-mine">＋ Mes chapitres</button>' : ''}
+    <button class="link" id="news-ok">OK</button>
+  </div>`;
+}
+
+// Messages du professeur : écrits dans l'espace enseignant, rangés dans son tableur (onglet « Annonces ») et lus à
+// l'ouverture par …/exec?annonces=1, qui ne reçoit rien de l'élève. Chaque message s'affiche une seule fois ; la
+// dernière liste reçue est gardée pour l'afficher dès l'ouverture suivante, même hors connexion.
+let annoncesFetched = false;
+// À l'ouverture, les fenêtres attendent la réponse du tableur (1,5 s au plus) : sinon la fenêtre d'installation,
+// prête tout de suite, passerait avant un nouveau message.
+let annoncesSettled = false;
+function settleAnnonces() {
+  if (annoncesSettled) return;
+  annoncesSettled = true;
+  if (view === 'home' && !popupShown && !myListEmpty()) homePopup();
+}
+const annoncesNew = () => (store.ui.annonces || []).filter(a => !(store.ui.annoncesVues || []).includes(a.id));
+
+async function loadAnnonces() {
+  if (!config.signalement || annoncesFetched) return settleAnnonces();
+  annoncesFetched = true;
+  setTimeout(settleAnnonces, 1500);
+  try {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 8000);
+    const data = await fetch(`${config.signalement}?annonces=1`, { signal: ctrl.signal }).then(r => r.json());
+    clearTimeout(timer);
+    if (!data || !Array.isArray(data.annonces)) return;
+    store.ui.annonces = data.annonces.filter(a => a && a.id && (a.titre || a.texte)).slice(0, 10).map(a => ({
+      id: String(a.id).slice(0, 40), date: String(a.date || '').slice(0, 30), titre: String(a.titre || '').slice(0, 120),
+      texte: String(a.texte || '').slice(0, 1500), chapitre: String(a.chapitre || '').slice(0, 30),
+    }));
+    persist();
+  } catch (e) { /* pas de connexion, ou script pas encore mis à jour : rien à afficher */ }
+  settleAnnonces();
+}
+
+const frDate = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' }); };
+function annonceHtml(a) {
+  const code = a.chapitre;
+  const inMine = code && matchesAny(code, myChapterCodes());
+  return `<article class="annonce">
+    ${a.titre ? `<h3>${esc(a.titre)}</h3>` : ''}
+    <p>${esc(a.texte).replace(/\n/g, '<br>')}</p>
+    ${code && chapterTitle[code] ? (inMine ? `<p class="muted small">✓ ${esc(chapterTitle[code])} est déjà dans vos chapitres.</p>`
+      : `<button class="primary add-chap" data-code="${esc(code)}">＋ Ajouter « ${esc(chapterTitle[code])} » à mes chapitres</button>`) : ''}
+    ${a.date ? `<p class="muted small">${frDate(a.date)}</p>` : ''}
+  </article>`;
+}
+function annoncesPopupHtml(list = annoncesNew(), all = false) {
+  if (!list.length) return '';
+  return `<div class="modal-box popup" id="ban-annonce" role="dialog" aria-modal="true" aria-labelledby="pop-t">
+    <h2 id="pop-t">📣 ${all ? 'Messages de votre professeur' : list.length > 1 ? 'Nouveaux messages de votre professeur' : 'Message de votre professeur'}</h2>
+    ${list.slice(0, 5).map(annonceHtml).join('')}
+    <button class="link" id="annonce-ok">${all ? 'Fermer' : 'J’ai lu'}</button>
+  </div>`;
+}
+function addChapterFromAnnonce(code, btn) {
+  const list = openChapters().slice();
+  if (!list.includes(code)) setMyChapters([...list, code]);
+  const disc2 = Object.keys(DISC).find(k => codeInDisc(code, k));
+  btn.outerHTML = `<p class="muted small">✓ ${esc(chapterTitle[code] || code)} ajouté à vos chapitres${disc2 && disc2 !== disc() ? ` (en ${DISC_NAME[disc2]} : basculez sur ${disc2 === 'bio' ? 'Bio' : 'Géol'} pour le voir)` : ''}.</p>`;
+}
+
+// Une seule fenêtre à la fois et au plus une par ouverture : message du professeur, puis nouveautés, puis
+// installation (elle protège la progression sur iPhone), puis sauvegarde.
 let popupShown = false; // une fenêtre au plus par ouverture de l'application
 function homePopup() {
-  if (popupShown) return;
-  const html = installPopupHtml() || backupPopupHtml();
+  if (popupShown || !annoncesSettled) return;
+  const fresh = annoncesNew();
+  const html = annoncesPopupHtml(fresh) || newsPopupHtml() || installPopupHtml() || backupPopupHtml();
   if (!html) return;
   popupShown = true;
+  // vu une fois : un message ou une nouveauté ne revient pas à l'ouverture suivante
+  if (html.includes('id="ban-annonce"')) {
+    store.ui.annoncesVues = [...new Set([...(store.ui.annoncesVues || []), ...fresh.map(a => a.id)])].slice(-100);
+    persist();
+  } else if (html.includes('id="ban-news"')) markNewsSeen();
   const box = document.createElement('div');
   box.className = 'modal home-pop';
   box.innerHTML = html;
@@ -862,6 +985,28 @@ function homePopup() {
   on('ban-save1', exportBackup);
   on('ban-save', () => { exportBackup(); close(); });
   on('ban-back-later', () => { store.ui.backupLater = new Date().toISOString(); persist(); close(); });
+  bindNewsAnnonces(box, close);
+  box.querySelector('button').focus();
+}
+
+function bindNewsAnnonces(box, close) {
+  const on = (id, fn) => { const b = box.querySelector('#' + id); if (b) b.onclick = fn; };
+  on('news-ok', close);
+  on('news-schemas', () => { close(); go('schemas'); });
+  on('news-mine', () => { close(); go('mine'); });
+  on('annonce-ok', () => { close(); render(); });
+  box.querySelectorAll('.add-chap').forEach(b => { b.onclick = () => addChapterFromAnnonce(b.dataset.code, b); });
+}
+
+// Menu ☰ : relire les derniers messages
+function showAnnonces() {
+  const html = annoncesPopupHtml(store.ui.annonces || [], true);
+  if (!html) { toast('Aucun message de votre professeur pour l’instant.'); return; }
+  const box = document.createElement('div');
+  box.className = 'modal home-pop';
+  box.innerHTML = html;
+  document.body.appendChild(box);
+  bindNewsAnnonces(box, () => box.remove());
   box.querySelector('button').focus();
 }
 
@@ -883,6 +1028,7 @@ function toggleMenu() {
     <button role="menuitem" data-m="install">📲 Installer l’application <small>${isStandalone() ? 'déjà installée' : 'sur l’écran d’accueil'}</small></button>
     <button role="menuitem" data-m="install">⏰ Rappel quotidien <small>${store.ui.reminderAdded ? 'déjà ajouté' : 'dans le calendrier du téléphone'}</small></button>
     <button role="menuitem" data-m="save">💾 Sauvegarder ma progression <small>${store.ui.lastBackup ? `dernière il y a ${Math.floor(daysSince(store.ui.lastBackup))} j` : 'jamais faite'}</small></button>
+    ${config.signalement ? `<button role="menuitem" data-m="annonces">📣 Messages du professeur <small>${(store.ui.annonces || []).length ? `${(store.ui.annonces || []).length} en cours` : 'aucun pour l’instant'}</small></button>` : ''}
     <button role="menuitem" data-m="settings">⚙ Réglages <small>objectif, nouvelles cartes, restaurer une sauvegarde</small></button>
     <button role="menuitem" data-m="privacy">🔒 Données et confidentialité</button>
   </div>`;
@@ -898,6 +1044,7 @@ function toggleMenu() {
     close();
     const k = b.dataset.m;
     if (k === 'save') { exportBackup(); toast('Sauvegarde téléchargée.'); return; }
+    if (k === 'annonces') { showAnnonces(); return; }
     go(k);
   };
   m.querySelector('[data-m]').focus();
@@ -2454,6 +2601,7 @@ function renderPrivacy() {
 
     <h2>Où sont les données, et combien de temps</h2>
     <p>Les envois sont rangés dans un tableur Google de votre professeur (Google peut héberger ces données hors de l’Union européenne). L’application elle-même est hébergée par GitHub, qui ne reçoit pas vos réponses. Le tableur n’enregistre pas ton adresse IP, mais, comme pour tout site, les serveurs de Google et de GitHub la voient passer.</p>
+    <p><b>Messages de votre professeur</b> : à l’ouverture, l’application demande à ce même tableur s’il y a un nouveau message (rubrique 📣 du menu ☰). Cette demande ne contient rien sur vous ni sur votre travail. Les nouveautés (définitions, schémas) sont repérées sur votre appareil, sans rien envoyer.</p>
     <p>Les bilans de suivi sont conservés jusqu’à la fin de l’année scolaire, puis effacés par votre professeur, avec la liste des codes.</p>
 
     <h2>Vos droits</h2>
@@ -3128,6 +3276,7 @@ async function main() {
   render();
   updateBadge();
   flushReports();
+  loadAnnonces();
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     navigator.serviceWorker.register('sw.js').then(reg => { swReg = reg; }).catch(() => {});
