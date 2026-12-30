@@ -168,6 +168,8 @@ text{fill:#111} .halo{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linej
 <circle cx="838" cy="579" r="25" fill="#fff" stroke="#111" stroke-width="2.4"/><text x="838" y="589" font-size="30" text-anchor="middle" font-weight="bold" fill="#111">8</text>
 </g>
 </g>
+<line x1="815.6" y1="1430" x2="1040" y2="1430" stroke="#222" stroke-width="7"/>
+<text x="927.8" y="1472.0" font-size="30" text-anchor="middle" class="halo b"><tspan x="927.8" dy="0.0">2 µm</tspan></text>
 <text x="540.0" y="1480.0" font-size="36" text-anchor="middle" class="halo i"><tspan x="540.0" dy="0.0">Nostoc<tspan font-style="normal"> sp.</tspan></tspan></text>
 <text x="560.0" y="1560.0" font-size="32" text-anchor="end" class="halo "><tspan x="560.0" dy="0.0">Type trophique :</tspan></text>
 <g class="legende" data-n="9" data-terme="Photolithotrophe">
