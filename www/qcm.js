@@ -248,7 +248,58 @@
     return [bare, ...variants(bare), ...inner].some(v => clean(v) === a);
   }
 
-  const api = { normMap, variants, maskTerm, mentions, findSpans, candidates, pickDistractors, makeQuestion, shuffle, indexOf, cosine, setCurated, sameTerm };
+  /* Légende tapée (schémas, mode « Compléter ») : comparaison tolérante.
+     On ignore accents, majuscules, ponctuation, pluriels, petits mots (le, de, du…) et espaces ; ²⁺ ₂ s'écrivent 2,
+     α β γ s'écrivent alpha beta gamma, ↗ ↘ s'écrivent augmentation / diminution (ou hausse / baisse), I II III 1 2 3.
+     Une faute de frappe est acceptée (1 lettre jusqu'à 8 lettres, 2 jusqu'à 20, 3 au-delà ; aucune sous 5 lettres),
+     à condition que la réponse soit plus proche de la bonne légende que de toutes les autres légendes et de tous les
+     leurres du schéma : « Macronucléus » tapé pour « Micronucléus » reste faux. */
+  const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹', SUB = '₀₁₂₃₄₅₆₇₈₉';
+  const LABEL_STOP = new Set(['le', 'la', 'les', 'l', 'un', 'une', 'des', 'de', 'du', 'd', 'et', 'a', 'au', 'aux', 'en']);
+  const WORD = { hausse: 'augmentation', baisse: 'diminution', i: '1', ii: '2', iii: '3' };
+  function labelKey(x) {
+    const t = String(x).replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g, c => String(SUP.indexOf(c))).replace(/[₀-₉]/g, c => String(SUB.indexOf(c)))
+      .replace(/↗/g, ' augmentation ').replace(/↘/g, ' diminution ')
+      .replace(/α/g, ' alpha ').replace(/β/g, ' beta ').replace(/γ/g, ' gamma ');
+    return normMap(t).s.split(/[^a-z0-9]+/).filter(w => w && !LABEL_STOP.has(w))
+      .map(w => (w.length > 3 ? w.replace(/[sx]$/, '') : w)).map(w => WORD[w] || w).join('');
+  }
+  // distance d'édition (insertion, suppression, substitution, inversion de deux lettres voisines)
+  function editDistance(a, b) {
+    const m = a.length, n = b.length;
+    const d = Array.from({ length: m + 1 }, (_, i) => [i, ...new Array(n).fill(0)]);
+    for (let j = 0; j <= n; j++) d[0][j] = j;
+    for (let i = 1; i <= m; i++) {
+      for (let j = 1; j <= n; j++) {
+        const c = a[i - 1] === b[j - 1] ? 0 : 1;
+        d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c);
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+      }
+    }
+    return d[m][n];
+  }
+  const typoTolerance = len => (len < 5 ? 0 : len <= 8 ? 1 : len <= 20 ? 2 : 3);
+  // formes acceptées d'une légende : le terme, le terme sans sa parenthèse, ses variantes (sigle…), les réponses
+  // acceptées du catalogue
+  function labelForms(term, accepted = []) {
+    const bare = term.replace(/\s*\([^)]*\)/g, ' ').trim();
+    return [...new Set([term, bare, ...variants(term), ...accepted].map(labelKey).filter(Boolean))];
+  }
+  // { ok, exact } : ok si la réponse redonne la légende ; exact si sans faute de frappe
+  function matchLabel(answer, term, accepted = [], others = []) {
+    const a = labelKey(answer);
+    if (!a) return { ok: false, exact: false };
+    const forms = labelForms(term, accepted);
+    if (forms.includes(a)) return { ok: true, exact: true };
+    const otherForms = others.filter(o => labelKey(o) && !forms.includes(labelKey(o))).flatMap(o => labelForms(o));
+    if (otherForms.includes(a)) return { ok: false, exact: true };
+    const best = Math.min(...forms.map(f => editDistance(a, f)));
+    const near = forms.some(f => editDistance(a, f) <= typoTolerance(f.length));
+    const rival = otherForms.length ? Math.min(...otherForms.map(f => editDistance(a, f))) : Infinity;
+    return { ok: near && best < rival, exact: false };
+  }
+
+  const api = { normMap, variants, maskTerm, mentions, findSpans, candidates, pickDistractors, makeQuestion, shuffle, indexOf, cosine, setCurated, sameTerm, labelKey, editDistance, matchLabel };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.QCM = api;
 })(typeof window !== 'undefined' ? window : globalThis);
