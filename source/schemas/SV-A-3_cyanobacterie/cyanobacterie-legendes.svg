@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1530" font-family="Arial, Helvetica, sans-serif">
+<title>Cytologie d’une cyanobactérie filamenteuse</title>
+<style>
+.t{font-size:36px;fill:#111}.s{font-size:32px;fill:#111}.h{font-size:50px;font-weight:bold;fill:#111}
+.lead{fill:none;stroke:#222;stroke-width:1.6}
+.peri{fill:#fdeeb8;stroke:none}.cyto{fill:#d3e9cf;stroke:#b3432b;stroke-width:6}
+.om{fill:none;stroke:#7a3e8c;stroke-width:7}.pg{fill:none;stroke:#c98a1b;stroke-width:10}
+.thy{fill:none;stroke:#2f7d32;stroke-width:13;stroke-linecap:round}.thyl{fill:none;stroke:#d3e9cf;stroke-width:4;stroke-linecap:round}
+.pbs{fill:none;stroke:#1565c0;stroke-width:24;stroke-dasharray:7 15;opacity:.8}
+.nuc{fill:#f6fbf4;stroke:none}.dna{fill:none;stroke:#4527a0;stroke-width:4;stroke-linejoin:round}
+.ps{fill:none;stroke:#d9cfba;stroke-width:34}.gl{fill:none;stroke:#5d4037;stroke-width:18}.gli{fill:none;stroke:#d7ccc8;stroke-width:5}
+.sj{fill:#fff;stroke:#111;stroke-width:3}.cap{fill:#555;stroke:#111;stroke-width:2}
+.nase circle{fill:#ef6c00;stroke:#7f3600;stroke-width:1.5}
+.fl{fill:none;stroke:#222;stroke-width:4}.fn{fill:none;stroke:#c25400;stroke-width:5}.fc{fill:none;stroke:#1b5e20;stroke-width:5}
+.fr{fill:none;stroke:#c62828;stroke-width:4;stroke-dasharray:10 7}
+
+text{fill:#111} .halo{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round} .b{font-weight:bold} .i{font-style:italic}</style>
+<defs><marker id="f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker></defs>
+<rect width="1080" height="1530" fill="#fff"/>
+<g id="cyanobacterie" transform="translate(-4.0,60) scale(0.68)"><g id="enveloppe-heterocyste">
+<path class="ps" d="M1004 1113.2 C1054 1130 1174 1130 1174 1300 L1174 1690 C1174 1899.6 1016.4 1984 800 1984 C583.6 1984 426 1899.6 426 1690 L426 1300 C426 1130 546 1130 596 1113.2" />
+<path class="gl" d="M977 1105.1 C1027 1130 1147 1130 1147 1300 L1147 1690 C1147 1875.3 1000.2 1957 800 1957 C599.8 1957 453 1875.3 453 1690 L453 1300 C453 1130 573 1130 623 1105.1" />
+<path class="gli" d="M977 1105.1 C1027 1130 1147 1130 1147 1300 L1147 1690 C1147 1875.3 1000.2 1957 800 1957 C599.8 1957 453 1875.3 453 1690 L453 1300 C453 1130 573 1130 623 1105.1" />
+</g>
+<g id="membrane-externe-periplasme">
+<path class="peri" d="M640 1070 C640 1030 470 1040 470 850 L470 330 C470 170 610 110 800 110 C990 110 1130 170 1130 330 L1130 850 C1130 1040 960 1030 960 1070 C960 1110 1130 1100 1130 1300 L1130 1690 C1130 1860 990 1940 800 1940 C610 1940 470 1860 470 1690 L470 1300 C470 1100 640 1110 640 1070 Z" />
+<path class="om" d="M640 1070 C640 1030 470 1040 470 850 L470 330 C470 170 610 110 800 110 C990 110 1130 170 1130 330 L1130 850 C1130 1040 960 1030 960 1070 C960 1110 1130 1100 1130 1300 L1130 1690 C1130 1860 990 1940 800 1940 C610 1940 470 1860 470 1690 L470 1300 C470 1100 640 1110 640 1070 Z" />
+</g>
+<g id="parois-membranes">
+<path class="cyto" d="M685 1036 L915 1036 C925 990 1083 975 1083 840 L1083 335 C1083 210 965 157 800 157 C635 157 517 210 517 335 L517 840 C517 975 675 990 685 1036 Z" />
+<path class="cyto" d="M685 1104 L915 1104 C925 1150 1083 1165 1083 1305 L1083 1685 C1083 1825 965 1893 800 1893 C635 1893 517 1825 517 1685 L517 1305 C517 1165 675 1150 685 1104 Z" />
+<path class="pg" d="M664 1058 L936 1058 C942 1010 1106 1000 1106 850 L1106 333 C1106 190 978 134 800 134 C622 134 494 190 494 333 L494 850 C494 1000 658 1010 664 1058 Z" />
+<path class="pg" d="M664 1082 L936 1082 C942 1130 1106 1140 1106 1300 L1106 1688 C1106 1840 978 1916 800 1916 C622 1916 494 1840 494 1688 L494 1300 C494 1140 658 1130 664 1082 Z" />
+</g>
+<g id="jonctions-septales">
+<rect class="sj" x="722" y="1030" width="26" height="80"/>
+<ellipse class="cap" cx="735" cy="1028" rx="20" ry="8"/>
+<ellipse class="cap" cx="735" cy="1112" rx="20" ry="8"/>
+<rect class="sj" x="787" y="1030" width="26" height="80"/>
+<ellipse class="cap" cx="800" cy="1028" rx="20" ry="8"/>
+<ellipse class="cap" cx="800" cy="1112" rx="20" ry="8"/>
+<rect class="sj" x="852" y="1030" width="26" height="80"/>
+<ellipse class="cap" cx="865" cy="1028" rx="20" ry="8"/>
+<ellipse class="cap" cx="865" cy="1112" rx="20" ry="8"/>
+</g>
+<g id="cellule-vegetative">
+<path class="thy" d="M560 420 Q560 240 720 200" />
+<path class="thyl" d="M560 420 Q560 240 720 200" />
+<path class="pbs" d="M560 420 Q560 240 720 200" />
+<path class="thy" d="M605 410 Q610 290 715 248" />
+<path class="thyl" d="M605 410 Q610 290 715 248" />
+<path class="pbs" d="M605 410 Q610 290 715 248" />
+<path class="thy" d="M1040 420 Q1040 240 880 200" />
+<path class="thyl" d="M1040 420 Q1040 240 880 200" />
+<path class="pbs" d="M1040 420 Q1040 240 880 200" />
+<path class="thy" d="M995 410 Q990 290 885 248" />
+<path class="thyl" d="M995 410 Q990 290 885 248" />
+<path class="pbs" d="M995 410 Q990 290 885 248" />
+<path class="thy" d="M558 500 Q548 660 562 810" />
+<path class="thyl" d="M558 500 Q548 660 562 810" />
+<path class="pbs" d="M558 500 Q548 660 562 810" />
+<path class="thy" d="M603 520 Q595 650 608 760" />
+<path class="thyl" d="M603 520 Q595 650 608 760" />
+<path class="pbs" d="M603 520 Q595 650 608 760" />
+<path class="thy" d="M1042 500 Q1052 660 1038 810" />
+<path class="thyl" d="M1042 500 Q1052 660 1038 810" />
+<path class="pbs" d="M1042 500 Q1052 660 1038 810" />
+<path class="thy" d="M997 520 Q1005 650 992 760" />
+<path class="thyl" d="M997 520 Q1005 650 992 760" />
+<path class="pbs" d="M997 520 Q1005 650 992 760" />
+<ellipse class="nuc" cx="800" cy="430" rx="165" ry="125"/>
+<path class="dna" d="M910.9 430.0 L915.1 432.2 L918.5 434.5 L920.9 436.9 L922.4 439.3 L923.0 441.7 L922.7 444.0 L921.5 446.2 L919.7 448.3 L917.3 450.3 L914.4 452.1 L911.4 453.8 L908.2 455.3 L905.1 456.8 L902.1 458.2 L899.3 459.6 L896.9 461.1 L894.8 462.5 L893.0 464.1 L891.4 465.7 L890.0 467.4 L888.8 469.2 L887.6 470.9 L886.2 472.7 L884.7 474.3 L882.9 475.8 L880.8 477.1 L878.4 478.2 L875.5 478.9 L872.3 479.4 L868.7 479.5 L864.9 479.2 L860.9 478.7 L856.8 477.9 L852.8 477.0 L849.0 476.0 L845.4 475.0 L842.2 474.2 L839.3 473.6 L836.9 473.4 L835.0 473.7 L833.5 474.5 L832.5 475.9 L831.7 477.9 L831.3 480.6 L831.0 483.8 L830.7 487.6 L830.4 491.8 L829.9 496.2 L829.1 500.8 L828.1 505.4 L826.6 509.9 L824.8 514.0 L822.6 517.6 L819.9 520.6 L817.0 523.0 L813.8 524.5 L810.4 525.3 L806.9 525.3 L803.4 524.4 L800.0 522.9 L796.7 520.8 L793.6 518.1 L790.7 515.1 L788.0 511.9 L785.6 508.5 L783.4 505.3 L781.4 502.2 L779.5 499.3 L777.7 496.8 L775.9 494.7 L774.1 492.9 L772.2 491.6 L770.2 490.6 L768.1 489.9 L765.8 489.4 L763.5 489.0 L761.1 488.7 L758.7 488.4 L756.3 487.9 L754.1 487.3 L752.0 486.4 L750.1 485.4 L748.4 484.0 L747.0 482.5 L745.9 480.8 L745.0 478.9 L744.3 477.0 L743.6 475.1 L743.0 473.3 L742.2 471.6 L741.3 470.1 L740.0 468.9 L738.2 468.0 L736.0 467.3 L733.1 467.0 L729.6 466.8 L725.5 466.9 L720.8 467.0 L715.6 467.3 L710.0 467.4 L704.1 467.5 L698.2 467.3 L692.4 467.0 L686.9 466.2 L682.0 465.2 L677.7 463.8 L674.4 462.0 L672.0 459.9 L670.7 457.6 L670.6 455.0 L671.6 452.2 L673.7 449.3 L676.8 446.4 L680.7 443.6 L685.3 440.9 L690.4 438.3 L695.7 435.9 L701.0 433.7 L706.2 431.8 L710.9 430.0 L715.2 428.4 L718.7 426.9 L721.5 425.6 L723.5 424.2 L724.7 422.9 L725.1 421.5 L724.9 420.0 L724.0 418.4 L722.8 416.7 L721.3 414.8 L719.6 412.9 L718.0 410.8 L716.5 408.7 L715.4 406.6 L714.6 404.5 L714.2 402.5 L714.3 400.6 L714.8 398.7 L715.6 397.0 L716.8 395.4 L718.3 393.9 L719.8 392.5 L721.4 391.1 L722.9 389.7 L724.3 388.2 L725.4 386.5 L726.3 384.7 L726.9 382.6 L727.2 380.2 L727.3 377.6 L727.2 374.8 L727.1 371.7 L727.0 368.4 L727.0 365.1 L727.2 361.7 L727.9 358.5 L728.9 355.5 L730.4 352.8 L732.4 350.6 L735.0 348.9 L738.1 347.9 L741.7 347.6 L745.6 347.9 L749.9 349.0 L754.4 350.8 L759.0 353.1 L763.6 356.0 L768.1 359.3 L772.3 362.8 L776.3 366.3 L779.9 369.8 L783.2 373.1 L786.1 376.0 L788.7 378.4 L790.9 380.2 L792.9 381.3 L794.7 381.7 L796.5 381.4 L798.2 380.5 L800.0 378.9 L801.9 376.8 L804.1 374.3 L806.4 371.5 L809.0 368.7 L811.7 365.8 L814.7 363.0 L817.9 360.6 L821.1 358.5 L824.4 356.8 L827.7 355.6 L830.9 354.9 L834.0 354.6 L837.0 354.8 L839.8 355.4 L842.4 356.3 L844.8 357.5 L847.2 358.8 L849.5 360.1 L851.8 361.4 L854.1 362.6 L856.5 363.7 L859.0 364.6 L861.7 365.4 L864.6 366.0 L867.7 366.5 L870.9 367.0 L874.2 367.5 L877.5 368.1 L880.7 368.8 L883.7 369.8 L886.4 371.0 L888.6 372.6 L890.3 374.5 L891.4 376.7 L891.8 379.3 L891.4 382.2 L890.3 385.3 L888.5 388.6 L886.1 392.0 L883.2 395.4 L879.9 398.8 L876.4 402.0 L872.9 405.0 L869.6 407.7 L866.8 410.1 L864.5 412.2 L862.9 414.0 L862.2 415.4 L862.5 416.7 L863.8 417.7 L866.1 418.6 L869.3 419.4 L873.4 420.2 L878.2 421.1 L883.6 422.1 L889.3 423.2 L895.0 424.6 L900.7 426.2 L906.1 428.0 Z" />
+<path class="fl" d="M853 637 A125 125 0 0 1 913 697" marker-end="url(#f)"/>
+<path class="fl" d="M913 803 A125 125 0 0 1 853 863" marker-end="url(#f)"/>
+<path class="fl" d="M747 863 A125 125 0 0 1 687 803" marker-end="url(#f)"/>
+<path class="fl" d="M687 697 A125 125 0 0 1 747 637" marker-end="url(#f)"/>
+<text class="s" x="800" y="632" text-anchor="middle"><tspan x="800" dy="0">3 RuBP</tspan></text>
+<text class="s" x="925" y="758" text-anchor="middle"><tspan x="925" dy="0">6 3PG</tspan></text>
+<text class="s" x="800" y="884" text-anchor="middle"><tspan x="800" dy="0">6 triose-P</tspan></text>
+<text class="s" x="672" y="758" text-anchor="middle"><tspan x="672" dy="0">5 triose-P</tspan></text>
+<text class="t" x="800" y="740" text-anchor="middle"><tspan x="800" dy="0">Cycle de</tspan><tspan x="800" dy="34">Calvin</tspan></text>
+<text class="s" x="905" y="850" text-anchor="start"><tspan x="905" dy="0">6 ATP</tspan><tspan x="905" dy="34">6 NADPH</tspan></text>
+<text class="s" x="690" y="850" text-anchor="start"><tspan x="690" dy="0"></tspan></text>
+<text class="s" x="712" y="672" text-anchor="end"><tspan x="712" dy="0">3 ATP</tspan></text>
+<path class="fl" d="M800 896 L800 918" marker-end="url(#f)"/>
+<text class="s" x="800" y="948" text-anchor="middle"><tspan x="800" dy="0">1 triose phosphate</tspan></text>
+</g>
+<path class="fl" d="M295 650 C500 560 790 530 884 648" marker-end="url(#f)"/>
+
+<text class="s" x="590" y="690" text-anchor="start"><tspan x="590" dy="0"></tspan></text>
+<g id="heterocyste">
+<ellipse class="nuc" cx="800" cy="1315" rx="130" ry="95"/>
+<path class="dna" d="M884.3 1315.0 L887.5 1316.6 L890.0 1318.4 L891.9 1320.1 L893.1 1321.9 L893.5 1323.7 L893.2 1325.5 L892.4 1327.2 L891.0 1328.7 L889.1 1330.2 L887.0 1331.6 L884.6 1332.8 L882.2 1334.0 L879.8 1335.1 L877.6 1336.2 L875.5 1337.2 L873.6 1338.3 L872.0 1339.4 L870.6 1340.6 L869.5 1341.8 L868.4 1343.1 L867.5 1344.4 L866.5 1345.7 L865.5 1347.0 L864.4 1348.2 L863.0 1349.4 L861.4 1350.3 L859.5 1351.1 L857.4 1351.7 L854.9 1352.0 L852.2 1352.1 L849.3 1351.9 L846.3 1351.5 L843.2 1350.9 L840.2 1350.2 L837.2 1349.5 L834.5 1348.7 L832.0 1348.1 L829.9 1347.7 L828.1 1347.5 L826.6 1347.7 L825.5 1348.3 L824.7 1349.4 L824.1 1350.9 L823.8 1352.9 L823.5 1355.4 L823.3 1358.2 L823.1 1361.3 L822.7 1364.7 L822.1 1368.1 L821.3 1371.6 L820.2 1374.9 L818.8 1378.0 L817.1 1380.7 L815.2 1383.0 L812.9 1384.7 L810.5 1385.9 L807.9 1386.5 L805.3 1386.4 L802.6 1385.8 L800.0 1384.7 L797.5 1383.1 L795.1 1381.1 L792.9 1378.8 L790.9 1376.4 L789.1 1373.9 L787.4 1371.5 L785.9 1369.1 L784.4 1367.0 L783.1 1365.1 L781.7 1363.5 L780.3 1362.2 L778.9 1361.2 L777.4 1360.4 L775.7 1359.9 L774.0 1359.5 L772.3 1359.3 L770.4 1359.0 L768.6 1358.8 L766.8 1358.4 L765.1 1358.0 L763.5 1357.3 L762.0 1356.5 L760.8 1355.5 L759.7 1354.4 L758.9 1353.1 L758.2 1351.7 L757.6 1350.2 L757.2 1348.8 L756.7 1347.4 L756.1 1346.2 L755.4 1345.1 L754.4 1344.2 L753.1 1343.5 L751.3 1343.0 L749.2 1342.7 L746.5 1342.6 L743.4 1342.7 L739.8 1342.8 L735.8 1342.9 L731.6 1343.1 L727.1 1343.1 L722.6 1343.0 L718.2 1342.7 L714.1 1342.2 L710.3 1341.4 L707.1 1340.3 L704.5 1339.0 L702.7 1337.5 L701.8 1335.7 L701.7 1333.7 L702.4 1331.6 L704.0 1329.5 L706.4 1327.3 L709.3 1325.2 L712.8 1323.2 L716.7 1321.2 L720.7 1319.4 L724.8 1317.8 L728.7 1316.3 L732.3 1315.0 L735.5 1313.8 L738.2 1312.7 L740.4 1311.7 L741.9 1310.7 L742.8 1309.6 L743.1 1308.6 L742.9 1307.5 L742.3 1306.3 L741.3 1305.0 L740.2 1303.6 L738.9 1302.1 L737.7 1300.6 L736.6 1299.0 L735.7 1297.5 L735.1 1295.9 L734.8 1294.4 L734.8 1292.9 L735.2 1291.5 L735.9 1290.3 L736.8 1289.1 L737.9 1288.0 L739.1 1286.9 L740.3 1285.8 L741.4 1284.8 L742.4 1283.6 L743.3 1282.4 L744.0 1281.0 L744.4 1279.4 L744.7 1277.7 L744.7 1275.7 L744.7 1273.6 L744.6 1271.3 L744.5 1268.8 L744.5 1266.3 L744.7 1263.8 L745.2 1261.4 L745.9 1259.1 L747.1 1257.1 L748.6 1255.5 L750.6 1254.2 L753.0 1253.4 L755.7 1253.2 L758.7 1253.5 L761.9 1254.3 L765.4 1255.6 L768.9 1257.4 L772.3 1259.5 L775.7 1261.9 L779.0 1264.6 L782.0 1267.3 L784.8 1269.9 L787.2 1272.3 L789.4 1274.5 L791.4 1276.3 L793.1 1277.7 L794.6 1278.5 L796.0 1278.8 L797.3 1278.6 L798.6 1277.9 L800.0 1276.7 L801.5 1275.1 L803.1 1273.2 L804.9 1271.2 L806.8 1269.0 L808.9 1266.8 L811.2 1264.8 L813.6 1262.9 L816.1 1261.3 L818.6 1260.1 L821.0 1259.2 L823.5 1258.7 L825.8 1258.5 L828.1 1258.6 L830.2 1259.1 L832.2 1259.8 L834.1 1260.6 L835.9 1261.6 L837.6 1262.6 L839.3 1263.5 L841.1 1264.4 L842.9 1265.3 L844.8 1265.9 L846.9 1266.5 L849.1 1267.0 L851.4 1267.4 L853.9 1267.7 L856.4 1268.1 L858.9 1268.5 L861.3 1269.1 L863.6 1269.8 L865.6 1270.7 L867.3 1271.9 L868.6 1273.3 L869.5 1275.0 L869.7 1277.0 L869.5 1279.1 L868.6 1281.5 L867.3 1284.0 L865.4 1286.5 L863.2 1289.1 L860.7 1291.6 L858.1 1294.0 L855.4 1296.2 L852.9 1298.3 L850.7 1300.1 L849.0 1301.6 L847.8 1303.0 L847.3 1304.1 L847.5 1305.0 L848.5 1305.8 L850.2 1306.4 L852.7 1307.0 L855.8 1307.7 L859.5 1308.3 L863.5 1309.1 L867.8 1309.9 L872.2 1311.0 L876.6 1312.1 L880.6 1313.5 Z" />
+<g class="nase" transform="translate(620,1420)"><circle cx="-11" r="14"/><circle cx="11" r="14"/><circle cy="-16" r="9"/></g>
+<g class="nase" transform="translate(720,1470)"><circle cx="-11" r="14"/><circle cx="11" r="14"/><circle cy="-16" r="9"/></g>
+<g class="nase" transform="translate(830,1450)"><circle cx="-11" r="14"/><circle cx="11" r="14"/><circle cy="-16" r="9"/></g>
+<g class="nase" transform="translate(950,1425)"><circle cx="-11" r="14"/><circle cx="11" r="14"/><circle cy="-16" r="9"/></g>
+<g class="nase" transform="translate(670,1520)"><circle cx="-11" r="14"/><circle cx="11" r="14"/><circle cy="-16" r="9"/></g>
+<g class="nase" transform="translate(900,1510)"><circle cx="-11" r="14"/><circle cx="11" r="14"/><circle cy="-16" r="9"/></g>
+<g class="nase" transform="translate(590,1500)"><circle cx="-11" r="14"/><circle cx="11" r="14"/><circle cy="-16" r="9"/></g>
+<g class="nase" transform="translate(1000,1490)"><circle cx="-11" r="14"/><circle cx="11" r="14"/><circle cy="-16" r="9"/></g>
+<text class="s" x="800" y="1590" text-anchor="middle"><tspan x="800" dy="0">N₂ + 8 H⁺ + 8 e⁻ + 16 ATP</tspan></text>
+<text class="s" x="800" y="1626" text-anchor="middle"><tspan x="800" dy="0">→ 2 NH₃ + H₂ + 16 ADP + 16 Pi</tspan></text>
+<path class="thy" d="M570 1720 Q640 1670 710 1720 T850 1715 T1030 1720" />
+<path class="thyl" d="M570 1720 Q640 1670 710 1720 T850 1715 T1030 1720" />
+<path class="thy" d="M590 1775 Q660 1730 730 1775 T870 1770 T1010 1775" />
+<path class="thyl" d="M590 1775 Q660 1730 730 1775 T870 1770 T1010 1775" />
+<text class="s" x="800" y="1840" text-anchor="middle"><tspan x="800" dy="0">PSI actif, PSII inactif</tspan></text>
+</g>
+<g id="flux">
+<path class="fc" d="M735 970 L735 1190" marker-end="url(#f)"/>
+<path class="fn" d="M865 1200 L865 960" marker-end="url(#f)"/>
+</g>
+<path class="fl" d="M1330 1500 L1045 1500" marker-end="url(#f)"/>
+
+<path class="fr" d="M250 1600 L390 1600" marker-end="url(#f)"/>
+<path class="fr" d="M405 1570 L405 1630" style="stroke-width:10;stroke-dasharray:none"/>
+
+<text class="s" x="905" y="650">Rubisco</text></g>
+<text x="812.0" y="100.0" font-size="32" text-anchor="start" class="halo b"><tspan x="812.0" dy="0.0">CELLULE</tspan><tspan x="812.0" dy="36.8">VÉGÉTATIVE</tspan></text>
+<text x="812.0" y="1330.0" font-size="32" text-anchor="start" class="halo b"><tspan x="812.0" dy="0.0">HÉTÉROCYSTE</tspan></text>
+<text x="188.0" y="528.0" font-size="34" text-anchor="end" class="halo b"><tspan x="188.0" dy="0.0">CO₂</tspan></text>
+<text x="910.6" y="1086.8" font-size="34" text-anchor="start" class="halo b"><tspan x="910.6" dy="0.0">N₂</tspan></text>
+<text x="14.0" y="1137.2" font-size="28" text-anchor="start" class="halo "><tspan x="14.0" dy="0.0">O₂ : diffusion</tspan><tspan x="14.0" dy="32.2">limitée</tspan></text>
+<line x1="270" y1="949" x2="293.8" y2="964.4" stroke="#111" stroke-width="1.6"/><circle cx="293.8" cy="964.4" r="4" fill="#111"/>
+<text x="262.0" y="960.0" font-size="28" text-anchor="end" class="halo "><tspan x="262.0" dy="0.0">Couche de</tspan><tspan x="262.0" dy="32.2">polysaccharides</tspan></text>
+<line x1="270" y1="1059" x2="304.0" y2="1025.6" stroke="#111" stroke-width="1.6"/><circle cx="304.0" cy="1025.6" r="4" fill="#111"/>
+<text x="262.0" y="1070.0" font-size="28" text-anchor="end" class="halo "><tspan x="262.0" dy="0.0">Couche de</tspan><tspan x="262.0" dy="32.2">glycolipides</tspan></text>
+<line x1="804" y1="979" x2="676.0" y2="1067.8" stroke="#111" stroke-width="1.6"/><circle cx="676.0" cy="1067.8" r="4" fill="#111"/>
+<text x="812.0" y="990.0" font-size="28" text-anchor="start" class="halo "><tspan x="812.0" dy="0.0">Nitrogénase</tspan></text>
+<g id="legendes">
+<g class="legende" data-n="1" data-terme="Thylakoïdes">
+<line x1="270" y1="174" x2="378.8" y2="311.6" stroke="#111" stroke-width="2"/><circle cx="378.8" cy="311.6" r="4" fill="#111"/>
+<text x="262.0" y="185.0" font-size="34" text-anchor="end" class="halo b"><tspan x="262.0" dy="0.0">Thylakoïdes</tspan></text>
+</g>
+<g class="legende" data-n="2" data-terme="Nucléoïde">
+<line x1="270" y1="289" x2="444.8" y2="328.6" stroke="#111" stroke-width="2"/><circle cx="444.8" cy="328.6" r="4" fill="#111"/>
+<text x="262.0" y="300.0" font-size="34" text-anchor="end" class="halo b"><tspan x="262.0" dy="0.0">Nucléoïde</tspan></text>
+</g>
+<g class="legende" data-n="3" data-terme="ADN bactérien circulaire">
+<line x1="270" y1="357" x2="482.2" y2="366.0" stroke="#111" stroke-width="2"/><circle cx="482.2" cy="366.0" r="4" fill="#111"/>
+<text x="262.0" y="368.0" font-size="34" text-anchor="end" class="halo b"><tspan x="262.0" dy="0.0">ADN</tspan><tspan x="262.0" dy="39.1">bactérien</tspan><tspan x="262.0" dy="39.1">circulaire</tspan></text>
+</g>
+<g class="legende" data-n="4" data-terme="Phycobilisomes">
+<line x1="270" y1="589" x2="374.1" y2="563.2" stroke="#111" stroke-width="2"/><circle cx="374.1" cy="563.2" r="4" fill="#111"/>
+<text x="262.0" y="600.0" font-size="34" text-anchor="end" class="halo b"><tspan x="262.0" dy="0.0">Phycobili-</tspan><tspan x="262.0" dy="39.1">somes</tspan></text>
+</g>
+<g class="legende" data-n="5" data-terme="Matière organique">
+<line x1="270" y1="704" x2="495.8" y2="729.8" stroke="#111" stroke-width="2"/><circle cx="495.8" cy="729.8" r="4" fill="#111"/>
+<text x="262.0" y="715.0" font-size="34" text-anchor="end" class="halo b"><tspan x="262.0" dy="0.0">Matière</tspan><tspan x="262.0" dy="39.1">organique</tspan></text>
+</g>
+<g class="legende" data-n="6" data-terme="Jonctions septales">
+<line x1="270" y1="819" x2="487.0" y2="787.6" stroke="#111" stroke-width="2"/><circle cx="487.0" cy="787.6" r="4" fill="#111"/>
+<text x="262.0" y="830.0" font-size="34" text-anchor="end" class="halo b"><tspan x="262.0" dy="0.0">Jonctions</tspan><tspan x="262.0" dy="39.1">septales</tspan></text>
+</g>
+<g class="legende" data-n="7" data-terme="Membrane externe">
+<line x1="804" y1="179" x2="764.4" y2="304.8" stroke="#111" stroke-width="2"/><circle cx="764.4" cy="304.8" r="4" fill="#111"/>
+<text x="812.0" y="190.0" font-size="34" text-anchor="start" class="halo b"><tspan x="812.0" dy="0.0">Membrane</tspan><tspan x="812.0" dy="39.1">externe</tspan></text>
+</g>
+<g class="legende" data-n="8" data-terme="Périplasme">
+<line x1="804" y1="324" x2="756.9" y2="379.6" stroke="#111" stroke-width="2"/><circle cx="756.9" cy="379.6" r="4" fill="#111"/>
+<text x="812.0" y="335.0" font-size="34" text-anchor="start" class="halo b"><tspan x="812.0" dy="0.0">Périplasme</tspan></text>
+</g>
+<g class="legende" data-n="9" data-terme="Paroi de peptidoglycane">
+<line x1="804" y1="414" x2="748.1" y2="454.4" stroke="#111" stroke-width="2"/><circle cx="748.1" cy="454.4" r="4" fill="#111"/>
+<text x="812.0" y="425.0" font-size="34" text-anchor="start" class="halo b"><tspan x="812.0" dy="0.0">Paroi de</tspan><tspan x="812.0" dy="39.1">peptido-</tspan><tspan x="812.0" dy="39.1">glycane</tspan></text>
+</g>
+<g class="legende" data-n="10" data-terme="Membrane plasmique">
+<line x1="804" y1="579" x2="732.4" y2="529.2" stroke="#111" stroke-width="2"/><circle cx="732.4" cy="529.2" r="4" fill="#111"/>
+<text x="812.0" y="590.0" font-size="34" text-anchor="start" class="halo b"><tspan x="812.0" dy="0.0">Membrane</tspan><tspan x="812.0" dy="39.1">plasmique</tspan></text>
+</g>
+<g class="legende" data-n="11" data-terme="Matière organique azotée">
+<line x1="804" y1="704" x2="584.2" y2="734.6" stroke="#111" stroke-width="2"/><circle cx="584.2" cy="734.6" r="4" fill="#111"/>
+<text x="812.0" y="715.0" font-size="34" text-anchor="start" class="halo b"><tspan x="812.0" dy="0.0">Matière</tspan><tspan x="812.0" dy="39.1">organique</tspan><tspan x="812.0" dy="39.1">azotée</tspan></text>
+</g>
+</g>
+<text x="60.0" y="1490.0" font-size="36" text-anchor="start" class="halo i"><tspan x="60.0" dy="0.0">Nostoc<tspan font-style="normal"> sp.</tspan></tspan></text>
+<text x="560.0" y="1490.0" font-size="32" text-anchor="end" class="halo "><tspan x="560.0" dy="0.0">Type trophique :</tspan></text>
+<g class="legende" data-n="12" data-terme="Photolithotrophe">
+<text x="576.0" y="1490.0" font-size="34" text-anchor="start" class="halo b"><tspan x="576.0" dy="0.0">Photolithotrophe</tspan></text>
+</g>
+</svg>
