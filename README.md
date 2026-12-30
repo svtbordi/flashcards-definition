@@ -102,6 +102,16 @@ Un élève qui saisit un code de suivi (Ma progression) envoie automatiquement s
 
 Des données sous code restent des données personnelles au sens du RGPD (données pseudonymisées) : informer les élèves et le référent RGPD de l'établissement.
 
+## Messages aux élèves et nouveautés
+
+**Nouveautés, sans rien faire** : à chaque ouverture, l'application compare les définitions et les schémas à ceux de la visite précédente de l'élève (liste gardée sur son appareil). S'il y en a de nouveaux, une fenêtre le dit une fois : nouveaux schémas (titres), nouvelles définitions et combien sont dans ses chapitres, et les chapitres hors de sa liste qui ont reçu des définitions, avec un bouton vers « Mes chapitres ». À la toute première ouverture, rien ne s'affiche.
+
+**Messages écrits par l'enseignant** (nouvel outil, chapitre à ajouter…) : page enseignant, « Message aux élèves ». Titre facultatif, message, chapitre conseillé facultatif (l'élève voit alors un bouton « Ajouter ce chapitre à mes chapitres »), date de fin (30 jours par défaut). Le message est rangé dans l'onglet « Annonces » du tableur ; l'application des élèves le lit à l'ouverture (`…/exec?annonces=1`, sans rien envoyer sur l'élève) et l'affiche **une seule fois** par élève, puis il reste relisible dans le menu ☰ jusqu'à sa date de fin. « Retirer ce message » dans la page, ou décocher « Active » dans l'onglet, le retire (10 minutes au plus, à cause du cache du script). Un élève qui n'ouvre pas l'application ne voit rien : ce n'est pas une notification sur le téléphone.
+
+Mise en place, une fois : coller la nouvelle version de `tools/signalement.gs` dans le script du tableur (avec la même `CLE_ENSEIGNANT`), enregistrer, puis « Déployer », « Gérer les déploiements », crayon, Version « Nouvelle version », « Déployer ». L'adresse `/exec` ne change pas. Un « Nouveau déploiement » donnerait une autre adresse, à remettre dans `www/config.json` (et dans la copie Netlify).
+
+Une seule fenêtre s'ouvre à chaque lancement, dans cet ordre : message de l'enseignant, nouveautés, installation sur téléphone, sauvegarde. Les suivantes attendent l'ouverture d'après.
+
 ## Mise en ligne (une seule fois)
 
 1. Pousser ce dossier dans un dépôt GitHub (branche `main`).
@@ -120,6 +130,7 @@ node tools/qcm_test.mjs          # masquage et leurres sur toute la base, puis u
 node tools/revisions_test.mjs    # révisions limitées aux chapitres ouverts, mots-clés à cocher, page enseignant
 node tools/inverse_test.mjs      # cartes définition → terme : saisie, correction, hors calendrier, mode mélangé
 node tools/suivi_test.mjs /tmp   # suivi sous code : script du tableur, envois de l'élève, lecture et noms dans la page enseignant
+node tools/annonces_test.mjs     # nouveautés depuis la dernière visite, messages de l'enseignant (publication, affichage unique, chapitre)
 ```
 
 - `www/` : l'application (HTML, CSS, JavaScript sans étape de compilation).

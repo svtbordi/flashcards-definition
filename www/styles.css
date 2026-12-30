@@ -395,3 +395,10 @@ button.wide { display: block; width: 100%; margin-bottom: 10px; font-weight: 600
 .sheet-opts.imgs button { text-align: center; padding: 6px; }
 .sheet-opts .opt-img { width: 100%; max-width: 170px; }
 .sch-row .opt-img, fieldset label .opt-img { width: 90px; }
+/* nouveautés et messages du professeur (fenêtre à l'ouverture) */
+.popup .news-list { margin: 0 0 12px; padding-left: 20px; }
+.popup .news-list li { margin-bottom: 4px; }
+.popup .annonce { border-left: 4px solid var(--accent); padding: 2px 0 2px 12px; margin: 0 0 14px; }
+.popup .annonce h3 { margin: 0 0 6px; font-size: 16px; }
+.popup .annonce .add-chap { width: 100%; margin: 0 0 8px; }
+.popup.modal-box { max-height: calc(100dvh - 40px); overflow-y: auto; }

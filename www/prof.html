@@ -12,6 +12,7 @@
   main.wide-main { max-width: 1100px; }
   .drop { border: 2px dashed var(--line); border-radius: 12px; padding: 20px; text-align: center; }
   .drop.over { border-color: var(--accent); background: var(--surface); }
+  #an-texte { font: inherit; width: 100%; }
   .drop textarea { width: 100%; min-height: 80px; margin-top: 12px; font: 13px/1.4 ui-monospace, monospace; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
   .scroll { overflow-x: auto; }
   table { border-collapse: collapse; width: 100%; font-size: 14px; font-variant-numeric: tabular-nums; }
@@ -76,6 +77,22 @@
         <button id="make-codes">Télécharger les codes (.xlsx)</button>
       </div>
     </details>
+  </section>
+  <section class="card form" id="annonces">
+    <h2>Message aux élèves</h2>
+    <p>Votre message s’affiche dans une fenêtre à la prochaine ouverture de l’application, <b>une seule fois</b> par élève (il reste relisible dans le menu ☰, « Messages du professeur », jusqu’à la date de fin). Il utilise la même clé enseignant que le suivi ; aucun élève n’a besoin d’avoir activé le suivi.</p>
+    <label>Titre (facultatif) <input type="text" id="an-titre" maxlength="120" placeholder="Nouveau : le vrai-faux"></label>
+    <label>Message <textarea id="an-texte" rows="4" maxlength="1500" placeholder="Le chapitre SV-K-1 est terminé en cours : ajoutez-le à vos révisions."></textarea></label>
+    <div class="row-actions">
+      <label>Chapitre à conseiller (facultatif) <select id="an-chap"><option value="">aucun</option></select></label>
+      <label>Afficher jusqu’au <input type="date" id="an-fin"></label>
+    </div>
+    <p class="muted small">Avec un chapitre conseillé, l’élève voit un bouton « Ajouter ce chapitre à mes chapitres ».</p>
+    <div class="row-actions">
+      <button class="primary" id="an-send">Publier le message</button>
+      <button id="an-load">Voir les messages en cours</button>
+    </div>
+    <div id="an-list"></div>
   </section>
   <section class="card">
     <p>Dépose ici les bilans envoyés par les élèves (fichiers <code>bilan-….json</code>) ou colle le texte qu’ils t’ont copié. Rien n’est envoyé sur internet : les bilans sont lus dans ce navigateur et oubliés quand tu fermes la page.</p>

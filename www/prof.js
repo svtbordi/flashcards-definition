@@ -13,6 +13,8 @@ fetch('data/ouverts.json', { cache: 'no-cache' }).then(r => r.json()).then(o => 
 
 fetch('data/chapters.json').then(r => r.json()).then(list => {
   list.forEach((c, i) => { chapterTitle[c.code] = c.title; chapterOrder[c.code] = i; });
+  const sel = document.getElementById('an-chap');
+  if (sel) for (const c of list) sel.insertAdjacentHTML('beforeend', `<option value="${esc(c.code)}">${esc(c.code)} · ${esc(c.title)}</option>`);
   chapterTitle.NC = 'Définitions sans chapitre';
   render();
 }).catch(() => {});
@@ -469,3 +471,68 @@ document.getElementById('make-codes').onclick = async () => {
 };
 
 render();
+
+/* ---------- Messages aux élèves ---------- */
+// Publiés dans l'onglet « Annonces » du tableur (même script et même clé que le suivi) ; lus par l'application des
+// élèves à l'ouverture.
+
+const finDefaut = () => new Date(Date.now() + 30 * 864e5).toISOString().slice(0, 10);
+document.getElementById('an-fin').value = finDefaut();
+
+async function scriptUrl() {
+  const conf = await fetch('config.json', { cache: 'no-cache' }).then(r => r.json());
+  if (!conf.signalement) throw new Error('adresse du script absente de config.json');
+  return conf.signalement;
+}
+async function posterAnnonce(body) {
+  const cle = document.getElementById('cle').value.trim();
+  if (!cle) throw new Error('indiquez d’abord la clé enseignant, en haut de la page');
+  try { sessionStorage.setItem('fc-cle', cle); } catch (e) { /* stockage bloqué */ }
+  const res = await fetch(await scriptUrl(), { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ ...body, cle }) });
+  const data = await res.json().catch(() => { throw new Error('réponse illisible : le script du tableur est-il à jour ?'); });
+  if (data.erreur) throw new Error(data.erreur);
+  return data;
+}
+
+async function chargerAnnonces() {
+  const box = document.getElementById('an-list');
+  try {
+    const data = await fetch(`${await scriptUrl()}?annonces=1&t=${Date.now()}`).then(r => r.json());
+    const list = (data && data.annonces) || [];
+    box.innerHTML = list.length ? `<h3>Messages en cours (vus par les élèves)</h3>` + list.map(a => `<details class="student" open>
+        <summary><b>${esc(a.titre || '(sans titre)')}</b> <span class="muted small">publié le ${esc(new Date(a.date).toLocaleDateString('fr-FR'))}${a.fin ? `, jusqu’au ${esc(new Date(a.fin).toLocaleDateString('fr-FR'))}` : ''}${a.chapitre ? ` · chapitre conseillé ${esc(a.chapitre)}` : ''}</span></summary>
+        <p>${esc(a.texte).replace(/\n/g, '<br>')}</p>
+        <button class="an-del" data-id="${esc(a.id)}">Retirer ce message</button></details>`).join('')
+      : '<p class="muted small">Aucun message en cours.</p>';
+    box.querySelectorAll('.an-del').forEach(b => {
+      b.onclick = async () => {
+        try { await posterAnnonce({ nature: 'annonce-retrait', id: b.dataset.id }); toast('Message retiré : les élèves qui ne l’ont pas encore vu ne le verront pas.'); chargerAnnonces(); }
+        catch (e) { toast('Retrait impossible : ' + (e.message || e)); }
+      };
+    });
+  } catch (e) {
+    box.innerHTML = '<p class="muted small">Lecture impossible : pas de connexion, ou script du tableur pas encore mis à jour (voir le README, « Messages aux élèves »).</p>';
+  }
+}
+
+document.getElementById('an-load').onclick = chargerAnnonces;
+document.getElementById('an-send').onclick = async () => {
+  const texte = document.getElementById('an-texte').value.trim();
+  if (!texte) { toast('Écrivez d’abord le message.'); return; }
+  const btn = document.getElementById('an-send');
+  btn.disabled = true;
+  try {
+    await posterAnnonce({ nature: 'annonce', titre: document.getElementById('an-titre').value.trim(), texte,
+      chapitre: document.getElementById('an-chap').value, fin: document.getElementById('an-fin').value });
+    toast('Message publié : il s’affichera à la prochaine ouverture de l’application.');
+    document.getElementById('an-titre').value = '';
+    document.getElementById('an-texte').value = '';
+    document.getElementById('an-chap').value = '';
+    document.getElementById('an-fin').value = finDefaut();
+    chargerAnnonces();
+  } catch (e) {
+    toast('Publication impossible : ' + (e.message || e));
+  } finally {
+    btn.disabled = false;
+  }
+};
