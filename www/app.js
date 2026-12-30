@@ -1635,14 +1635,23 @@ const REPORT_TYPES = {
   autre: 'Autre',
 };
 
+// Schémas : même fenêtre et même tableur que pour les définitions ; « Terme » = titre du schéma,
+// « Définition affichée » = ses légendes numérotées (voir schemaReportCard).
+const isSchemaReport = context => context === 'schema' || context === 'schema-dessin';
+const reportTypeLabel = (k, context) => (k === 'definition' && isSchemaReport(context) ? 'Erreur dans le schéma ou une légende' : REPORT_TYPES[k]);
+
+function schemaReportCard(sc) {
+  return { term: sc.titre, id: sc.id, def: sc.legendes.map(l => `${l.n}. ${l.terme}`).join(' ; '), codes: [].concat(sc.chapitre || []) };
+}
+
 function openReport(card, context, extra = {}) {
   const types = Object.keys(REPORT_TYPES).filter(k => k !== 'qcm' || context === 'qcm');
   const box = document.createElement('div');
   box.className = 'modal';
   box.innerHTML = `<form class="modal-box report-box" role="dialog" aria-modal="true" aria-labelledby="rep-title">
     <h2 id="rep-title">Signaler un problème</h2>
-    <p class="muted">Définition de <b>${esc(card.term)}</b></p>
-    <fieldset>${types.map(k => `<label class="radio"><input type="radio" name="rep-type" value="${k}"> ${esc(REPORT_TYPES[k])}</label>`).join('')}</fieldset>
+    <p class="muted">${isSchemaReport(context) ? 'Schéma' : 'Définition de'} <b>${esc(card.term)}</b></p>
+    <fieldset>${types.map(k => `<label class="radio"><input type="radio" name="rep-type" value="${k}"> ${esc(reportTypeLabel(k, context))}</label>`).join('')}</fieldset>
     <label><span id="rep-label">Précisez si vous le souhaitez (facultatif)</span><input type="text" id="rep-text" maxlength="300" autocomplete="off"></label>
     <div class="modal-actions"><button type="button" id="rep-cancel">Annuler</button><button class="primary" id="rep-send" disabled>Envoyer</button></div>
   </form>`;
@@ -1671,9 +1680,9 @@ function openReport(card, context, extra = {}) {
       id: card.id,
       definition: card.def,
       codes: card.codes.join(', '),
-      type: REPORT_TYPES[type()],
+      type: reportTypeLabel(type(), context),
       precision: text.value.trim(),
-      contexte: { flashcard: 'flashcard', qcm: 'QCM d’échauffement', lexique: 'lexique', inverse: 'carte définition → terme' }[context] || context,
+      contexte: { flashcard: 'flashcard', qcm: 'QCM d’échauffement', lexique: 'lexique', inverse: 'carte définition → terme', schema: 'schéma (compléter)', 'schema-dessin': 'schéma (dessin)' }[context] || context,
       version: deck.version,
       date: new Date().toISOString(),
     }, extra));
@@ -2761,7 +2770,7 @@ function renderSchema() {
   if (finished) markSchemaDayDone(r.sc.id, 'fill');
   const fromDay = schemaReturn === 'schemasday';
   app.innerHTML = `
-    <h2 class="section">${esc(r.sc.titre)}</h2>
+    <div class="sch-head"><h2 class="section">${esc(r.sc.titre)}</h2>${canReport() ? reportButton() : ''}</div>
     ${r.ahead ? '<p class="muted small">Toutes les légendes de ce schéma sont à jour : révision en avance.</p>' : ''}
     <div class="plate" id="plate">${r.sc.svg}</div>
     <p class="muted small">Touchez un numéro (ou une ligne ci-dessous). Agrandissez le schéma avec le bouton +, puis faites-le glisser avec un doigt.</p>
@@ -2800,6 +2809,8 @@ function renderSchema() {
     });
     setupZoom(app.querySelector('#plate'), r);
   }
+  const rep = app.querySelector('.sch-head .report-btn');
+  if (rep) rep.onclick = () => openReport(schemaReportCard(r.sc), 'schema');
   app.querySelectorAll('.sch-row[role="button"]').forEach(li => {
     li.onclick = () => openSchemaMenu(+li.dataset.n);
     li.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openSchemaMenu(+li.dataset.n); } };
@@ -2890,7 +2901,7 @@ function renderDessin() {
   const tools = [['pen', '✏️', 'Stylo'], ['eraser', '🧽', 'Gomme'], ['line', '╱', 'Trait de légende'], ['text', 'T', 'Texte']];
   const drawing = r.phase === 'draw';
   app.innerHTML = `
-    <h2 class="section">${esc(r.sc.dessin || r.sc.titre)}</h2>
+    <div class="sch-head"><h2 class="section">${esc(r.sc.dessin || r.sc.titre)}</h2>${!drawing && canReport() ? reportButton() : ''}</div>
     ${drawing ? `<p class="muted small">${plural(labels.length, 'légende attendue', 'légendes attendues')} · outil Texte : touchez une légende pour la corriger</p>
     <div class="draw-tools" role="toolbar" aria-label="Outils de dessin">
       ${tools.map(([k, ic, name]) => `<button data-tool="${k}" aria-pressed="${r.tool === k}" title="${name}"><span aria-hidden="true">${ic}</span> ${name}</button>`).join('')}
@@ -2917,6 +2928,8 @@ function renderDessin() {
   app.querySelectorAll('[data-tool]').forEach(b => { b.onclick = () => { r.tool = b.dataset.tool; renderTools(); }; });
   app.querySelectorAll('[data-color]').forEach(b => { b.onclick = () => { r.color = b.dataset.color; if (r.tool === 'eraser') r.tool = 'pen'; renderTools(); }; });
   const on = (id, f) => { const el = document.getElementById(id); if (el) el.onclick = f; };
+  const rep = app.querySelector('.sch-head .report-btn');
+  if (rep) rep.onclick = () => openReport(schemaReportCard(r.sc), 'schema-dessin');
   on('d-undo', () => { r.items.pop(); drawAll(); renderTools(); });
   on('d-clear', () => { if (confirm('Effacer tout le dessin ?')) { r.items = []; drawAll(); renderTools(); } });
   on('d-correct', () => {

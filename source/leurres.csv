@@ -566,12 +566,12 @@ enclume à diamant;ST-B;presse hydraulique (pétrologie expérimentale);microson
 endergonique;SV-D-2-3;spontanée (réaction);enthalpie libre de réaction (ΔrG') | couplage énergétique | anabolisme | catabolisme;concept;"« exergonique » exclu car cité dans la définition ; peu de qualificatifs thermodynamiques dans la base, complété par des notions proches."
 endocytose;SV-C-3;exocytose;transcytose | diffusion facilitée | cotransport | adressage;processus;
 endoderme (embryologie);SV-H-1;mésoderme;ectoderme | endoderme (racine) | chorde | somite;structure;
-endoderme (racine);SV-B-2;rhizoderme;épiderme | endoderme (embryologie) | phelloderme | parenchyme de réserve;structure;
+endoderme (racine);SV-B-2;rhizoderme;épiderme (végétal) | endoderme (embryologie) | phelloderme | parenchyme de réserve;structure;
 endomycorhize;SV-B-2-1;ectomycorhize;mycélium | réseau de Hartig | nodosité | biofilm;structure;Arbuscule écarté (dans la définition).
 endosymbiose;SV-K-2-2, SV-A-3;parasitisme;commensalisme | amensalisme | prédation | compétition interspécifique;concept;Symbiose, mutualisme et endosymbioses primaire/secondaire écartés : englobants ou cas particuliers.
 endosymbiose primaire;SV-K-2-2;endosymbiose secondaire;transfert horizontal de gène | évolution réticulée | cospéciation | coévolution;processus;
 endosymbiose secondaire;SV-K-2-2;endosymbiose primaire;transfert horizontal de gène | évolution réticulée | cospéciation | coévolution;processus;
-endothélium;SV-I-1;lame basale;média | adventice | épiderme | rhizoderme;structure;intima (formée de l'endothélium) et épithélium (englobant) exclus.
+endothélium;SV-I-1;lame basale;média | adventice | épiderme (végétal) | rhizoderme;structure;intima (formée de l'endothélium) et épithélium (englobant) exclus.
 endozoochorie;SV-G-1;anémochorie;épizoochorie | barochorie | zoogamie | anémogamie;processus;
 engrais;BG-A-3, BG-B-2;nutriment;azote réactif | humus | litière | complexe argilo-humique;autre;engrais vert exclu (cas particulier d'engrais).
 engrais vert;SV-A-2;labour;sélection artificielle | artificialisation des sols | domestication | marcottage;autre;"Pratique agricole ; « engrais » écarté (terme englobant)."
@@ -590,7 +590,7 @@ enzyme michaélienne;SV-D-2-4, SV-E-3;enzyme allostérique;effecteur allostériq
 épaississement crustal;ST-J-1;anatexie (crustale);raccourcissement | subsidence | surrection | obduction;processus;
 épibolie;SV-H-1;involution;invagination | neurulation | segmentation | induction;processus;
 épicentre d'un séisme;ST-D-2;zone d'ombre;point chaud | miroir de faille | plan de Wadati-Benioff | discordance;structure;"« foyer d'un séisme » figure dans la définition : écarté ; peu de lieux ponctuels comparables dans la base."
-épiderme;SV-B-2-1;rhizoderme;endoderme (racine) | ectoderme | phelloderme | parenchyme de réserve;structure;
+épiderme (végétal);SV-B-2-1;rhizoderme;endoderme (racine) | ectoderme | phelloderme | parenchyme de réserve;structure;
 épigénétique;SV-F-3;expression génétique;code génétique | polymorphisme (génétique) | mutation | digénétique;concept;épigénome exclu (synonyme).
 épigénome;SV-F-3;transcriptome;protéome | génotype | caryotype | génome compact;concept;génome (dans la définition) et épigénétique (synonyme) exclus.
 épissage alternatif;SV-F-2;polyadénylation;interférence ARN | clivage protéique | méthylation de l'ADN | acétylation des histones;processus;excision-épissage (englobant), maturation des ARNm et contrôle post-transcriptionnel (englobants) exclus.
@@ -1002,7 +1002,7 @@ membrane externe (bactérie Gram −);SV-C-2;paroi bactérienne;membrane plasmiq
 membrane plasmique (plasmalemme);SV-C-2, SV-C-3;membrane externe (bactérie Gram −);enveloppe nucléaire | paroi bactérienne | liposome | vésicule de sécrétion;structure;
 membre chiridien;SV-H-2;bourgeon de membre;ceinture | autopode | stylopode | zeugopode;structure;
 mérèse;SV-B-3;auxèse;méiose | cycle cellulaire | dédifférenciation | différenciation cellulaire;processus;
-méristème;SV-B-3;cellule souche;parenchyme de réserve | collenchyme | phelloderme | épiderme;structure;Les méristèmes particuliers (cambium, MAC…) écartés car cas particuliers.
+méristème;SV-B-3;cellule souche;parenchyme de réserve | collenchyme | phelloderme | épiderme (végétal);structure;Les méristèmes particuliers (cambium, MAC…) écartés car cas particuliers.
 méristème apical caulinaire;SV-B-3-1;méristème apical racinaire;méristème secondaire | méristème floral | cambium | méristème inflorescentiel;structure;
 méristème apical racinaire;SV-B-3-1;méristème apical caulinaire;méristème secondaire | méristème floral | méristème inflorescentiel | cambium;structure;
 méristème floral;SV-B-3;méristème inflorescentiel;méristème secondaire | méristème apical racinaire | méristème apical caulinaire | cambium;structure;
@@ -1196,7 +1196,7 @@ paragenèse (sens large);ST-E, ST-F, ST-G;composition modale;composition normati
 paramètres démographiques;SV-J-1;taux d'accroissement;taux de survie | temps de génération | sex-ratio | capacité biotique;grandeur;
 paramètres orbitaux;BG-C-3-2;cycles de Milankovitch;forçage climatique | variabilité climatique | ellipsoïde (de Clairaut) | rétroaction climatique;concept;Excentricité, obliquité, précession citées dans la définition (cas particuliers) : complété par des concepts proches.
 parasitisme;SV-A-3, SV-J-2-2;mutualisme;symbiose | prédation | commensalisme | amensalisme;concept;
-parenchyme chlorophyllien;SV-B-2-1, SV-C-1;parenchyme de réserve;aérenchyme | sclérenchyme | collenchyme | épiderme;structure;
+parenchyme chlorophyllien;SV-B-2-1, SV-C-1;parenchyme de réserve;aérenchyme | sclérenchyme | collenchyme | épiderme (végétal);structure;
 parenchyme de réserve;SV-B-2-1, SV-B-2-3;parenchyme chlorophyllien;sclérenchyme | collenchyme | suber | aérenchyme;structure;
 paroi bactérienne;SV-C-2;paroi végétale (pectocellulosique);paroi primaire | paroi secondaire | lame basale | capside;structure;Membrane externe écartée (dans la définition).
 paroi primaire;SV-C-1;paroi secondaire;lamelle moyenne | paroi bactérienne | lame basale | cadre de Caspary;structure;
@@ -1218,11 +1218,11 @@ péridotite à grenat;ST-B;péridotite à plagioclase;péridotite à spinelle | 
 péridotite à plagioclase;ST-B;péridotite à grenat;péridotite à spinelle | gabbro | basalte | éclogite;roche;
 péridotite à spinelle;ST-B;péridotite à plagioclase;péridotite à grenat | gabbro | éclogite | basalte;roche;
 période (stratigraphie);ST-A, ST-H-1;Mésozoïque;étage | Phanérozoïque | Cénozoïque | Paléozoïque;autre;
-période réfractaire;SV-I-2;seuil de déclenchement;loi du tout ou rien | codage en fréquence | sommation temporelle | hyperpolarisation;concept;
+période réfractaire;SV-I-2;seuil de déclenchement (neurone ou cellule cardiaque);loi du tout ou rien | codage en fréquence | sommation temporelle | hyperpolarisation;concept;
 perméabilité sélective;SV-C-3;conductance membranaire;fluidité membranaire | asymétrie membranaire | solubilité | spécificité;concept;
 peroxysome;SV-C-2;lysosome;ribosome | dictyosome | centrosome | vésicule de sécrétion;structure;
 phagotrophie;SV-A-3;absorbotrophie;saprotrophie | organotrophie | phototrophie | autotrophie;processus;
-phanère;SV-A-1;tégument;épiderme | poil absorbant | test (squelette) | stomate;structure;
+phanère;SV-A-1;tégument;épiderme (végétal) | poil absorbant | test (squelette) | stomate;structure;
 Phanérozoïque;ST-H-1;échelle stratigraphique (chronostratigraphique);période (stratigraphie) | étage | strate | stratotype;concept;Les trois ères et « ère » figurent dans la définition : complété par d'autres unités/références stratigraphiques.
 phase photochimique de la photosynthèse;SV-E-1;cycle de Calvin;photorespiration | glycolyse | respiration cellulaire | fermentation;processus;
 phase S;SV-F-1-2;diplophase;haplophase | anaphase | métaphase | prophase;processus;
@@ -1298,16 +1298,16 @@ pont disulfure;SV-D-2-4;liaison peptidique;liaison hydrogène | liaison ionique 
 population;SV-J-1;communauté;métapopulation | biocénose | cohorte | clone;concept;
 pore nucléaire;SV-C-2;protéasome;plasmodesme | canal ionique | nucléole | ribosome;structure;
 porosité;BG-B-1-2;teneur en eau à saturation;capacité d’échange cationique (CEC) | réserve utile en eau | capacité au champ | point de flétrissement permanent;grandeur;
-potentiel d'action;SV-I-2, SV-I-1;potentiel d'équilibre d'un ion;potentiel post-synaptique (PPS) | potentiel de plaque motrice | potentiel de repos | seuil de déclenchement;concept;
-potentiel d'équilibre d'un ion;SV-C-3, SV-I-2;potentiel d'action;potentiel hydrique | seuil de déclenchement | potentiel électrochimique | potentiel de plaque motrice;grandeur;
+potentiel d'action;SV-I-2, SV-I-1;potentiel d'équilibre d'un ion;potentiel post-synaptique (PPS) | potentiel de plaque motrice | potentiel de repos | seuil de déclenchement (neurone ou cellule cardiaque);concept;
+potentiel d'équilibre d'un ion;SV-C-3, SV-I-2;potentiel d'action;potentiel hydrique | seuil de déclenchement (neurone ou cellule cardiaque) | potentiel électrochimique | potentiel de plaque motrice;grandeur;
 potentiel de membrane (ddp transmembranaire);SV-C-3, SV-I-2;potentiel d'équilibre d'un ion;potentiel électrochimique | potentiel hydrique | gradient électrochimique | potentiel standard d'oxydoréduction (E'0);grandeur;
 potentiel de pacemaker;SV-I-1;potentiel post-synaptique (PPS);potentiel de plaque motrice | potentiel de repos | potentiel d'équilibre d'un ion | repolarisation;processus;
-potentiel de plaque motrice;SV-I-2;potentiel de pacemaker;potentiel de repos | potentiel d'équilibre d'un ion | seuil de déclenchement | potentiel de membrane (ddp transmembranaire);concept;
+potentiel de plaque motrice;SV-I-2;potentiel de pacemaker;potentiel de repos | potentiel d'équilibre d'un ion | seuil de déclenchement (neurone ou cellule cardiaque) | potentiel de membrane (ddp transmembranaire);concept;
 potentiel de repos;SV-C-3, SV-I-2;potentiel d'action;potentiel de plaque motrice | potentiel post-synaptique (PPS) | potentiel d'équilibre d'un ion | potentiel de pacemaker;grandeur;
 potentiel électrochimique;SV-C-3;gradient électrochimique;potentiel hydrique | potentiel de membrane (ddp transmembranaire) | potentiel d'équilibre d'un ion | potentiel standard d'oxydoréduction (E'0);grandeur;
 potentiel hydrique;SV-C-3;potentiel électrochimique;potentiel d'équilibre d'un ion | potentiel de membrane (ddp transmembranaire) | pression oncotique | pression hydrostatique;grandeur;
 potentiel ionique;ST-E-1-1;électronégativité;potentiel d'équilibre d'un ion | potentiel standard d'oxydoréduction (E'0) | point isoélectrique (pHi) | solubilité;grandeur;
-potentiel post-synaptique (PPS);SV-I-2;potentiel d'action;potentiel de pacemaker | potentiel de repos | potentiel d'équilibre d'un ion | seuil de déclenchement;concept;« potentiel de plaque motrice » écarté : cas particulier de PPS.
+potentiel post-synaptique (PPS);SV-I-2;potentiel d'action;potentiel de pacemaker | potentiel de repos | potentiel d'équilibre d'un ion | seuil de déclenchement (neurone ou cellule cardiaque);concept;« potentiel de plaque motrice » écarté : cas particulier de PPS.
 potentiel standard d'oxydoréduction (E'0);SV-E-1, SV-E-2;enthalpie libre de réaction (ΔrG');potentiel électrochimique | potentiel hydrique | électronégativité | potentiel de membrane (ddp transmembranaire);grandeur;
 poumon;SV-A-1, SV-B-1;branchie;trachée | trachéole | stomate | néphron;structure;
 poussée racinaire;SV-B-2;transpiration foliaire;diffusion | transport actif | gravitropisme | cyclose;processus;Osmose écartée (dans la définition).
@@ -1450,7 +1450,7 @@ rétroaction microbienne (plante-sol);BG-B-1-3;rétroaction climatique;facilitat
 réversion;SV-K-2-2;convergence;innovation évolutive | divergence évolutive | coévolution | évolution réticulée;processus;
 rhéologie;ST-D;géodésie;géodynamique interne | géodynamique externe | thermobarométrie | tectonique des plaques;concept;
 Rhizobium;SV-A-2, SV-A-3, SV-B-2-3;cyanobactérie;bactérie nitratante | mycète | microorganisme anaérobie | archées;organisme;
-rhizoderme;SV-B-2-1;épiderme;endoderme (racine) | phelloderme | suber | ectoderme;structure;
+rhizoderme;SV-B-2-1;épiderme (végétal);endoderme (racine) | phelloderme | suber | ectoderme;structure;
 rhyolite;ST-F-1;andésite;trachyte | basalte | diorite | gabbro;roche;
 ribonucléoprotéine;SV-F-2;nucléosome;protéasome | chaperonine | kinétochore | capside;structure;SRP, polysome exclus (cas particuliers de ribonucléoprotéine).
 ribose;SV-D-2-2, SV-D-2-3;fructose;désoxyribose | glucose | nucléoside | galactose;molécule;
@@ -1517,8 +1517,8 @@ série tholéiitique;ST-F-2-2;série alcaline;série calco-alcaline | série mé
 service d’approvisionnement;BG-B-2;service de régulation;service culturel | résilience | puits de carbone | production primaire nette;concept;Seuls deux types de services dans la base : ajout de service culturel hors base, puis concepts proches.
 service de régulation;BG-B-2;service d’approvisionnement;service culturel | résilience | puits de carbone | fertilité (d’un sol);concept;Seuls deux types de services dans la base : ajout de service culturel hors base, puis concepts proches.
 service écosystémique;BG-B-2, SV-J-2-4;ressource naturelle;biodiversité | résilience | production primaire nette | rendement écologique;concept;service de régulation / d'approvisionnement exclus (cas particuliers).
-seuil de déclenchement;SV-I-2;potentiel de pacemaker;potentiel de repos | potentiel d'équilibre d'un ion | potentiel de plaque motrice | potentiel post-synaptique (PPS);concept;
-seuil de rupture;ST-D-1;contrainte lithostatique;vitesse de déformation | magnitude | seuil de déclenchement | rejet d'une faille;grandeur;
+seuil de déclenchement (neurone ou cellule cardiaque);SV-I-2;potentiel de pacemaker;potentiel de repos | potentiel d'équilibre d'un ion | potentiel de plaque motrice | potentiel post-synaptique (PPS);concept;
+seuil de rupture;ST-D-1;contrainte lithostatique;vitesse de déformation | magnitude | seuil de déclenchement (neurone ou cellule cardiaque) | rejet d'une faille;grandeur;
 sève brute;SV-A-2, SV-B-2;sève élaborée;hémolymphe | sang | solution du sol | cytosol;autre;
 sève élaborée;SV-A-2, SV-B-2;sève brute;hémolymphe | sang | solution du sol | cytosol;autre;
 sex-ratio;SV-J-1;fréquence génotypique;taux d'accroissement | taux de reproduction | taux de survie | effectif total (recensé);grandeur;
@@ -1572,7 +1572,7 @@ SRP (particule de reconnaissance du signal);SV-F-2;chaperonine;chaperonne | prot
 stéréoisomères;SV-D-2-2;isotope;conformation | forme cyclique (d'un ose) | zwitterion (amphion) | carbone anomérique;concept;
 stigmate (fleur);SV-G-1;stigmate (Insectes);anthère | étamine | nectaire | ovaire (Angiospermes);structure;
 stigmate (Insectes);SV-B-1, SV-G-1;trachéole;trachée | stomate | stigmate (fleur) | lamelle branchiale;structure;
-stimulus;SV-A-1, SV-A-2;facteur anisotrope;seuil de déclenchement | potentiel d'action | valeur de consigne | facteur limitant;concept;
+stimulus;SV-A-1, SV-A-2;facteur anisotrope;seuil de déclenchement (neurone ou cellule cardiaque) | potentiel d'action | valeur de consigne | facteur limitant;concept;
 stockage géologique du CO2;ST-I-2;fertilisation de l’océan par le fer;pompe physique du carbone | pompe biologique du carbone | précipitation des carbonates | altération des silicates;processus;
 stolon;SV-G-2;tubercule;bulbille | bulbe | phytomère | méristème apical caulinaire;structure;
 stomate;SV-A-2, SV-B-2;chambre sous-stomatique;stigmate (Insectes) | trachée | méat | poil absorbant;structure;
@@ -1631,7 +1631,7 @@ taxon;SV-K-2-2;groupe fonctionnel;population | communauté | cohorte | caractèr
 taxonomie;SV-K-2-1;systématique;classification évolutionniste | classification phylogénétique | phénétique | cladistique;concept;
 tectoglyphes;ST-D;mur d’une faille;fissure | faille décrochante (décrochement) | toit d'une faille | linéation;structure;
 tectonique des plaques;ST-C-3;isostasie;PREM (modèle) | cycle orogénique | principe d'actualisme | cycle sismique;concept;
-tégument;SV-A-1;épiderme;test (squelette) | suber | rhizoderme | paroi bactérienne;structure;
+tégument;SV-A-1;épiderme (végétal);test (squelette) | suber | rhizoderme | paroi bactérienne;structure;
 téléostéen;SV-A-1;tétrapode;mammifères | bivalve | hexapode | mollusque;organisme;
 télomère;SV-F-1-2, SV-F-1-1;centromère;kinétochore | centrosome | chiasma | chromatide;structure;
 télophase;SV-F-1-2;prophase;phase S | anaphase | métaphase | interphase;processus;
@@ -1716,7 +1716,7 @@ uréotélie;SV-A-1;diurèse;égestion | désamination | ammonification | digesti
 UTR;SV-F-2;intron;coiffe (de l'ARNm) | promoteur (séquence promotrice) | codon initiateur | séquence signal (peptide signal);structure;"région régulatrice exclue (les UTR ont un rôle régulateur : ambigu) ; séquence Kozak exclue (située dans l'UTR 5')."
 vacuole;SV-C-2;lysosome;vésicule de sécrétion | peroxysome | noyau (cellulaire) | amyloplaste;structure;Compartiment cellulaire écarté (englobant, dans la définition).
 vaisseau (xylème);SV-B-2-1, SV-B-3-1;tube criblé;capillaire | trachéole | plasmodesme | veine;structure;Xylème et bois écartés (tissus englobants).
-valeur de consigne;SV-I-1;boucle de régulation;homéostasie | régulation (physiologie) | seuil de déclenchement | adaptation (sens physiologique);concept;
+valeur de consigne;SV-I-1;boucle de régulation;homéostasie | régulation (physiologie) | seuil de déclenchement (neurone ou cellule cardiaque) | adaptation (sens physiologique);concept;
 valeur sélective (fitness);SV-K-1;coefficient de sélection;valeur sélective relative | héritabilité | fréquence génotypique | effectif efficace d'une population;grandeur;
 valeur sélective relative;SV-K-1;coefficient de sélection;héritabilité | viabilité (v) | fertilité (f) | fréquence génotypique;grandeur;
 valves cardiaques (artérielles et auriculo-ventriculaires);SV-I-1;faisceau de His;coronaires | disque intercalaire | réseau de Purkinje | nœud sino-atrial;structure;"valvules mitrales/tricuspides (cas particuliers) et valvules (englobant) exclues ; autres structures cardiaques."
@@ -1754,7 +1754,7 @@ volume télésystolique;SV-I-1;volume d’éjection systolique;volume télédias
 vulnérabilité;ST-I-1;risque (géologique);prévention | prévision | altérabilité | résilience;concept;
 western blot;SV-D-2-4;Southern blot;northern blot | immunomarquage | chromatographie d'affinité | électrophorèse en conditions natives;méthode;
 wnt;SV-H-2;FGF (facteurs de croissance des fibroblastes);Shh (Sonic hedgehog) | auxine | acide abscissique (ABA) | monoxyde d'azote (NO);molécule;
-xylème;SV-A-2, SV-B-2, SV-B-3;phloème;liber (phloème secondaire) | sclérenchyme | collenchyme | épiderme;structure;
+xylème;SV-A-2, SV-B-2, SV-B-3;phloème;liber (phloème secondaire) | sclérenchyme | collenchyme | épiderme (végétal);structure;
 zeugopode;SV-H-2;stylopode;autopode | ceinture | bourgeon de membre | crête apicale ectodermique (AER);structure;
 zoïdogamie;SV-G-1;siphonogamie;fécondation externe | zoogamie | anémogamie | chimiotactisme;processus;
 zone d'activité polarisante (ZPA);SV-H-2;crête apicale ectodermique (AER);autopode | somite | chorde | ceinture;structure;centre inducteur et bourgeon de membre cités dans la définition.
