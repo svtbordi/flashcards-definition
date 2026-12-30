@@ -8,6 +8,10 @@ source/schemas/catalogue.xlsx, onglet « catalogue » :
   une ligne « légende » par numéro du schéma ; une ligne « leurre » par étiquette erronée (sans numéro).
   un leurre marqué « non » n'est pas proposé ; vide ou « oui » : proposé.
   groupe (facultatif) : une légende d'un groupe ne propose que les légendes et leurres de ce groupe (vaisseaux entre eux…).
+  réponses acceptées (facultatif, lignes « légende ») : autres réponses tapées comptées justes, séparées par « ; »
+    (synonymes, sigles : « REG » pour « Réticulum endoplasmique granuleux »).
+  saisie (facultatif, lignes « légende ») : « non » = toujours en propositions, jamais tapée ; « oui » = tapée même si
+    l'appli la garderait en propositions (phrase, formule, valeur chiffrée) ; vide = choix de l'appli.
 source/schemas/<chapitre>_<schema>/<…>-numeros.svg
   version numérotée du schéma : chaque numéro est un <g class="legende" data-n="…">.
 source/schemas/<chapitre>_<schema>/<…>-legendes.svg
@@ -54,8 +58,11 @@ src, out = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 wb = load_workbook(src / 'catalogue.xlsx', read_only=True, data_only=True)
 schemas, leurres, a_dessiner = {}, [], {}
 for row in list(wb['catalogue'].iter_rows(values_only=True))[1:]:
-    row = (tuple(row) + (None,) * 8)[:8]
+    row = (tuple(row) + (None,) * 10)[:10]
     groupe = str(row[7]).strip() if row[7] is not None and str(row[7]).strip() else None
+    accepte = [x.strip() for x in str(row[8] or '').split(';') if x.strip()]
+    saisie = norm(row[9] or '')
+    assert saisie in ('', 'oui', 'non'), f'{row[1]} « {row[4]} » : saisie « {row[9]} » (attendu : oui, non ou vide)'
     if not row[1] or row[4] is None or not str(row[4]).strip():
         continue
     chap, slug, kind, terme = str(row[0]).strip(), str(row[1]).strip(), norm(row[2] or ''), str(row[4]).strip()
@@ -68,7 +75,8 @@ for row in list(wb['catalogue'].iter_rows(values_only=True))[1:]:
         continue
     assert kind.startswith('legende'), f'{slug} « {terme} » : type « {row[2]} » (attendu : légende ou leurre)'
     s = schemas.setdefault(slug, {'id': slug, 'chapitre': chap, 'legendes': [], 'leurres': []})
-    s['legendes'].append({'n': int(row[3]), 'terme': terme, **({'groupe': groupe} if groupe else {})})
+    s['legendes'].append({'n': int(row[3]), 'terme': terme, **({'groupe': groupe} if groupe else {}),
+                          **({'accepte': accepte} if accepte else {}), **({'saisie': saisie == 'oui'} if saisie else {})})
 for slug, terme, groupe in leurres:
     assert slug in schemas, f'leurre « {terme} » : schéma « {slug} » sans légende'
     if groupe:

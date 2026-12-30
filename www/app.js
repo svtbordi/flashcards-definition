@@ -2760,7 +2760,7 @@ function renderSchemas() {
       <button role="radio" data-mode="fill" aria-checked="${mode === 'fill'}">Compléter les légendes</button>
       <button role="radio" data-mode="draw" aria-checked="${mode === 'draw'}">Dessiner</button>
     </div>
-    <p class="muted">${mode === 'fill' ? 'Touchez un numéro du schéma, puis choisissez sa légende dans le menu. Une légende ratée revient plus vite, une légende sue de plus en plus tard.'
+    <p class="muted">${mode === 'fill' ? 'Touchez un numéro du schéma, puis choisissez sa légende dans le menu. Une légende déjà réussie s’écrit ensuite au clavier ; « Voir les propositions » reste possible, mais compte moins. Une légende ratée revient plus vite, une légende sue de plus en plus tard.'
       : 'Dessinez le schéma de mémoire avec ses légendes, puis touchez « Correction » : le schéma légendé s’affiche et vous cochez les légendes justes de votre dessin.'}</p>
     <div class="seg" role="radiogroup" aria-label="Schémas proposés">
       <button role="radio" data-scope="mine" aria-checked="${schemaScope === 'mine'}">Mes chapitres (${mineList.length})</button>
@@ -2823,28 +2823,66 @@ function startSchema(id) {
   if (ahead) asked = sc.legendes.slice();
   schemaRun = {
     sc, ahead,
-    rows: sc.legendes.map(l => ({ l, ask: asked.includes(l), options: schemaOptions(sc, l), answer: null, ok: null, graded: false })),
+    rows: sc.legendes.map(l => ({ l, ask: asked.includes(l), options: schemaOptions(sc, l), answer: null, ok: null, graded: false,
+      typed: schemaTypable(sc, l) && schemaEverOk(sc, l) })),
   };
   go('schema');
 }
 
+/* ---------- Légende tapée au clavier ----------
+   Une légende jamais réussie se choisit dans les propositions (avec leurres). Une fois réussie, elle se tape : écrire
+   la réponse la fait mieux retenir qu'un choix, à condition d'avoir la correction (Kang et al., 2007, Eur. J. Cogn.
+   Psychol. 19 : 528-558). « Voir les propositions » reste possible, mais une bonne réponse trouvée ainsi compte
+   « Difficile » (l'intervalle grandit moins) au lieu de « Su ». Une réponse tapée non reconnue compte « Raté », sauf
+   si l'élève, après avoir vu la réponse attendue, indique qu'il avait juste (synonyme…) : elle compte alors « Su ».
+   Restent en propositions : les légendes en images, les phrases (virgule, deux-points, ⇒, plus de 5 mots ou de
+   55 lettres), les formules et valeurs chiffrées ; la colonne « saisie » du catalogue peut forcer l'un ou l'autre. */
+function schemaTypable(sc, l) {
+  if (l.saisie === false || l.saisie === true) return l.saisie;
+  if (sc.images && sc.images[l.terme]) return false;
+  const base = l.terme.replace(/\s*\([^)]*\)/g, ' ').trim();
+  if (/[,:;=<>⇒]/.test(base) || base.length > 55 || base.split(/\s+/).length > 5) return false;
+  // un chiffre collé à une lettre (β1, GLUT2, PCO₂, Ca²⁺) se tape ; un nombre seul (2 µm, d = 2,7, 1 300 °C) non
+  return !/[0-9]/.test(base.replace(/[A-Za-zα-ω][0-9₀-₉⁰¹²³⁴⁵⁶⁷⁸⁹]+/g, ''));
+}
+
+// déjà réussie au moins une fois : en révision, ou une bonne réponse dans le journal
+function schemaEverOk(sc, l) {
+  const id = schemaLabelId(sc, l);
+  const st = store.schemaCards[id];
+  if (!st || st.state === State.New) return false;
+  return st.state === State.Review || store.schemaLog.some(x => x.id === id && x.ok);
+}
+
+// les autres termes du schéma (légendes et leurres) : une réponse plus proche de l'un d'eux n'est pas une faute de frappe
+function schemaRivals(sc, l) {
+  return sc.legendes.filter(x => x !== l).map(x => x.terme)
+    .concat(sc.leurres || [], ...Object.values(sc.leurresGroupes || {}));
+}
+
+// note de la première réponse : juste = Su, juste avec les propositions (en mode tapé) = Difficile, fausse = Raté
 function schemaGrade(row) {
   const sc = schemaRun.sc;
   const id = schemaLabelId(sc, row.l);
   const now = new Date();
   const saved = store.schemaCards[id];
+  row.prev = saved ? JSON.parse(JSON.stringify(saved)) : null; // pour « J'avais juste »
   const card = saved ? toCard(saved) : createEmptyCard(now);
-  const { card: next } = scheduler.next(card, now, row.ok ? Rating.Good : Rating.Again);
+  const rating = !row.ok ? Rating.Again : row.helped ? Rating.Hard : Rating.Good;
+  const { card: next } = scheduler.next(card, now, rating);
   store.schemaCards[id] = fromCard(next);
-  store.schemaLog.push({ t: now.toISOString(), id, ok: row.ok ? 1 : 0 });
+  store.schemaLog.push({ t: now.toISOString(), id, ok: row.ok ? 1 : 0, ...(row.typed ? { tape: row.helped ? 0 : 1 } : {}), ...(row.selfOk ? { auto: 1 } : {}) });
+  row.logT = now.toISOString();
+  if (!row.firstAnswer) row.firstAnswer = row.answer;
   if (store.schemaLog.length > 5000) store.schemaLog.splice(0, store.schemaLog.length - 5000);
   row.graded = true;
   persist();
 }
 
-function openSchemaMenu(n) {
+function openSchemaMenu(n, forceChoices) {
   const row = schemaRun && schemaRun.rows.find(r => r.l.n === n);
   if (!row || !row.ask || row.ok) return;
+  if (row.typed && !forceChoices) return openSchemaTyping(row);
   document.querySelector('.sheet')?.remove();
   const box = document.createElement('div');
   box.className = 'sheet';
@@ -2866,6 +2904,78 @@ function openSchemaMenu(n) {
     };
   });
   box.querySelector('[data-o]').focus();
+}
+
+// fenêtre de saisie : en haut de l'écran (le clavier du téléphone occupe le bas)
+function openSchemaTyping(row, state = {}) {
+  const sc = schemaRun.sc;
+  const n = row.l.n;
+  document.querySelector('.sheet')?.remove();
+  const box = document.createElement('div');
+  box.className = 'sheet top';
+  const wrong = row.answer && !row.ok;
+  box.innerHTML = `<div class="sheet-box" role="dialog" aria-modal="true" aria-label="Légende du numéro ${n}">
+    <p class="sheet-title"><span class="num">${n}</span> Écrivez la légende</p>
+    ${state.reveal ? `<div class="feedback"><p>Réponse attendue : <b>${esc(row.l.terme)}</b></p>
+        ${row.answer ? `<p class="small">Vous aviez écrit « ${esc(row.answer)} ». Si c’était juste (synonyme, autre écriture), dites-le.</p>` : ''}</div>
+      <div class="grade"><button class="again" id="ty-wrong">Je m’étais trompé·e</button><button class="good" id="ty-right">J’avais juste</button></div>`
+    : `${wrong ? `<p class="feedback ko small">« ${esc(row.answer)} » n’est pas la légende attendue.</p>` : ''}
+      <form class="ty-form" id="ty-form">
+        <input id="ty-input" type="text" autocomplete="off" autocapitalize="sentences" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="Légende du numéro ${n}" placeholder="Votre légende">
+        <button class="primary" type="submit">OK</button></form>`}
+    <div class="sheet-links">${state.reveal ? '' : `<button class="link" id="ty-props">Voir les propositions${row.graded ? '' : ' (compte moins)'}</button>
+      ${wrong ? '<button class="link" id="ty-reveal">Voir la réponse</button>' : ''}`}<button class="link sheet-cancel">Annuler</button></div></div>`;
+  document.body.appendChild(box);
+  // le numéro touché reste visible juste sous la fenêtre
+  const num = document.querySelector(`#plate g.legende[data-n="${n}"] circle.hit`);
+  if (num) {
+    const top = num.getBoundingClientRect().top, want = box.querySelector('.sheet-box').offsetHeight + 12;
+    if (top < want || top > window.innerHeight * 0.5) window.scrollBy(0, top - want);
+  }
+  const close = () => box.remove();
+  box.onclick = e => { if (e.target === box) close(); };
+  box.querySelector('.sheet-cancel').onclick = close;
+  const done = () => { close(); renderSchema(); };
+  const form = box.querySelector('#ty-form');
+  if (form) {
+    const input = box.querySelector('#ty-input');
+    form.onsubmit = e => {
+      e.preventDefault();
+      const typed = input.value.trim();
+      if (!typed) return input.focus();
+      const m = QCM.matchLabel(typed, row.l.terme, row.l.accepte || [], schemaRivals(sc, row.l));
+      row.answer = typed;
+      row.ok = m.ok;
+      row.fuzzy = m.ok && !m.exact;
+      if (!row.graded) { row.firstOk = row.ok; schemaGrade(row); }
+      if (row.ok) return done();
+      renderSchema();
+      openSchemaTyping(row);
+    };
+    input.focus();
+  }
+  const props = box.querySelector('#ty-props');
+  if (props) props.onclick = () => { if (!row.graded) row.helped = true; close(); openSchemaMenu(n, true); };
+  const rv = box.querySelector('#ty-reveal');
+  if (rv) rv.onclick = () => openSchemaTyping(row, { reveal: true });
+  const right = box.querySelector('#ty-right');
+  if (right) right.onclick = () => { schemaSelfOk(row); done(); };
+  const wr = box.querySelector('#ty-wrong');
+  if (wr) wr.onclick = () => { row.ok = true; row.shown = true; done(); };
+}
+
+// « J'avais juste » : si la réponse tapée était la première de la séance, sa note « Raté » est remplacée par « Su »
+function schemaSelfOk(row) {
+  const first = row.answer === row.firstAnswer; // la réponse jugée est celle qui a été notée
+  row.ok = true;
+  row.selfOk = true;
+  if (!first || !row.graded || row.firstOk || row.helped || !row.logT) return;
+  const id = schemaLabelId(schemaRun.sc, row.l);
+  if (row.prev) store.schemaCards[id] = row.prev; else delete store.schemaCards[id];
+  const i = store.schemaLog.findIndex(x => x.id === id && x.t === row.logT);
+  if (i >= 0) store.schemaLog.splice(i, 1);
+  row.firstOk = true;
+  schemaGrade(row);
 }
 
 // Zoom des schémas : boutons − / + / Ajuster au-dessus de la figure. Agrandie, la figure défile dans son cadre
@@ -2915,6 +3025,7 @@ function renderSchema() {
   const left = asked.filter(x => !x.ok);
   const finished = asked.every(x => x.graded) && !left.length;
   const firstOk = asked.filter(x => x.firstOk).length;
+  const helped = asked.filter(x => x.firstOk && x.helped).length;
   if (finished) markSchemaDayDone(r.sc.id, 'fill');
   const fromDay = schemaReturn === 'schemasday';
   app.innerHTML = `
@@ -2925,12 +3036,16 @@ function renderSchema() {
     <ol class="sch-rows">${r.rows.map(x => {
       const cls = !x.ask ? 'known' : x.ok ? 'ok' : x.answer ? 'ko' : 'todo';
       const body = !x.ask ? `<span class="term">${schemaTerm(r.sc, x.l.terme)}</span> <small>déjà sue</small>`
-        : x.ok ? `<span class="term">${schemaTerm(r.sc, x.l.terme)}</span>${x.firstOk ? ' ✓' : ' <small>(retrouvée après une erreur)</small>'}`
-        : x.answer ? `<span class="wrong">${schemaTerm(r.sc, x.answer)}</span> ✗ <small>réessayez</small>`
-        : '<span class="muted">légende à trouver</span>';
+        : x.ok ? `<span class="term">${schemaTerm(r.sc, x.l.terme)}</span>${x.shown ? ' <small>(réponse vue)</small>'
+          : !x.firstOk ? ' <small>(retrouvée après une erreur)</small>'
+          : ` ✓${x.helped ? ' <small>avec les propositions</small>' : x.selfOk ? ' <small>validée par vous</small>'
+            : x.fuzzy ? ` <small>vous aviez écrit « ${esc(x.answer)} »</small>` : ''}`}`
+        : x.answer ? `<span class="wrong">${x.typed && !x.options.includes(x.answer) ? esc(x.answer) : schemaTerm(r.sc, x.answer)}</span> ✗ <small>réessayez</small>`
+        : `<span class="muted">${x.typed ? 'légende à écrire ✎' : 'légende à trouver'}</span>`;
       return `<li class="sch-row ${cls}" data-n="${x.l.n}" ${x.ask && !x.ok ? 'tabindex="0" role="button"' : ''}><span class="num">${x.l.n}</span> ${body}</li>`;
     }).join('')}</ol>
     ${finished ? `<section class="card center"><p class="big">${firstOk} / ${asked.length} du premier coup</p>
+      ${helped ? `<p class="muted small">dont ${plural(helped, 'légende trouvée', 'légendes trouvées')} avec les propositions : ${helped > 1 ? 'elles reviendront' : 'elle reviendra'} un peu plus tôt.</p>` : ''}
       <p class="muted">${firstOk === asked.length ? 'Toutes les légendes sont justes.' : 'Les légendes ratées reviendront plus vite.'}</p></section>` : ''}
     <div class="actions">${finished ? `${!fromDay && schemaNextId() ? '<button class="primary" id="sch-next">Schéma suivant</button>' : ''}<button id="sch-list" class="${fromDay ? 'primary' : ''}">${fromDay ? 'Retour aux schémas du jour' : 'Retour aux schémas'}</button>`
       : `<button id="sch-list">Arrêter là <small>les réponses déjà données sont enregistrées</small></button>`}</div>`;
