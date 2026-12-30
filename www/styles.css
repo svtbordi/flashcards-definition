@@ -237,6 +237,8 @@ button.term { display: block; background: none; border: 0; padding: 8px 4px; min
   color: var(--hard); background: none; border: 0; border-radius: 8px;
 }
 .report-btn:hover { background: var(--bg); }
+.sch-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.sch-head .report-btn { position: static; flex: none; margin-top: 2px; }
 .report-box h2 { margin: 0 0 8px; }
 .report-box fieldset { border: 0; padding: 0; margin: 0 0 12px; display: grid; gap: 4px; }
 .report-box .radio { display: flex; align-items: center; gap: 10px; min-height: 40px; }
