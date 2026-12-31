@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1610" font-family="Arial, Helvetica, sans-serif">
+<title>Fleur d’une Fabacée</title>
+<style>text{fill:#111} .halo{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.b{font-weight:bold} .i{font-style:italic}</style>
+<rect width="1080" height="1610" fill="#fff"/>
+<text x="30.0" y="50.0" font-size="32" text-anchor="start" class="halo b"><tspan x="30.0" dy="0.0">A. Coupe longitudinale de la fleur</tspan></text>
+<path d="M470 500 C540 410 690 370 770 385 C790 455 660 560 480 548 Z" fill="#fce4ec" stroke="#d48aa8" stroke-width="2" stroke-linejoin="round" />
+<path d="M210 760 C260 660 300 580 335 525" fill="none" stroke="#33691e" stroke-width="20" stroke-linecap="round"/>
+<path d="M210 760 C260 660 300 580 335 525" fill="none" stroke="#9ccc65" stroke-width="13" stroke-linecap="round"/>
+<path d="M318 490 C340 480 360 485 368 500 L368 530 C360 545 340 548 318 538 Z" fill="#9ccc65" stroke="#33691e" stroke-width="2.5" stroke-linejoin="round" />
+<path d="M360 488 L470 452 L530 422 L520 440 L470 470 L366 503 Z" fill="#9ccc65" stroke="#33691e" stroke-width="2.5" stroke-linejoin="round" />
+<path d="M360 532 L470 568 L535 600 L520 604 L470 586 L366 546 Z" fill="#9ccc65" stroke="#33691e" stroke-width="2.5" stroke-linejoin="round" />
+<path d="M470 470 C505 400 522 300 492 232 C470 190 420 186 378 212" fill="none" stroke="#ad1457" stroke-width="17" stroke-linecap="round"/>
+<path d="M470 470 C505 400 522 300 492 232 C470 190 420 186 378 212" fill="none" stroke="#f48fb1" stroke-width="11" stroke-linecap="round"/>
+<path d="M472 562 C570 566 690 520 762 410 L778 372" fill="none" stroke="#ad1457" stroke-width="17" stroke-linecap="round"/>
+<path d="M472 562 C570 566 690 520 762 410 L778 372" fill="none" stroke="#f48fb1" stroke-width="11" stroke-linecap="round"/>
+<path d="M372 532 C460 540 570 524 650 498 C690 480 712 440 724 404" fill="none" stroke="#a07800" stroke-width="10" stroke-linecap="round"/>
+<path d="M372 532 C460 540 570 524 650 498 C690 480 712 440 724 404" fill="none" stroke="#fdd835" stroke-width="6" stroke-linecap="round"/>
+<path d="M650 498 C676 464 692 440 700 390" fill="none" stroke="#a07800" stroke-width="3"/>
+<ellipse cx="700" cy="382" rx="7" ry="11" fill="#fdd835" stroke="#a07800" stroke-width="2"/>
+<path d="M650 498 C690 478 706 440 714 404" fill="none" stroke="#a07800" stroke-width="3"/>
+<ellipse cx="714" cy="396" rx="7" ry="11" fill="#fdd835" stroke="#a07800" stroke-width="2"/>
+<path d="M650 498 C704 492 720 440 728 390" fill="none" stroke="#a07800" stroke-width="3"/>
+<ellipse cx="728" cy="382" rx="7" ry="11" fill="#fdd835" stroke="#a07800" stroke-width="2"/>
+<path d="M380 486 C460 460 560 446 640 452 C690 456 705 425 712 398" fill="none" stroke="#a07800" stroke-width="5"/>
+<path d="M380 486 C460 460 560 446 640 452 C690 456 705 425 712 398" fill="none" stroke="#fdd835" stroke-width="2.5"/>
+<path d="M366 500 C430 478 560 466 612 470 L614 496 C560 500 430 522 366 522 Z" fill="#ffcc80" stroke="#e65100" stroke-width="2.5" stroke-linejoin="round" />
+<line x1="420" y1="484" x2="420" y2="492" stroke="#e65100" stroke-width="2"/>
+<ellipse cx="420" cy="498" rx="9" ry="7" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+<line x1="460" y1="482" x2="460" y2="490" stroke="#e65100" stroke-width="2"/>
+<ellipse cx="460" cy="496" rx="9" ry="7" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+<line x1="500" y1="480" x2="500" y2="488" stroke="#e65100" stroke-width="2"/>
+<ellipse cx="500" cy="494" rx="9" ry="7" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+<line x1="540" y1="478" x2="540" y2="486" stroke="#e65100" stroke-width="2"/>
+<ellipse cx="540" cy="492" rx="9" ry="7" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+<line x1="580" y1="476" x2="580" y2="484" stroke="#e65100" stroke-width="2"/>
+<ellipse cx="580" cy="490" rx="9" ry="7" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+<path d="M612 482 C680 476 720 440 738 378" fill="none" stroke="#e65100" stroke-width="9" stroke-linecap="round"/>
+<path d="M612 482 C680 476 720 440 738 378" fill="none" stroke="#ffcc80" stroke-width="5" stroke-linecap="round"/>
+<line x1="743" y1="400" x2="752" y2="396" stroke="#e65100" stroke-width="1.8"/>
+<line x1="741" y1="409" x2="750" y2="405" stroke="#e65100" stroke-width="1.8"/>
+<line x1="739" y1="418" x2="748" y2="414" stroke="#e65100" stroke-width="1.8"/>
+<line x1="737" y1="427" x2="746" y2="423" stroke="#e65100" stroke-width="1.8"/>
+<line x1="735" y1="436" x2="744" y2="432" stroke="#e65100" stroke-width="1.8"/>
+<line x1="733" y1="445" x2="742" y2="441" stroke="#e65100" stroke-width="1.8"/>
+<circle cx="740" cy="372" r="8" fill="#ffcc80" stroke="#e65100" stroke-width="2.5"/>
+<text x="240.0" y="790.0" font-size="28" text-anchor="start" class="halo "><tspan x="240.0" dy="0.0">Pédicelle</tspan></text>
+<text x="85.0" y="470.0" font-size="28" text-anchor="start" class="halo "><tspan x="85.0" dy="0.0">Réceptacle</tspan></text>
+<line x1="240" y1="462" x2="330" y2="505" stroke="#111" stroke-width="1.6"/><circle cx="330" cy="505" r="4" fill="#111"/>
+<text x="560.0" y="170.0" font-size="28" text-anchor="start" class="halo "><tspan x="560.0" dy="0.0">Étendard</tspan></text>
+<line x1="555" y1="162" x2="484" y2="205" stroke="#111" stroke-width="1.6"/><circle cx="484" cy="205" r="4" fill="#111"/>
+<text x="860.0" y="640.0" font-size="28" text-anchor="start" class="halo "><tspan x="860.0" dy="0.0">Carène</tspan></text>
+<line x1="855" y1="632" x2="640" y2="545" stroke="#111" stroke-width="1.6"/><circle cx="640" cy="545" r="4" fill="#111"/>
+<text x="880.0" y="520.0" font-size="28" text-anchor="start" class="halo "><tspan x="880.0" dy="0.0">Aile</tspan></text>
+<line x1="875" y1="512" x2="760" y2="420" stroke="#111" stroke-width="1.6"/><circle cx="760" cy="420" r="4" fill="#111"/>
+<text x="860.0" y="300.0" font-size="28" text-anchor="start" class="halo "><tspan x="860.0" dy="0.0">Stigmate</tspan></text>
+<line x1="855" y1="292" x2="746" y2="368" stroke="#111" stroke-width="1.6"/><circle cx="746" cy="368" r="4" fill="#111"/>
+<text x="30.0" y="850.0" font-size="32" text-anchor="start" class="halo b"><tspan x="30.0" dy="0.0">B. Diagramme floral</tspan></text>
+<line x1="540" y1="895" x2="540" y2="1425" stroke="#555" stroke-width="2.5" stroke-dasharray="12 8"/>
+<circle cx="540" cy="875" r="11" fill="#111"/>
+<text x="562.0" y="885.0" font-size="28" text-anchor="start" class="halo "><tspan x="562.0" dy="0.0">Axe de l’inflorescence</tspan></text>
+<path d="M470 1380 Q540 1345 610 1380 Q540 1362 470 1380 Z" fill="#9ccc65" stroke="#33691e" stroke-width="2.5" stroke-linejoin="round" />
+<text x="625.0" y="1388.0" font-size="28" text-anchor="start" class="halo "><tspan x="625.0" dy="0.0">Bractée</tspan></text>
+<circle cx="540" cy="1130" r="200" fill="none" stroke="#33691e" stroke-width="3"/>
+<path d="M435.0 1311.9 A210.0 210.0 0 0 0 645.0 1311.9 Q656.6 1309.5 635.0 1294.5 A190.0 190.0 0 0 1 445.0 1294.5 Q423.4 1309.5 435.0 1311.9 Z" fill="#9ccc65" stroke="#33691e" stroke-width="2.5" stroke-linejoin="round" />
+<path d="M680.5 1286.1 A210.0 210.0 0 0 0 745.4 1086.3 Q746.7 1074.6 725.8 1090.5 A190.0 190.0 0 0 1 667.1 1271.2 Q674.7 1296.3 680.5 1286.1 Z" fill="#9ccc65" stroke="#33691e" stroke-width="2.5" stroke-linejoin="round" />
+<path d="M731.8 1044.6 A210.0 210.0 0 0 0 562.0 921.2 Q551.2 916.3 559.9 941.0 A190.0 190.0 0 0 1 713.6 1052.7 Q739.8 1053.3 731.8 1044.6 Z" fill="#9ccc65" stroke="#33691e" stroke-width="2.5" stroke-linejoin="round" />
+<path d="M518.0 921.2 A210.0 210.0 0 0 0 348.2 1044.6 Q340.2 1053.3 366.4 1052.7 A190.0 190.0 0 0 1 520.1 941.0 Q528.8 916.3 518.0 921.2 Z" fill="#9ccc65" stroke="#33691e" stroke-width="2.5" stroke-linejoin="round" />
+<path d="M334.6 1086.3 A210.0 210.0 0 0 0 399.5 1286.1 Q405.3 1296.3 412.9 1271.2 A190.0 190.0 0 0 1 354.2 1090.5 Q333.3 1074.6 334.6 1086.3 Z" fill="#9ccc65" stroke="#33691e" stroke-width="2.5" stroke-linejoin="round" />
+<path d="M688.5 1167.0 A153.0 153.0 0 0 0 638.3 1012.8 Q634.5 1004.6 628.1 1025.1 A137.0 137.0 0 0 1 672.9 1163.1 Q690.1 1175.9 688.5 1167.0 Z" fill="#f48fb1" stroke="#ad1457" stroke-width="2.5" stroke-linejoin="round" />
+<path d="M441.7 1012.8 A153.0 153.0 0 0 0 391.5 1167.0 Q389.9 1175.9 407.1 1163.1 A137.0 137.0 0 0 1 451.9 1025.1 Q445.5 1004.6 441.7 1012.8 Z" fill="#f48fb1" stroke="#ad1457" stroke-width="2.5" stroke-linejoin="round" />
+<path d="M673.3 1043.4 A159.0 159.0 0 0 0 406.7 1043.4 Q398.8 1048.5 421.7 1053.2 A141.0 141.0 0 0 1 658.3 1053.2 Q681.2 1048.5 673.3 1043.4 Z" fill="#f48fb1" stroke="#ad1457" stroke-width="2.5" stroke-linejoin="round" />
+<path d="M405.9 1192.5 A148.0 148.0 0 0 0 674.1 1192.5 Q680.9 1186.9 659.6 1185.8 A132.0 132.0 0 0 1 420.4 1185.8 Q399.1 1186.9 405.9 1192.5 Z" fill="#f48fb1" stroke="#ad1457" stroke-width="2.5" stroke-linejoin="round" />
+<line x1="540.0" y1="1262.0" x2="540.0" y2="1278.0" stroke="#ad1457" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M512.8 1046.3 A88 88 0 1 0 567.2 1046.3" fill="none" stroke="#a07800" stroke-width="5"/>
+<circle cx="534.0" cy="1030.0" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/><circle cx="546.0" cy="1030.0" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/>
+<circle cx="476.4" cy="1052.6" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/><circle cx="486.1" cy="1045.6" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/>
+<circle cx="443.0" cy="1104.8" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/><circle cx="446.7" cy="1093.4" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/>
+<circle cx="446.7" cy="1166.6" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/><circle cx="443.0" cy="1155.2" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/>
+<circle cx="486.1" cy="1214.4" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/><circle cx="476.4" cy="1207.4" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/>
+<circle cx="546.0" cy="1230.0" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/><circle cx="534.0" cy="1230.0" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/>
+<circle cx="603.6" cy="1207.4" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/><circle cx="593.9" cy="1214.4" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/>
+<circle cx="637.0" cy="1155.2" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/><circle cx="633.3" cy="1166.6" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/>
+<circle cx="633.3" cy="1093.4" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/><circle cx="637.0" cy="1104.8" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/>
+<circle cx="593.9" cy="1045.6" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/><circle cx="603.6" cy="1052.6" r="7" fill="#fdd835" stroke="#a07800" stroke-width="2"/>
+<ellipse cx="540" cy="1130" rx="34" ry="42" fill="#ffcc80" stroke="#e65100" stroke-width="2.5"/>
+<ellipse cx="540" cy="1132" rx="20" ry="28" fill="#fff"/>
+<ellipse cx="532" cy="1116" rx="7" ry="9" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+<ellipse cx="548" cy="1116" rx="7" ry="9" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+<line x1="700" y1="735" x2="880" y2="735" stroke="#111" stroke-width="7"/>
+<text x="790.0" y="778.0" font-size="28" text-anchor="middle" class="halo b"><tspan x="790.0" dy="0.0">1 cm (coupe)</tspan></text>
+<text x="30.0" y="1515.0" font-size="30" text-anchor="start" class="halo b"><tspan x="30.0" dy="0.0">Formule florale :</tspan></text>
+<text x="445.0" y="1515.0" font-size="30" text-anchor="middle" class="halo b"><tspan x="445.0" dy="0.0">+</tspan></text><text x="655.0" y="1515.0" font-size="30" text-anchor="middle" class="halo b"><tspan x="655.0" dy="0.0">+</tspan></text><text x="870.0" y="1515.0" font-size="30" text-anchor="middle" class="halo b"><tspan x="870.0" dy="0.0">+</tspan></text>
+<text x="305.0" y="1517.0" font-size="44" text-anchor="middle" class="halo b"><tspan x="305.0" dy="0.0">÷</tspan></text>
+<line x1="905" y1="1523" x2="948" y2="1523" stroke="#111" stroke-width="3.5"/>
+<g id="legendes">
+<g class="legende" data-n="1" data-terme="Sépales">
+<line x1="178.8" y1="630" x2="500.0" y2="590.0" stroke="#111" stroke-width="2"/><circle cx="500.0" cy="590.0" r="4.5" fill="#111"/>
+<text x="30.0" y="641.0" font-size="34" text-anchor="start" class="halo b"><tspan x="30.0" dy="0.0">Sépales</tspan></text>
+</g>
+<g class="legende" data-n="2" data-terme="Pétales">
+<line x1="178.8" y1="260" x2="512.0" y2="290.0" stroke="#111" stroke-width="2"/><circle cx="512.0" cy="290.0" r="4.5" fill="#111"/>
+<text x="30.0" y="271.0" font-size="34" text-anchor="start" class="halo b"><tspan x="30.0" dy="0.0">Pétales</tspan></text>
+</g>
+<g class="legende" data-n="3" data-terme="Étamines soudées (9 + 1)">
+<line x1="812.0" y1="391" x2="705.0" y2="400.0" stroke="#111" stroke-width="2"/><circle cx="705.0" cy="400.0" r="4.5" fill="#111"/>
+<text x="820.0" y="402.0" font-size="34" text-anchor="start" class="halo b"><tspan x="820.0" dy="0.0">Étamines</tspan><tspan x="820.0" dy="39.1">soudées (9 + 1)</tspan></text>
+</g>
+<g class="legende" data-n="4" data-terme="Carpelle">
+<line x1="852.0" y1="200" x2="735.0" y2="395.0" stroke="#111" stroke-width="2"/><circle cx="735.0" cy="395.0" r="4.5" fill="#111"/>
+<text x="860.0" y="211.0" font-size="34" text-anchor="start" class="halo b"><tspan x="860.0" dy="0.0">Carpelle</tspan></text>
+</g>
+<g class="legende" data-n="5" data-terme="Ovaire supère">
+<line x1="158.4" y1="370" x2="400.0" y2="505.0" stroke="#111" stroke-width="2"/><circle cx="400.0" cy="505.0" r="4.5" fill="#111"/>
+<text x="30.0" y="381.0" font-size="34" text-anchor="start" class="halo b"><tspan x="30.0" dy="0.0">Ovaire</tspan><tspan x="30.0" dy="39.1">supère</tspan></text>
+</g>
+<g class="legende" data-n="6" data-terme="(5S)">
+<text x="335.0" y="1515.0" font-size="34" text-anchor="start" class="halo b"><tspan x="335.0" dy="0.0">(5S)</tspan></text>
+</g>
+<g class="legende" data-n="7" data-terme="3 + (2)P">
+<text x="480.0" y="1515.0" font-size="34" text-anchor="start" class="halo b"><tspan x="480.0" dy="0.0">3 + (2)P</tspan></text>
+</g>
+<g class="legende" data-n="8" data-terme="(9) + 1E">
+<text x="690.0" y="1515.0" font-size="34" text-anchor="start" class="halo b"><tspan x="690.0" dy="0.0">(9) + 1E</tspan></text>
+</g>
+<g class="legende" data-n="9" data-terme="1C">
+<text x="905.0" y="1515.0" font-size="34" text-anchor="start" class="halo b"><tspan x="905.0" dy="0.0">1C</tspan></text>
+</g>
+<g class="legende" data-n="10" data-terme="Fleur zygomorphe">
+<line x1="442.4" y1="1416" x2="540.0" y2="1416.0" stroke="#111" stroke-width="2"/><circle cx="540.0" cy="1416.0" r="4.5" fill="#111"/>
+<text x="110.0" y="1427.0" font-size="34" text-anchor="start" class="halo b"><tspan x="110.0" dy="0.0">Fleur zygomorphe</tspan></text>
+</g>
+</g>
+<text x="540.0" y="1585.0" font-size="30" text-anchor="middle" class="halo i"><tspan x="540.0" dy="0.0">Lathyrus odoratus<tspan font-style="normal"> (pois de senteur)</tspan></tspan></text>
+<metadata></metadata></svg>
